@@ -26,7 +26,7 @@ def screenshots(t):
         "projects": ("project-overview.png", t("Open tasks across two projects", "Tugas terbuka pada dua proyek")),
         "approvals": ("approvals.png", t("Approval workflow rules", "Aturan alur persetujuan")),
         "documents": ("documents.png", t("Documents workspace", "Ruang kerja Dokumen")),
-        "ai-assistant": ("saved-insight.jpg", t("Confirmed orders by month in Saved Insights", "Pesanan terkonfirmasi per bulan di Saved Insights")),
+        "ai-assistant": ("assistant-chart-1280.png", t("Draft and confirmed orders in chat and Canvas", "Pesanan draf dan terkonfirmasi di chat dan Canvas")),
         "report-designer": ("report-designer.png", t("Report Designer workspace", "Ruang kerja Desain Laporan")),
         "installation": ("guided-setup.png", t("Industry presets in guided setup", "Pilihan sektor dalam panduan instalasi")),
         "deployment": ("accounting-settings.png", t("Global finance settings", "Pengaturan keuangan global")),

@@ -134,7 +134,8 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
              ["development", "agent-kit", "community", "contribute", "issues", "security"])]
     groups = app_groups+tech
     all_slugs = [s for _, slugs in groups for s in slugs]
-    assert len(all_slugs) == len(set(all_slugs)) and set(all_slugs) == set(copy) == set(gallery) == set(takeaways)
+    assert len(all_slugs) == len(set(all_slugs)) and set(all_slugs) == set(copy) == set(gallery)
+    assert set(takeaways) == set(copy) | {"saved-insight"}
 
     index = ["# ERPForAll", "", "> " + desc, "",
              t("Early development. The public product tour uses demo data. Features depend on installed apps, company settings and permissions.",
@@ -179,9 +180,11 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
             file, alt = gallery[slug]
             if not (site/"assets"/file).is_file():
                 raise FileNotFoundError(file)
+            small = ('<source media="(max-width: 32rem)" srcset="/assets/assistant-chart-390.png">'
+                     if slug == "ai-assistant" else "")
             shot = f"""<figure class="guide-shot">
               <a href="/assets/{file}" aria-label="{t("Open full screenshot", "Buka tampilan penuh")} · {escape(alt)}">
-              <img src="/assets/{file}" alt="{escape(alt)}" fetchpriority="high"></a>
+              <picture>{small}<img src="/assets/{file}" alt="{escape(alt)}" fetchpriority="high"></picture></a>
               <figcaption>{escape(alt)} · {t("Demo workspace", "Ruang kerja demo")}</figcaption>
             </figure>"""
             demo_id = {"ai-assistant": "assistant", "posting-book": "enterprise", "portal": "portal",

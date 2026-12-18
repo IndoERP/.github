@@ -74,6 +74,9 @@ def observations(t):
             "Nine files span finance, procurement and warehouse operations. To investigate a supplier dispute, start with the agreement and receipt checklist, then consult the approval matrix.",
             "Sembilan berkas tersebar di keuangan, pengadaan, dan gudang. Untuk menelusuri sengketa pemasok, buka kontrak dan daftar periksa penerimaan, lalu rujuk matriks persetujuan anggaran."),
         "ai-assistant": t(
+            "Seven of the ten orders are confirmed. The three drafts account for 30% of the count. Exclude them before reporting confirmed demand to the warehouse.",
+            "Tujuh dari sepuluh pesanan sudah terkonfirmasi. Tiga draf menyumbang 30% dari jumlah pesanan. Keluarkan draf saat menghitung permintaan pasti untuk gudang."),
+        "saved-insight": t(
             "Confirmed orders doubled from two to four in November, then fell to two in December. Check whether December is complete before calling this a reversal.",
             "Pesanan terkonfirmasi naik dari dua menjadi empat pada November, lalu kembali ke dua pada Desember. Sebelum menyimpulkan tren berbalik, periksa apakah data Desember sudah lengkap."),
         "report-designer": t(

@@ -84,16 +84,17 @@ def build(lang):
         ("payroll", t("Payroll","Penggajian"), 1440, 788),
         ("attendance", t("Workforce","Penjadwalan"), 1272, 662),
         ("helpdesk", "Helpdesk", 1280, 665),
-        ("ai-assistant", "Saved Insights", 1272, 662),
+        ("saved-insight", "Saved Insights", 1272, 662),
     ]
     gallery = screenshots(t)
+    gallery["saved-insight"] = ("saved-insight.jpg", t("Confirmed orders by month", "Pesanan terkonfirmasi per bulan"))
     notes = observations(t)
     selectors = ''.join(f'<a href="#screen-{i}" data-screen="{i}">{s[1]}</a>' for i,s in enumerate(screens))
     panels = ""
     for i,(slug,name,w,h) in enumerate(screens):
         img, alt = gallery[slug]
         caption = notes[slug]
-        url = path+slug+"/"
+        url = path + ("ai-assistant" if slug == "saved-insight" else slug) + "/"
         panels += f"""
         <figure id="screen-{i}" class="screen">
           <a href="/assets/{img}" class="preview" aria-label="{t("Enlarge","Perbesar")} · {name}">

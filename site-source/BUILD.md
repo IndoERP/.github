@@ -54,3 +54,6 @@ HR, campaign, survey and document examples use an isolated demo database.
 Some screenshots focus on panels in the
 [ERPForAll sample manual](https://github.com/IndoERP/ERPForAll/tree/main/docs/assets/user-manual).
 Keep credentials, staff data and live customer records out of published files.
+
+The two responsive Assistant chart captures use the running ERPForAll client
+and the ten-order sample response from the browser workspace test.

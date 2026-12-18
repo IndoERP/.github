@@ -13,7 +13,7 @@ _EN = {
     "ai-assistant": {
         "title": "Test a sales dashboard in AI Assistant",
         "summary": (
-            "Follow five orders from chat to Canvas in ERPForAll. Check the counts, reopen the dashboard "
+            "Follow ten orders from chat to Canvas in ERPForAll. Check the counts, reopen the dashboard "
             "and see which records a colleague can read."
         ),
         "sections": [
@@ -21,21 +21,21 @@ _EN = {
                 "For a weekly sales review, the team needs to know how many orders have been confirmed. "
                 "Use an empty test company with Sales and AI Assistant installed. Ask an administrator to "
                 "configure the AI provider, company route and budget, and enable interactive reports.",
-                "Create five sample orders. Confirm three, leave one quotation in draft and cancel the last. "
+                "Create ten sample orders. Confirm seven and keep three as draft quotations. "
                 "Put several products on one order to catch a report that counts lines twice.",
             ]),
             ("Ask once, then check both views", [
-                "Try this in chat. “How many sales orders do we have in each status, including draft quotations "
-                "and cancellations? Give me a bar chart and a table that share a status filter.”",
+                "Try this in chat. “How many sales orders do we have in each status, including draft quotations? "
+                "Give me a bar chart and a table that share a status filter.”",
                 "Open Canvas Studio. If the filter appears, choose Sales Order for confirmed orders. "
-                "Both views should show three. Choose Open source records and match the order numbers against Sales. "
+                "Both views should show seven. Choose Open source records and match the order numbers against Sales. "
                 "If you see Partial results, check which groups are missing before quoting a total.",
             ]),
             ("What changes when you reopen the conversation?", [
-                "Reset the filter and note the dashboard title and layout. Confirm the draft in Sales, then "
+                "Reset the filter and note the dashboard title and layout. Confirm one draft in Sales, then "
                 "reopen the conversation. New read-only dashboards like this one keep their title "
                 "and layout. ERPForAll checks access again and reads current records. You should now see "
-                "four confirmed orders and five orders overall.",
+                "eight confirmed orders and ten orders overall.",
             ]),
             ("Share the report with a second reader", [
                 "When Save insight is available, review the labels and query before saving. An ERP manager "
@@ -427,7 +427,7 @@ _ID = {
     "ai-assistant": {
         "title": "Menguji dasbor penjualan di AI Assistant",
         "summary": (
-            "Telusuri lima pesanan dari chat ke Canvas ERPForAll. Cocokkan hasilnya dengan data penjualan, "
+            "Telusuri sepuluh pesanan dari chat ke Canvas ERPForAll. Cocokkan hasilnya dengan data penjualan, "
             "buka riwayat, lalu uji akses rekan satu tim."
         ),
         "sections": [
@@ -436,25 +436,25 @@ _ID = {
                 "siapkan perusahaan uji yang belum memiliki transaksi. Pasang Sales dan AI Assistant. "
                 "Minta administrator mengatur penyedia AI, rute dan anggaran perusahaan, serta mengaktifkan "
                 "laporan interaktif.",
-                "Buat lima pesanan contoh. Konfirmasi tiga, biarkan satu penawaran sebagai draf, lalu "
-                "batalkan satu lagi. Masukkan beberapa produk dalam satu pesanan agar mudah mendeteksi "
+                "Buat sepuluh pesanan contoh. Konfirmasi tujuh dan biarkan tiga penawaran sebagai draf. "
+                "Masukkan beberapa produk dalam satu pesanan agar mudah mendeteksi "
                 "jika asisten keliru menghitung baris produk.",
             ]),
             ("Bandingkan grafik dan tabel", [
                 "Coba tanyakan lewat chat. “Ada berapa pesanan penjualan di tiap status? Sertakan penawaran "
-                "yang masih draf dan pesanan yang dibatalkan. Buat grafik batang dan tabel dengan satu "
+                "yang masih draf. Buat grafik batang dan tabel dengan satu "
                 "filter status untuk keduanya.”",
                 "Buka Canvas Studio. Jika filter tersedia, pilih Sales Order untuk pesanan terkonfirmasi. "
-                "Grafik dan tabel seharusnya menunjukkan tiga pesanan. Pilih Open source records dan cocokkan "
+                "Grafik dan tabel seharusnya menunjukkan tujuh pesanan. Pilih Open source records dan cocokkan "
                 "nomornya dengan daftar di Sales. Jika muncul Partial results, periksa kelompok yang belum "
                 "tampil sebelum mengutip totalnya.",
             ]),
             ("Apa yang berubah saat riwayat dibuka?", [
-                "Atur ulang filter, lalu catat judul dan tata letak dasbor. Konfirmasi penawaran yang "
+                "Atur ulang filter, lalu catat judul dan tata letak dasbor. Konfirmasi satu penawaran yang "
                 "masih draf di Sales. Buka kembali percakapan dari riwayat.",
                 "Untuk dasbor baru yang hanya membaca data seperti contoh ini, judul dan tata letak tetap "
                 "sama. ERPForAll memeriksa kembali hak akses dan membaca data terkini. Kini seharusnya ada "
-                "empat pesanan terkonfirmasi dari total lima pesanan.",
+                "delapan pesanan terkonfirmasi dari total sepuluh pesanan.",
             ]),
             ("Coba dengan hak akses yang lebih terbatas", [
                 "Jika tersedia, pilih Save insight dan periksa label serta kueri sebelum menyimpan. Manajer "
