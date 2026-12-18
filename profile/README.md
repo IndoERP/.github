@@ -5,36 +5,50 @@
   </picture>
 </p>
 
-<p align="center"><b>IndoERP builds open-source ERP software for everyone. Based in Indonesia.</b></p>
+<h3 align="center">Open-source ERP from Indonesia</h3>
 
-Our main project is **[ERPForAll](https://github.com/IndoERP/ERPForAll)**, an open-source ERP framework in Rust,
-compatible with the way Odoo works:
+<p align="center"><strong><a href="https://erfora.org/">erfora.org</a> · <a href="https://erfora.org/id/">Bahasa Indonesia</a> · <a href="https://github.com/IndoERP/ERPForAll">Source code</a> · <a href="https://indoerp.github.io/ERPForAll/en/">Documentation</a></strong></p>
 
-- Models, views, menus, access rules and addons that extend each other, the way Odoo developers expect.
-- A typed ORM on PostgreSQL and a web client of its own.
-- Business applications as addons: accounting, inventory, sales and purchase run in early versions today.
-- Licensed MIT OR Apache-2.0, self-hosted, built in the open.
-- Early development: not ready to run a business yet, and a good time to shape it.
+IndoERP develops **ERPForAll**, a self-hosted ERP system built with Rust and PostgreSQL.
+Sales, warehouse and finance teams can follow the same order from the first quotation through delivery and
+payment. Choose applications for each database, then set access and approval rules by company.
 
 <p align="center">
-  <img src="accounting-dashboard.png" alt="The ERPForAll accounting dashboard on invented demo data" width="820">
+  <a href="https://erfora.org/#tour"><img src="accounting-dashboard.png" alt="ERPForAll accounting dashboard with demo invoices, vendor bills, bank and cash journals" width="880"></a>
 </p>
 
-### Start here
+### From a question to a dashboard
 
-- **Code:** [IndoERP/ERPForAll](https://github.com/IndoERP/ERPForAll)
-- **Documentation:** [indoerp.github.io/ERPForAll](https://indoerp.github.io/ERPForAll/)
-- **Questions and ideas:** [Discussions](https://github.com/IndoERP/ERPForAll/discussions)
-- **Building addons with AI coding agents:** [erpforall-agent-kit](https://github.com/IndoERP/erpforall-agent-kit)
+Ask the [AI Assistant](https://erfora.org/#assistant) whether orders kept growing after a strong March. Compare a
+chart and table in **Canvas Studio**, change the date range and open the orders behind a count.
+New dashboards retain their title and layout in chat history. Reopening one reads current data under your
+permissions. Share a report with a group through **Saved Insights** so each colleague sees only the results they can access.
+
+### Evaluate ERPForAll
+
+Take the [product tour](https://erfora.org/#tour), then [set up a local workspace](https://github.com/IndoERP/ERPForAll#guided-setup)
+with sample records. Compare a partial receipt with a vendor bill and trace the difference back to the order.
+In **Inventory Accounting**, preview the accounts a company's posting book will use, then follow a stock movement
+to its journal entry. Check what each role can see and who can approve the next step.
+
+ERPForAll is in early development. Use the demo to assess workflows before planning a deployment. The framework is available under
+your choice of [MIT or Apache 2.0](https://github.com/IndoERP/ERPForAll#license).
+
+### Projects
+
+| Repository | What you can do |
+| --- | --- |
+| [ERPForAll](https://github.com/IndoERP/ERPForAll) | Install the server and web client, choose business applications and extend them with addons. |
+| [Customer and careers portal](https://github.com/IndoERP/erpforall-portal) | Let customers open and track support tickets and candidates apply for published jobs. Deploy the portal separately from the staff workspace. |
+| [Migration tools](https://github.com/IndoERP/migration-tools) | Map fields, validate sample imports and review rejected rows before transferring data. |
+| [Agent kit](https://github.com/IndoERP/erpforall-agent-kit) | Inspect addon dependencies and check generated code against framework conventions. |
 
 ### Contribute
 
-Pick an issue labelled
-[good first issue](https://github.com/IndoERP/ERPForAll/labels/good%20first%20issue) or
-[help wanted](https://github.com/IndoERP/ERPForAll/labels/help%20wanted), or say hello in
-[Discussions](https://github.com/IndoERP/ERPForAll/discussions). Code, tests, documentation, translations and bug
-reports are all welcome. Read [CONTRIBUTING.md](https://github.com/IndoERP/ERPForAll/blob/main/CONTRIBUTING.md) and sign
-off your commits (`git commit -s`).
+Ask a question in [Discussions](https://github.com/IndoERP/ERPForAll/discussions) or pick a
+[good first issue](https://github.com/IndoERP/ERPForAll/labels/good%20first%20issue).
+We welcome workflow examples, documentation, translations, tests and code.
+Read the [contribution guide](https://github.com/IndoERP/ERPForAll/blob/main/CONTRIBUTING.md) and sign off your commits with `git commit -s`.
+Report [security concerns](https://github.com/IndoERP/ERPForAll/blob/main/SECURITY.md) privately.
 
-<sub>Odoo is a trademark of Odoo S.A. ERPForAll is an independent open-source project, not affiliated with, sponsored by
-or endorsed by Odoo S.A. The screenshot shows invented demo data.</sub>
+<sub>The accounting dashboard shows fictional demo records.</sub>
