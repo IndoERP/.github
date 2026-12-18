@@ -1,0 +1,73 @@
+.a-section { background: var(--sea); color: white; --ring: var(--mint) }
+.a-section h2,.a-chat h3 { color: white }
+.a-intro,.a-workspace,.a-notes { display: grid; align-items: center; gap: clamp(2rem,5vw,5rem) }
+.a-intro { grid-template-columns: 1fr .95fr; margin-bottom: 3.2rem }
+.a-intro h2 { max-width: 12em }
+.a-section p { color: var(--cloud); line-height: 1.7 }
+.a-intro p { font-size: clamp(1rem,1.25vw,1.14rem) }
+p.a-kicker { color: var(--mint); font-weight: 690; margin-bottom: .9rem }
+.a-workspace { grid-template-columns: 1fr 1.94fr }
+.a-chat h3 { font-size: 1.22rem; margin-bottom: 1.3rem }
+.a-chat p { font-size: .86rem; margin-top: 1.25rem; color: var(--mist) }
+.a-questions { display: grid; gap: .7rem }
+.a-questions button { display: flex; text-align: left; gap: 1rem; line-height: 1.5; font-weight: 560; padding: 1rem 1.25rem; border: 1px solid #527575; border-radius: var(--radius) }
+.a-questions button:disabled { cursor: default }
+.a-questions span { color: var(--mint); font-size: .82rem; padding-top: .15rem }
+.a-questions button:hover { border-color: var(--mint) }
+.a-questions [aria-pressed=true] { background: var(--sky); color: var(--sea); border-color: var(--sky) }
+.a-questions [aria-pressed=true] span { color: var(--lagoon) }
+.a-canvas { min-width: 0; background: white; --ring: var(--plum); color: var(--graphite); border-radius: .85rem; font-variant-numeric: tabular-nums }
+.a-strip,.a-title,.a-controls,.a-strip span { display: flex; align-items: center; justify-content: space-between; gap: .64rem }
+.a-strip { font-size: .83rem; padding: .85rem 1.7rem; color: var(--body); border-bottom: 1px solid var(--cloud) }
+.a-strip span { font-weight: 700; color: var(--teal) }
+.a-report { padding: 1.5rem 1.8rem }
+.a-title { font-size: .83rem; color: var(--body) }
+.a-title h3 { font-size: clamp(1.1rem,1.5vw,1.42rem); margin-bottom: .2rem }
+.a-metric { text-align: right; line-height: 1.35 }
+.a-metric strong { display: block; color: var(--teal); font-size: 1.55rem; letter-spacing: -.02em }
+.a-controls { font-size: .84rem; margin: 1.4rem 0 1rem }
+.a-controls div { display: flex; border: 1px solid var(--mist); border-radius: .4rem }
+.a-controls button { min-height: 2.1rem; padding: .2rem .74rem; font-weight: 600; border-radius: .3rem }
+.a-controls button:hover { background: var(--fog) }
+.a-controls [aria-pressed=true],.a-controls [aria-pressed=true]:hover { color: white; background: var(--lagoon) }
+.a-plot { display: grid; min-height: clamp(10rem,15.2vw,15.2rem); align-items: center }
+.a-plot svg { width: 100%; display: block }
+.a-line { stroke: var(--teal); stroke-width: 3; fill: white; stroke-linejoin: round }
+.a-bars { fill: var(--teal) }
+.a-plot text { text-anchor: middle; fill: var(--graphite); font-size: 13px; font-weight: 590 }
+.a-plot table { border-collapse: collapse; width: 100%; font-size: .85rem; text-align: right }
+.a-plot th,.a-plot td { padding: .52rem .66rem; border-bottom: 1px solid var(--cloud) }
+.a-plot thead { background: var(--fog) }
+.a-plot th:first-child { text-align: left }
+[data-mode=line] .a-bars,[data-mode=bar] .a-line,[data-mode=table] .a-plot svg,
+.a-report:not([data-mode=table]) table,.a-section:not(.a-ready) .a-controls div,
+.a-section:not(.a-ready) .a-questions button:not(:first-child) { display: none }
+p.a-reply { margin-top: 1rem; padding-left: 1rem; border-left: 3px solid var(--teal); color: var(--graphite); font-size: .94rem; line-height: 1.6 }
+.a-notes { grid-template-columns: repeat(3,1fr); align-items: start; margin-top: 3.4rem; gap: 5% }
+.a-notes strong { color: white; display: block; margin-bottom: .4rem; font-size: 1.1rem }
+.a-notes p { font-size: .95rem }
+@media(max-width: 60rem) {
+  .a-workspace,.a-intro { grid-template-columns: 1fr; gap: 1.45rem }
+  .a-intro { margin-bottom: 1.9rem }
+  .a-intro h2 { max-width: none }
+  .a-questions { grid-template-columns: repeat(3,1fr) }
+  .a-questions button { display: block; padding: .7rem; font-size: .9rem }
+  .a-questions span { display: block }
+  .a-notes { gap: 1rem }
+}
+@media(max-width: 42rem) {
+  .a-notes,.a-questions { grid-template-columns: 1fr }
+  .a-notes { margin-top: 1.8rem }
+  .a-questions button { display: flex; align-items: center }
+  .a-questions { gap: .5rem }
+  .a-report { padding: 1rem .85rem }
+  .a-strip { padding: .68rem .85rem; font-size: .76rem }
+  .a-title { display: block }
+  .a-metric { display: flex; gap: .6rem; align-items: center; margin-top: .5rem }
+  .a-metric strong { font-size: 1.2rem }
+  .a-controls { flex-wrap: wrap; margin-top: .8rem }
+  .a-plot { min-height: 0 }
+  .a-plot th,.a-plot td { padding: .5rem .22rem; font-size: .74rem }
+  .a-plot text { font-size: 18px }
+  p.a-reply { font-size: .85rem }
+}
