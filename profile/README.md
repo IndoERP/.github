@@ -7,11 +7,11 @@
 
 <h3 align="center">Open-source ERP from Indonesia</h3>
 
-<p align="center"><strong><a href="https://erfora.org/">erfora.org</a> · <a href="https://erfora.org/id/">Bahasa Indonesia</a> · <a href="https://github.com/IndoERP/ERPForAll">Source code</a> · <a href="https://indoerp.github.io/ERPForAll/en/">Documentation</a></strong></p>
+<p align="center"><strong><a href="https://erfora.org/">erfora.org</a> · <a href="https://erfora.org/id/">Bahasa Indonesia</a> · <a href="https://github.com/IndoERP/ERPForAll">Source code</a> · <a href="https://erfora.org/en/docs/">Documentation</a></strong></p>
 
 IndoERP develops **ERPForAll**, a self-hosted ERP system built with Rust and PostgreSQL.
-Sales, warehouse and finance teams can follow the same order from the first quotation through delivery and
-payment. Choose applications for each database, then set access and approval rules by company.
+Finance, manufacturing and commercial teams share one workspace. Choose applications for each database,
+then define which records people can see and which decisions require approval in each company.
 
 <p align="center">
   <a href="https://erfora.org/#tour"><img src="accounting-dashboard.png" alt="ERPForAll accounting dashboard with demo invoices, vendor bills, bank and cash journals" width="880"></a>
@@ -24,11 +24,13 @@ chart and table in **Canvas Studio**, change the date range and open the orders 
 New dashboards retain their title and layout in chat history. Reopening one reads current data under your
 permissions. Share a report with a group through **Saved Insights** so each colleague sees only the results they can access.
 
+[Test a sales dashboard](https://erfora.org/en/ai-assistant/) · [Explore all applications](https://erfora.org/en/applications/) · [Review the portal](https://erfora.org/en/portal/)
+
 ### Evaluate ERPForAll
 
 Take the [product tour](https://erfora.org/#tour), then [set up a local workspace](https://github.com/IndoERP/ERPForAll#guided-setup)
 with sample records. Compare a partial receipt with a vendor bill and trace the difference back to the order.
-In **Inventory Accounting**, preview the accounts a company's posting book will use, then follow a stock movement
+In [Inventory Accounting](https://erfora.org/en/posting-book/), preview the accounts a company's posting book will use, then follow a stock movement
 to its journal entry. Check what each role can see and who can approve the next step.
 
 ERPForAll is in early development. Use the demo to assess workflows before planning a deployment. The framework is available under
