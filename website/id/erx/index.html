@@ -46,7 +46,7 @@
     <div class="x-hero"><div class="wrap">
       <div class="crumbs"><a href="/id/">ERPForAll</a><span aria-hidden="true">/</span>Uji coba dalam pengembangan</div>
       <h1>Enterprise Resource Execution (ERX)</h1>
-      <p>ERX menghubungkan kejadian bisnis dengan orang yang berwenang menanganinya. Dalam uji coba penjualan, aturan ERP menentukan penawaran yang perlu ditindaklanjuti. Penjual meninjau usulan tugas dan memeriksa hasilnya.</p>
+      <p>ERX menghubungkan kejadian bisnis dengan orang yang berwenang menanganinya. Lihat cara ERP mengelompokkan aktivitas lintas aplikasi di <a class="subtle" href="#my-work">Pekerjaan saya</a> atau coba simulasi tindak lanjut penawaran.</p>
     </div></div>
     <section class="x-example wrap" id="simulation" aria-labelledby="x-title">
       <div class="x-intro">
@@ -121,6 +121,21 @@
       </div>
       <p class="x-disclosure">Simulasi di peramban ini memakai data fiktif dan pilihan beberapa penawaran. Addon uji coba menangani satu penawaran per tindakan. Simulasi tidak menghubungi ERP atau penyedia AI, membuat tugas nyata, atau mengirim email.</p>
     </section>
+    <section class="wrap x-criteria" id="my-work" aria-labelledby="work-title">
+      <div>
+        <h2 id="work-title">Pekerjaan saya di berbagai aplikasi</h2>
+        <h3>Apa yang perlu ditangani hari ini?</h3>
+        <p>Dengan addon ERX opsional, pengguna internal dapat melihat aktivitas terbuka terbaru yang ditugaskan kepada mereka di perusahaan aktif. ERP menghitung jumlahnya menurut jenis dokumen dan tenggat. Angka utama mencakup pekerjaan yang terlambat dan yang jatuh tempo hari ini. Pekerjaan dengan tenggat setelah hari ini tampil terpisah.</p>
+      </div>
+      <div>
+        <h3>Tenggat terdekat didahulukan</h3>
+        <p>Misalnya, Anda mendapat dua pengingat untuk satu <a href="/id/projects/">tugas proyek</a>. Tenggat yang pertama kemarin, yang kedua besok. Tugas itu dihitung sekali di kolom <strong>Terlambat</strong>. Pilih angkanya untuk membuka daftar dokumen sesuai hak akses Anda.</p>
+        <h3>Dari gudang ke pelanggan</h3>
+        <p>Jika aplikasi terkait terpasang, pilih <strong>Hingga hari ini</strong> untuk mencari pengingat pemeriksaan <a href="/id/inventory/">transfer stok</a>. Gunakan filter <strong>Mendatang</strong> untuk melihat jadwal telepon Anda di catatan kontak pelanggan.</p>
+        <h3>Keputusan yang menunggu Anda</h3>
+        <p>Jika Anda dapat mengakses <a href="/id/approvals/">kotak masuk persetujuan</a>, angka terpisah menunjukkan jumlah permintaan yang menunggu keputusan Anda. Buka kotak masuk untuk memeriksanya sesuai aturan persetujuan yang berlaku.</p>
+      </div>
+    </section>
     <section class="x-context">
       <div class="wrap">
         <div>
@@ -142,7 +157,9 @@
       <h2>Apa yang perlu diuji sebelum diperluas?</h2>
       <div>
         <h3>Mulai dengan basis data uji</h3>
-        <p>Gunakan <a href="/id/installation/">instalasi uji</a> yang memuat addon ERX. Pasang ERX secara terpisah, lalu berikan hak akses Penjualan dan tindak lanjut penawaran ERX kepada akun penjual uji. Pada perusahaan aktif, buka ERX, pilih Quotation follow-ups, lalu cocokkan satu usulan aktivitas dengan penawaran sumber.</p>
+        <p>Pasang addon opsional ERX di <a href="/id/installation/">basis data uji</a>. Berikan akses My work (<code>erx.group_work</code>) kepada pengguna internal uji. Buka ERX, pilih Pekerjaan saya, lalu cocokkan tenggat dengan aktivitas pengguna itu. Peran ini tidak memerlukan akses Penjualan.</p>
+        <h3>Uji akses penjualan secara terpisah</h3>
+        <p>Peran Quotation follow-ups (<code>erx.group_user</code>) mencakup Pekerjaan saya. Penjual tetap memerlukan hak akses Penjualan. Di ERX, buka Quotation follow-ups dan cocokkan usulan aktivitas dengan penawaran sumber.</p>
         <h3>Cakupan dan wewenang</h3>
         <p>Cocokkan jumlah dengan dokumen sumber. Ganti perusahaan dan peran, lalu pastikan pengguna hanya bisa bertindak sesuai haknya. Pengingat internal tidak memberikan wewenang untuk mengubah harga, mengonfirmasi pesanan atau menghubungi pelanggan.</p>
         <h3>Perubahan dan percobaan ulang</h3>

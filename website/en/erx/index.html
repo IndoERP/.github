@@ -46,7 +46,7 @@
     <div class="x-hero"><div class="wrap">
       <div class="crumbs"><a href="/en/">ERPForAll</a><span aria-hidden="true">/</span>Pilot in development</div>
       <h1>Enterprise Resource Execution (ERX)</h1>
-      <p>ERX connects business events to the people who can act on them. In our sales pilot, ERP rules identify quotes that need attention. The seller reviews the proposed work and checks the result.</p>
+      <p>ERX connects business events to the people who can act on them. Explore <a class="subtle" href="#my-work">My work</a> to see how ERP groups assigned activities across apps, or try the sales simulation to see which quotes need a follow-up.</p>
     </div></div>
     <section class="x-example wrap" id="simulation" aria-labelledby="x-title">
       <div class="x-intro">
@@ -121,6 +121,21 @@
       </div>
       <p class="x-disclosure">This browser simulation groups fictional quotes for review. The pilot handles one quote at a time. No request goes to an ERP or AI provider, and no tasks or emails are sent.</p>
     </section>
+    <section class="wrap x-criteria" id="my-work" aria-labelledby="work-title">
+      <div>
+        <h2 id="work-title">My work across apps</h2>
+        <h3>What needs attention today?</h3>
+        <p>In the optional ERX addon, My work gives internal users a snapshot of recent open activities assigned to them in the active company. ERP calculates the counts by record type and deadline. The main count includes overdue work and work due today. Later deadlines appear separately.</p>
+      </div>
+      <div>
+        <h3>The earliest deadline takes priority</h3>
+        <p>Suppose a <a href="/en/projects/">project task</a> has two reminders for you. One was due yesterday and the other is due tomorrow. The task appears once under <strong>Overdue</strong>. Select the count to open the records you have permission to see.</p>
+        <h3>From warehouse to customer</h3>
+        <p>With the relevant apps installed, use <strong>Due by today</strong> to find a reminder to check a <a href="/en/inventory/">stock transfer</a>. Switch to <strong>Upcoming</strong> to plan a call assigned to you on a customer’s contact record.</p>
+        <h3>Decisions waiting for you</h3>
+        <p>If you have access to the <a href="/en/approvals/">approvals inbox</a>, a separate count shows requests awaiting your decision. Open the inbox to review them under the existing approval rules.</p>
+      </div>
+    </section>
     <section class="x-context">
       <div class="wrap">
         <div>
@@ -142,7 +157,9 @@
       <h2>What to verify before expanding</h2>
       <div>
         <h3>Start with a test database</h3>
-        <p>Use a <a href="/en/installation/">test installation</a> that includes the ERX addon. Install ERX explicitly, then grant a test seller access to Sales and ERX quotation follow-ups. In the active company, open ERX, select Quotation follow-ups and compare one proposed activity with the original quote.</p>
+        <p>Install the optional ERX addon on a <a href="/en/installation/">test database</a>. Give an internal test user My work (<code>erx.group_work</code>). Open ERX, select My work and check the deadlines against assigned activities. This role does not require Sales access.</p>
+        <h3>Test sales access separately</h3>
+        <p>Quotation follow-ups (<code>erx.group_user</code>) includes My work. The seller also needs Sales permissions. In ERX, open Quotation follow-ups and compare the proposed activity with the original quote.</p>
         <h3>Scope and authority</h3>
         <p>Compare the counts with the original documents. Switch company and role, then confirm that the user cannot act on records outside their scope. An internal reminder gives no authority to change prices, confirm an order or contact a customer.</p>
         <h3>Changes and retries</h3>
@@ -153,7 +170,7 @@
     </section>
     <section class="wrap x-background">
       <h2>How the industry uses ERX</h2>
-      <p>In July 2026, <a href="https://www.gartner.com/en/articles/hype-cycle-for-erp">Gartner</a> described ERX as the convergence of connected data, embedded analysis and automation. For a related example, <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-process">Microsoft documents how Sales Order Agent</a> presents quotes and orders for review. The ERPForAll pilot focuses on internal work before a quotation expires.</p>
+      <p>In July 2026, <a href="https://www.gartner.com/en/articles/hype-cycle-for-erp">Gartner</a> described ERX as the convergence of connected data, embedded analysis and automation. For a related example, <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-process">Microsoft documents how Sales Order Agent</a> presents quotes and orders for review. The ERPForAll sales pilot focuses on internal work before a quotation expires.</p>
     </section>
     <section class="wrap related">
       <h2>Explore the underlying applications</h2>

@@ -11,8 +11,8 @@ def overview(t, path):
         <div class="feature-copy">
           <p class="erx-label">Enterprise Resource Execution (ERX)</p>
           <h2 id="erx-title">{t("Which quotes need a follow-up?", "Penawaran mana yang perlu ditindaklanjuti?")}</h2>
-          <p>{t("Our first ERX pilot focuses on expiring quotes. See how a seller can review proposed tasks and check what happens when a customer accepts a quote during the review.",
-                "Uji coba ERX pertama kami berfokus pada penawaran yang hampir kedaluwarsa. Tinjau usulan tugas untuk tim penjualan dan lihat apa yang terjadi jika pelanggan menerima penawaran di tengah proses.")}</p>
+          <p>{t("My work brings assigned activities across apps into one view. In the ERX sales pilot, sellers can also check which expiring quotes still need a reminder. Try the simulation to see what changes when a customer accepts a quote.",
+                "Pekerjaan saya merangkum aktivitas Anda dari berbagai aplikasi. Dalam uji coba ERX, tim penjualan juga bisa meninjau penawaran yang masih perlu ditindaklanjuti. Coba simulasi untuk melihat apa yang berubah saat pelanggan menerima penawaran.")}</p>
           <a href="{path}erx/" class="subtle">{t("Try the ERX simulation", "Coba simulasi ERX")} <span aria-hidden="true">→</span></a>
         </div>
         <div class="erx-week">
@@ -104,10 +104,29 @@ def feature(t, path, picture):
     <div class="x-hero"><div class="wrap">
       <div class="crumbs"><a href="{path}">ERPForAll</a><span aria-hidden="true">/</span>{t("Pilot in development", "Uji coba dalam pengembangan")}</div>
       <h1>{title}</h1>
-      <p>{t("ERX connects business events to the people who can act on them. In our sales pilot, ERP rules identify quotes that need attention. The seller reviews the proposed work and checks the result.",
-            "ERX menghubungkan kejadian bisnis dengan orang yang berwenang menanganinya. Dalam uji coba penjualan, aturan ERP menentukan penawaran yang perlu ditindaklanjuti. Penjual meninjau usulan tugas dan memeriksa hasilnya.")}</p>
+      <p>{t('ERX connects business events to the people who can act on them. Explore <a class="subtle" href="#my-work">My work</a> to see how ERP groups assigned activities across apps, or try the sales simulation to see which quotes need a follow-up.',
+            'ERX menghubungkan kejadian bisnis dengan orang yang berwenang menanganinya. Lihat cara ERP mengelompokkan aktivitas lintas aplikasi di <a class="subtle" href="#my-work">Pekerjaan saya</a> atau coba simulasi tindak lanjut penawaran.')}</p>
     </div></div>
     {simulator(t)}
+    <section class="wrap x-criteria" id="my-work" aria-labelledby="work-title">
+      <div>
+        <h2 id="work-title">{t("My work across apps", "Pekerjaan saya di berbagai aplikasi")}</h2>
+        <h3>{t("What needs attention today?", "Apa yang perlu ditangani hari ini?")}</h3>
+        <p>{t("In the optional ERX addon, My work gives internal users a snapshot of recent open activities assigned to them in the active company. ERP calculates the counts by record type and deadline. The main count includes overdue work and work due today. Later deadlines appear separately.",
+              "Dengan addon ERX opsional, pengguna internal dapat melihat aktivitas terbuka terbaru yang ditugaskan kepada mereka di perusahaan aktif. ERP menghitung jumlahnya menurut jenis dokumen dan tenggat. Angka utama mencakup pekerjaan yang terlambat dan yang jatuh tempo hari ini. Pekerjaan dengan tenggat setelah hari ini tampil terpisah.")}</p>
+      </div>
+      <div>
+        <h3>{t("The earliest deadline takes priority", "Tenggat terdekat didahulukan")}</h3>
+        <p>{t(f'Suppose a <a href="{path}projects/">project task</a> has two reminders for you. One was due yesterday and the other is due tomorrow. The task appears once under <strong>Overdue</strong>. Select the count to open the records you have permission to see.',
+              f'Misalnya, Anda mendapat dua pengingat untuk satu <a href="{path}projects/">tugas proyek</a>. Tenggat yang pertama kemarin, yang kedua besok. Tugas itu dihitung sekali di kolom <strong>Terlambat</strong>. Pilih angkanya untuk membuka daftar dokumen sesuai hak akses Anda.')}</p>
+        <h3>{t("From warehouse to customer", "Dari gudang ke pelanggan")}</h3>
+        <p>{t(f'With the relevant apps installed, use <strong>Due by today</strong> to find a reminder to check a <a href="{path}inventory/">stock transfer</a>. Switch to <strong>Upcoming</strong> to plan a call assigned to you on a customer’s contact record.',
+              f'Jika aplikasi terkait terpasang, pilih <strong>Hingga hari ini</strong> untuk mencari pengingat pemeriksaan <a href="{path}inventory/">transfer stok</a>. Gunakan filter <strong>Mendatang</strong> untuk melihat jadwal telepon Anda di catatan kontak pelanggan.')}</p>
+        <h3>{t("Decisions waiting for you", "Keputusan yang menunggu Anda")}</h3>
+        <p>{t(f'If you have access to the <a href="{path}approvals/">approvals inbox</a>, a separate count shows requests awaiting your decision. Open the inbox to review them under the existing approval rules.',
+              f'Jika Anda dapat mengakses <a href="{path}approvals/">kotak masuk persetujuan</a>, angka terpisah menunjukkan jumlah permintaan yang menunggu keputusan Anda. Buka kotak masuk untuk memeriksanya sesuai aturan persetujuan yang berlaku.')}</p>
+      </div>
+    </section>
     <section class="x-context">
       <div class="wrap">
         <div>
@@ -132,8 +151,11 @@ def feature(t, path, picture):
       <h2>{t("What to verify before expanding", "Apa yang perlu diuji sebelum diperluas?")}</h2>
       <div>
         <h3>{t("Start with a test database", "Mulai dengan basis data uji")}</h3>
-        <p>{t(f'Use a <a href="{path}installation/">test installation</a> that includes the ERX addon. Install ERX explicitly, then grant a test seller access to Sales and ERX quotation follow-ups. In the active company, open ERX, select Quotation follow-ups and compare one proposed activity with the original quote.',
-              f'Gunakan <a href="{path}installation/">instalasi uji</a> yang memuat addon ERX. Pasang ERX secara terpisah, lalu berikan hak akses Penjualan dan tindak lanjut penawaran ERX kepada akun penjual uji. Pada perusahaan aktif, buka ERX, pilih Quotation follow-ups, lalu cocokkan satu usulan aktivitas dengan penawaran sumber.')}</p>
+        <p>{t(f'Install the optional ERX addon on a <a href="{path}installation/">test database</a>. Give an internal test user My work (<code>erx.group_work</code>). Open ERX, select My work and check the deadlines against assigned activities. This role does not require Sales access.',
+              f'Pasang addon opsional ERX di <a href="{path}installation/">basis data uji</a>. Berikan akses My work (<code>erx.group_work</code>) kepada pengguna internal uji. Buka ERX, pilih Pekerjaan saya, lalu cocokkan tenggat dengan aktivitas pengguna itu. Peran ini tidak memerlukan akses Penjualan.')}</p>
+        <h3>{t("Test sales access separately", "Uji akses penjualan secara terpisah")}</h3>
+        <p>{t("Quotation follow-ups (<code>erx.group_user</code>) includes My work. The seller also needs Sales permissions. In ERX, open Quotation follow-ups and compare the proposed activity with the original quote.",
+              "Peran Quotation follow-ups (<code>erx.group_user</code>) mencakup Pekerjaan saya. Penjual tetap memerlukan hak akses Penjualan. Di ERX, buka Quotation follow-ups dan cocokkan usulan aktivitas dengan penawaran sumber.")}</p>
         <h3>{t("Scope and authority", "Cakupan dan wewenang")}</h3>
         <p>{t("Compare the counts with the original documents. Switch company and role, then confirm that the user cannot act on records outside their scope. An internal reminder gives no authority to change prices, confirm an order or contact a customer.",
               "Cocokkan jumlah dengan dokumen sumber. Ganti perusahaan dan peran, lalu pastikan pengguna hanya bisa bertindak sesuai haknya. Pengingat internal tidak memberikan wewenang untuk mengubah harga, mengonfirmasi pesanan atau menghubungi pelanggan.")}</p>
@@ -147,7 +169,7 @@ def feature(t, path, picture):
     </section>
     <section class="wrap x-background">
       <h2>{t("How the industry uses ERX", "ERX dalam praktik industri")}</h2>
-      <p>{t(f'In July 2026, <a href="{GARTNER}">Gartner</a> described ERX as the convergence of connected data, embedded analysis and automation. For a related example, <a href="{MICROSOFT}">Microsoft documents how Sales Order Agent</a> presents quotes and orders for review. The ERPForAll pilot focuses on internal work before a quotation expires.',
+      <p>{t(f'In July 2026, <a href="{GARTNER}">Gartner</a> described ERX as the convergence of connected data, embedded analysis and automation. For a related example, <a href="{MICROSOFT}">Microsoft documents how Sales Order Agent</a> presents quotes and orders for review. The ERPForAll sales pilot focuses on internal work before a quotation expires.',
            f'Pada Juli 2026, <a href="{GARTNER}">Gartner</a> menjelaskan ERX sebagai perpaduan data yang terhubung, analisis di dalam proses kerja, dan otomasi. Sebagai pembanding, <a href="{MICROSOFT}">panduan Sales Order Agent dari Microsoft</a> menunjukkan cara pengguna meninjau usulan penawaran dan pesanan.')}</p>
     </section>
     <section class="wrap related">
