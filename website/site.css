@@ -86,7 +86,15 @@ p { color: var(--body); text-wrap: pretty }
 header { position: sticky; top: 0; z-index: 5; border-bottom: 1px solid var(--cloud); background: var(--surface) }
 .bar { justify-content: space-between; min-height: var(--bar) }
 .brand { width: 9.35rem }
-.tools { gap: 1.65rem }
+.tools { gap: 1.35rem }
+.github { display: inline-flex; justify-content: center; align-items: center; gap: .48rem; min-height: 2.75rem; min-width: 2.5rem }
+.github b { font-size: .9rem; font-weight: 630 }
+.github span { display: block; width: 1.4rem; height: 1.4rem; background: currentColor; mask: url("/assets/github.svg") center / contain no-repeat; -webkit-mask: url("/assets/github.svg") center / contain no-repeat }
+.tools .github:hover { color: var(--action) }
+.links .github { min-height: 1.9rem }
+.links .github span { width: 1.15rem; height: 1.15rem }
+@media (max-width: 76rem) { .tools .github b { display: none } }
+@media (forced-colors: active) { .github span { background: LinkText; forced-color-adjust: none } }
 nav { gap: clamp(1rem, 2.3vw, 2.3rem) }
 nav a { font-size: .91rem; font-weight: 570; min-height: 2.75rem; gap: .15rem }
 nav a[aria-current] { color: var(--action) }
@@ -265,12 +273,12 @@ html:has(dialog[open]) { overflow:hidden }
   h1 { font-size: 4.55vw }
   .act { gap:1.3rem }
   .platform .wrap,.enterprise,.portal .wrap { gap:6% }
-  nav { gap:1.05rem }
+  nav { gap:.86rem }
   .start { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:4% }
   .overview p,.apps > p { font-size: 1rem }
 }
 
-@media (max-width: 58rem) {
+@media (max-width: 61rem) {
   :root { --bar:4.35rem; --gutter:5vw }
   .bar { flex-wrap:wrap }
   .tools { height:var(--bar); gap:1.1rem }
@@ -305,7 +313,7 @@ html:has(dialog[open]) { overflow:hidden }
 @media (max-width: 43rem) {
   :root { --bar:4.2rem; --gutter: max(1.12rem, 5vw); --pad:3.9rem }
   .bar .brand { width:min(33vw,8rem) }
-  .tools { gap: .95rem }
+  .tools { gap: clamp(.32rem,1.6vw,.9rem) }
   .tools .cta { font-size:.83rem; min-height:2.45rem; padding-inline:.85rem }
   .locale { font-size:.82rem; gap:.24rem }
   .locale svg { width:1rem }
@@ -355,9 +363,10 @@ html:has(dialog[open]) { overflow:hidden }
   .links a { line-height:2.4 }
 }
 
-@media (max-width: 24rem) {
+@media (max-width: 27rem) {
   .bar .brand { width:31vw }
-  .tools { gap:.69rem }
+  .tools { gap:.2rem }
+  .tools .github { min-width: 2.3rem }
   .tools .cta { padding-inline:.6rem; font-size:.77rem }
   .locale svg,.marker svg { display:none }
   .act { gap:.8rem }

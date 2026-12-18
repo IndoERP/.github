@@ -146,7 +146,9 @@ def build(lang):
         (t("Resources","Panduan"), [(base,guide),(repo+"/releases",t("Releases","Rilis")),(docs+"deployment.md",t("Deployment","Penerapan")),(docs+"development.md",t("Developer guide","Panduan pengembang")),(org+"/erpforall-agent-kit",t("Agent toolkit","Perangkat agen"))]),
         (labels["community"], [(repo,"GitHub"),(repo+"/discussions",t("Discussions","Diskusi")),(main+"CONTRIBUTING.md",t("Contribute","Berkontribusi")),(repo+"/issues",t("Issues","Laporan masalah")),(main+"SECURITY.md",t("Security policy","Kebijakan keamanan"))]),
     ]
-    footerlinks = "".join(f'<div><h3>{name}</h3>'+''.join(link(u,label) for u,label in items)+'</div>' for name,items in footer)
+    github_label = t("ERPForAll on GitHub", "ERPForAll di GitHub")
+    github = f'<a class="github" href="{repo}" aria-label="{github_label}" title="{github_label}"><span aria-hidden="true"></span><b>GitHub</b></a>'
+    footerlinks = "".join(f'<div><h3>{name}</h3>'+''.join(github if u == repo else link(u,label) for u,label in items)+'</div>' for name,items in footer)
     page = f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -178,7 +180,7 @@ def build(lang):
     <div class="wrap bar">
       {brand}
       <nav id="navigation" aria-label="{t("Main","Utama")}">{nav}</nav>
-      <div class="tools">{language}{link("#evaluate",labels["evaluate"],"cta small")}
+      <div class="tools">{github}{language}{link("#evaluate",labels["evaluate"],"cta small")}
         <button hidden class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu">{icon("menu")}{icon("close")}</button>
       </div>
     </div>

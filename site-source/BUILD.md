@@ -34,3 +34,5 @@ or select a language by country.
   under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
   Both page footers credit [DB-IP](https://db-ip.com/). No geolocation
   database or requests to a geolocation API are part of the static pages.
+- The [GitHub mark](https://github.com/primer/octicons/blob/main/icons/mark-github-24.svg)
+  comes from Primer Octicons, distributed under the [MIT License](../website/assets/octicons-LICENSE.txt).
