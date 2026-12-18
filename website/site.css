@@ -162,7 +162,7 @@ nav a[aria-current] { color: var(--action) }
 .intro > span { color: var(--body); font-size: .92rem }
 .showcase { display:grid; grid-template-columns: minmax(12rem, 25%) minmax(0,1fr); gap: 3.2vw; align-items: start }
 .selector { display: grid }
-.selector a { display:flex; align-items:center; padding: 0 1.1rem; min-height: clamp(3.1rem, 4.25vw, 4rem); font-weight: 575; letter-spacing: -.007em; font-size: clamp(1rem, 1.27vw, 1.2rem); border-radius: var(--radius); justify-content: space-between; gap: .45rem }
+.selector a { display:flex; align-items:center; padding: 0 1.1rem; min-height: clamp(2.85rem, 3.95vw, 3.6rem); font-weight: 575; letter-spacing: -.007em; font-size: clamp(1rem, 1.27vw, 1.2rem); border-radius: var(--radius); justify-content: space-between; gap: .45rem }
 .selector a:hover { background: var(--cloud) }
 .selector a[aria-current] { background: var(--sea); color: var(--white); font-weight: 695 }
 .selector a[aria-current]::after { content:""; display:block; width:.5em; height:.5em; border: solid var(--mint); border-width: 2px 2px 0 0; transform:rotate(45deg) }

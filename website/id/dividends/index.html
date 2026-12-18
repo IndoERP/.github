@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Menghitung hak dividen dalam grup perusahaan | ERPForAll</title>
+  <meta name="description" content="Uji pembagian dividen tunai di ERPForAll. Bedakan hak pemegang saham langsung dan kepemilikan tidak langsung, lalu periksa jurnal hasil persetujuan.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://erfora.org/id/dividends/">
+  <link rel="alternate" hreflang="en" href="https://erfora.org/en/dividends/">
+  <link rel="alternate" hreflang="id" href="https://erfora.org/id/dividends/">
+  <link rel="alternate" hreflang="x-default" href="https://erfora.org/en/dividends/">
+  <link rel="describedby" type="text/plain" href="/id/llms.txt">
+  <meta property="og:site_name" content="ERPForAll">
+  <meta property="og:title" content="Menghitung hak dividen dalam grup perusahaan | ERPForAll">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://erfora.org/id/dividends/">
+  <meta property="og:image" content="https://erfora.org/assets/dividends.png">
+  <meta property="og:image:alt" content="Rincian keputusan dividen">
+  <meta property="og:description" content="Uji pembagian dividen tunai di ERPForAll. Bedakan hak pemegang saham langsung dan kepemilikan tidak langsung, lalu periksa jurnal hasil persetujuan.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://erfora.org/#publisher","name":"IndoERP","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP"},{"@type":"WebSite","@id":"https://erfora.org/#website","url":"https://erfora.org/","name":"ERPForAll","inLanguage":["en","id"],"publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"SoftwareApplication","@id":"https://erfora.org/#software","name":"ERPForAll","applicationCategory":"BusinessApplication","operatingSystem":"Linux, macOS","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP/ERPForAll","publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"WebPage","@id":"https://erfora.org/id/dividends/#page","url":"https://erfora.org/id/dividends/","name":"Menghitung hak dividen dalam grup perusahaan","description":"Uji pembagian dividen tunai di ERPForAll. Bedakan hak pemegang saham langsung dan kepemilikan tidak langsung, lalu periksa jurnal hasil persetujuan.","inLanguage":"id","image":"https://erfora.org/assets/dividends.png","isPartOf":{"@id":"https://erfora.org/#website"},"about":{"@id":"https://erfora.org/#software"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ERPForAll","item":"https://erfora.org/id/"},{"@type":"ListItem","position":2,"name":"Menghitung hak dividen dalam grup perusahaan","item":"https://erfora.org/id/dividends/"}]}}]}</script>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+  <script defer src="/navigation.js"></script>
+  <link rel="stylesheet" href="/guides.css">
+</head>
+<body>
+  <a class="skip" href="#main">Langsung ke konten</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/id/" aria-label="ERPForAll"><img src="/assets/logo.svg" width="1920" height="510" alt="ERPForAll"></a>
+      <nav id="navigation" aria-label="Utama"><a href="/id/#assistant" class="">Asisten AI</a><a href="/id/#tour" class="">Tur produk</a><a href="/id/#enterprise" class="">Enterprise</a><a href="/id/#applications" class="">Aplikasi</a><a href="/id/docs/" class="">Dokumentasi<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></nav>
+      <div class="tools"><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll di GitHub" title="ERPForAll di GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a class="locale" href="/en/dividends/?lang=en" lang="en" hreflang="en" title="English" aria-label="English"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg> EN</a><a href="/id/#evaluate" class="cta small">Mulai</a>
+        <button hidden class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><svg aria-hidden="true" class="i-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg><svg aria-hidden="true" class="i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      </div>
+    </div>
+  </header>
+<main id="main" class="guide"><div class="guide-head"><div class="wrap">
+          <div class="crumbs"><a href="/id/">ERPForAll</a><span aria-hidden="true">/</span><a href="/id/applications/">Aplikasi bisnis</a></div>
+          <h1>Menghitung hak dividen dalam grup perusahaan</h1><p>Uji pembagian dividen tunai di ERPForAll. Bedakan hak pemegang saham langsung dan kepemilikan tidak langsung, lalu periksa jurnal hasil persetujuan.</p>
+        </div></div>
+            <div class="wrap guide-body">
+              <aside>
+                <div class="takeaway"><strong>Yang perlu diperhatikan</strong>
+                  <p>Usulan ini masih ditinjau. Empat pemegang saham akan menerima USD 78.400 setelah potongan USD 1.600. Dua tarif berbeda menghasilkan potongan yang sama, masing-masing USD 800, karena dasar perhitungannya berbeda.</p></div>
+                <div class="guide-links"><strong>Keuangan dan ritel</strong><a href="#part-1">Siapa yang berhak menerima pembayaran?</a><a href="#part-2">Bandingkan hak langsung dan tidak langsung</a><a href="#part-3">Periksa jurnal sebelum pembayaran</a></div>
+              </aside>
+              <article><figure class="guide-shot">
+              <a href="/assets/dividends.png" aria-label="Buka tampilan penuh · Rincian keputusan dividen">
+              <img src="/assets/dividends.png" alt="Rincian keputusan dividen" fetchpriority="high"></a>
+              <figcaption>Rincian keputusan dividen · Ruang kerja demo</figcaption>
+            </figure><section id="part-1"><h2>Siapa yang berhak menerima pembayaran?</h2><p>Perusahaan uji akan membagikan dividen tunai bruto Rp80 juta. Perusahaan induk memiliki 60 persen saham dan investor luar memiliki 40 persen. Seseorang memegang seperempat saham induk. Apakah penerbit dividen juga berutang kepada orang tersebut?</p><p>Pasang Shareholders &amp; Dividends. Di Shareholder Registers, masukkan dua pemegang saham langsung penerbit. Tautkan kontak induk ke data perusahaannya. Gunakan tarif pemotongan nol untuk latihan ini. Pastikan total kepemilikan 100 persen sebelum mengonfirmasi daftar. Catat pemegang saham induk dalam daftar terpisah.</p></section><section id="part-2"><h2>Bandingkan hak langsung dan tidak langsung</h2><p>Buat keputusan dividen dengan nilai bruto, tanggal pencatatan pemegang saham, tanggal deklarasi dan jatuh tempo. Pilih jurnal, akun ekuitas dan akun utang dividen. Calculate &amp; Submit menggunakan daftar terkonfirmasi terakhir yang berlaku pada tanggal pencatatan.</p><p>Hak bruto induk sebesar Rp48 juta dan hak investor luar Rp32 juta. Group Ownership menunjukkan kepentingan tidak langsung senilai Rp12 juta bagi pemegang seperempat saham induk. Penerbit tetap hanya memiliki dua penerima langsung.</p></section><section id="part-3"><h2>Periksa jurnal sebelum pembayaran</h2><p>Minta administrator akuntansi yang berbeda dari penyusun keputusan untuk menyetujuinya. Setelah dibukukan, pastikan satu jurnal mencatat total utang dividen Rp80 juta. Jika induk ingin membagikan dividen lagi, induk perlu membuat keputusan tersendiri. Periksa kedua penerima langsung di Posted Dividends.</p><p>Tim keuangan menetapkan nilai dan tarif pemotongan yang disetujui. Alur ini mencakup satu pembagian tunai secara proporsional. Transfer bank dan pembukuan di sisi penerima dilakukan terpisah.</p></section></article>
+            </div>
+            <section class="wrap related"><h2>Panduan terkait</h2>
+              <div class="guide-list"><a href="/id/pos/"><b>Kasir dan rekonsiliasi uang tunai</b><p>Buka sif kasir, terima pembayaran gabungan, catat retur, dan cocokkan uang tunai saat penutupan. Tinjau struk cabang yang terlambat masuk.</p></a><a href="/id/restaurants/"><b>Layanan meja, tiket dapur, dan tagihan restoran</b><p>Ikuti pesanan meja dari kasir ke dapur dan bar, tambahkan hidangan, lalu bagi tagihan. Periksa pembayaran yang masih tertunda sebelum memakai meja kembali.</p></a></div></section>
+            </main>
+  <footer id="community">
+    <div class="wrap">
+      <div class="links">
+        <div>
+          <img src="/assets/logo-dark.svg" width="1920" height="510" alt="ERPForAll" loading="lazy">
+          <p>Proyek open source independen oleh <a href="/id/community/" class="">IndoERP</a>.</p>
+          <a href="/en/dividends/?lang=en" lang="en"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg>English</a>
+        </div>
+        <div><h3>Produk</h3><a href="/id/#assistant" class="">Asisten AI</a><a href="/id/#tour" class="">Tur produk</a><a href="/id/#enterprise" class="">Enterprise</a><a href="/id/#portal" class="">Portal</a><a href="/id/#applications" class="">Aplikasi</a><a href="/id/#platform" class="">Platform</a><a href="/id/#evaluate" class="">Mulai</a></div><div><h3>Panduan</h3><a href="/id/docs/" class="">Dokumentasi</a><a href="/id/releases/" class="">Rilis</a><a href="/id/deployment/" class="">Penerapan</a><a href="/id/development/" class="">Panduan pengembang</a><a href="/id/agent-kit/" class="">Perangkat agen</a></div><div><h3>Komunitas</h3><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll di GitHub" title="ERPForAll di GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a href="/id/community/" class="">Diskusi</a><a href="/id/contribute/" class="">Berkontribusi</a><a href="/id/issues/" class="">Laporan masalah</a><a href="/id/security/" class="">Kebijakan keamanan</a></div>
+      </div>
+      <div class="fine">
+        <span>Kontributor ERPForAll</span>
+        <a href="https://db-ip.com/" class="">Geolokasi IP oleh DB-IP</a>
+        <span><a href="/id/licenses/mit/" class="">MIT</a> atau <a href="/id/licenses/apache/" class="">Apache 2.0</a> &nbsp; / &nbsp; <a href="/id/licenses/notices/" class="">Pemberitahuan pihak ketiga</a> &nbsp; / &nbsp; <a href="/id/licenses/fonts/" class="">Lisensi fon</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

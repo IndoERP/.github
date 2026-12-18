@@ -88,6 +88,7 @@ def assistant(lang):
             <div aria-live="polite" aria-atomic="true">{''.join(panels)}</div>
           </div>
         </div>
+        <a class="a-more" href="/{lang}/ai-assistant/">{tr("Panduan Asisten AI dan Canvas", "Guide to AI Assistant and Canvas")} <span aria-hidden="true">→</span></a>
         <div class="a-notes">
           <p><strong>{tr("Buka kembali dari riwayat", "Return to your dashboard")}</strong>{tr("Judul, susunan panel, dan jenis grafik tetap sama. Angka dibaca ulang sesuai hak akses saat ini.",
             "Reopen a conversation with its dashboard title, panel layout and chart choices intact. Figures refresh under current permissions.")}</p>

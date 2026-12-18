@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Alur persetujuan dan kotak masuk pemeriksa | ERPForAll</title>
+  <meta name="description" content="Susun persetujuan per perusahaan, uji batas nilai transaksi, dan telusuri keputusan dari kotak masuk pemeriksa hingga dokumen asal.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://erfora.org/id/approvals/">
+  <link rel="alternate" hreflang="en" href="https://erfora.org/en/approvals/">
+  <link rel="alternate" hreflang="id" href="https://erfora.org/id/approvals/">
+  <link rel="alternate" hreflang="x-default" href="https://erfora.org/en/approvals/">
+  <link rel="describedby" type="text/plain" href="/id/llms.txt">
+  <meta property="og:site_name" content="ERPForAll">
+  <meta property="og:title" content="Alur persetujuan dan kotak masuk pemeriksa | ERPForAll">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://erfora.org/id/approvals/">
+  <meta property="og:image" content="https://erfora.org/assets/approvals.png">
+  <meta property="og:image:alt" content="Aturan alur persetujuan">
+  <meta property="og:description" content="Susun persetujuan per perusahaan, uji batas nilai transaksi, dan telusuri keputusan dari kotak masuk pemeriksa hingga dokumen asal.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://erfora.org/#publisher","name":"IndoERP","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP"},{"@type":"WebSite","@id":"https://erfora.org/#website","url":"https://erfora.org/","name":"ERPForAll","inLanguage":["en","id"],"publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"SoftwareApplication","@id":"https://erfora.org/#software","name":"ERPForAll","applicationCategory":"BusinessApplication","operatingSystem":"Linux, macOS","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP/ERPForAll","publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"WebPage","@id":"https://erfora.org/id/approvals/#page","url":"https://erfora.org/id/approvals/","name":"Alur persetujuan dan kotak masuk pemeriksa","description":"Susun persetujuan per perusahaan, uji batas nilai transaksi, dan telusuri keputusan dari kotak masuk pemeriksa hingga dokumen asal.","inLanguage":"id","image":"https://erfora.org/assets/approvals.png","isPartOf":{"@id":"https://erfora.org/#website"},"about":{"@id":"https://erfora.org/#software"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ERPForAll","item":"https://erfora.org/id/"},{"@type":"ListItem","position":2,"name":"Alur persetujuan dan kotak masuk pemeriksa","item":"https://erfora.org/id/approvals/"}]}}]}</script>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+  <script defer src="/navigation.js"></script>
+  <link rel="stylesheet" href="/guides.css">
+</head>
+<body>
+  <a class="skip" href="#main">Langsung ke konten</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/id/" aria-label="ERPForAll"><img src="/assets/logo.svg" width="1920" height="510" alt="ERPForAll"></a>
+      <nav id="navigation" aria-label="Utama"><a href="/id/#assistant" class="">Asisten AI</a><a href="/id/#tour" class="">Tur produk</a><a href="/id/#enterprise" class="">Enterprise</a><a href="/id/#applications" class="">Aplikasi</a><a href="/id/docs/" class="">Dokumentasi<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></nav>
+      <div class="tools"><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll di GitHub" title="ERPForAll di GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a class="locale" href="/en/approvals/?lang=en" lang="en" hreflang="en" title="English" aria-label="English"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg> EN</a><a href="/id/#evaluate" class="cta small">Mulai</a>
+        <button hidden class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><svg aria-hidden="true" class="i-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg><svg aria-hidden="true" class="i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      </div>
+    </div>
+  </header>
+<main id="main" class="guide"><div class="guide-head"><div class="wrap">
+          <div class="crumbs"><a href="/id/">ERPForAll</a><span aria-hidden="true">/</span><a href="/id/applications/">Aplikasi bisnis</a></div>
+          <h1>Alur persetujuan dan kotak masuk pemeriksa</h1><p>Susun persetujuan per perusahaan, uji batas nilai transaksi, dan telusuri keputusan dari kotak masuk pemeriksa hingga dokumen asal.</p>
+        </div></div>
+            <div class="wrap guide-body">
+              <aside>
+                <div class="takeaway"><strong>Yang perlu diperhatikan</strong>
+                  <p>Aturan aktif ini mencakup tindakan destruktif yang diajukan agen pada semua model. Uji apakah orang kedua harus meninjau permintaan sebelum tindakan dapat dijalankan.</p></div>
+                <div class="guide-links"><strong>Operasional perusahaan</strong><a href="#part-1">Tentukan tindakan yang perlu persetujuan</a><a href="#part-2">Uji nilai tepat di bawah dan pada ambang batas</a><a href="#part-3">Periksa langkah setelah persetujuan terakhir</a></div>
+              </aside>
+              <article><figure class="guide-shot">
+              <a href="/assets/approvals.png" aria-label="Buka tampilan penuh · Aturan alur persetujuan">
+              <img src="/assets/approvals.png" alt="Aturan alur persetujuan" fetchpriority="high"></a>
+              <figcaption>Aturan alur persetujuan · Ruang kerja demo</figcaption>
+            </figure><section id="part-1"><h2>Tentukan tindakan yang perlu persetujuan</h2><p>Tim keuangan menginginkan pemeriksaan tambahan untuk nota kredit pelanggan bernilai besar. Aktifkan integrasi akuntansi, pilih perusahaan, dan buat alur persetujuan dokumen untuk pembukuan nota kredit pelanggan. Batasi aturan pada jenis dokumen itu agar faktur biasa tetap mengikuti proses sebelumnya.</p><p>Tentukan pemeriksa pada setiap tahap. Mereka memerlukan akses ke dokumen sumber dan kewenangan bisnis untuk mengambil keputusan. Administrator yang mengatur alur belum tentu berwenang menyetujui transaksi.</p></section><section id="part-2"><h2>Uji nilai tepat di bawah dan pada ambang batas</h2><p>Sebagai contoh kebijakan, wajibkan pemeriksaan oleh bagian Akuntansi untuk seluruh nota kredit dan tambahkan bagian Keuangan mulai Rp10 juta. Uji nilai Rp9.999.999 dan Rp10.000.000. Hanya nota kredit kedua yang seharusnya masuk ke bagian Keuangan. Perusahaan dapat memilih batas sesuai kebutuhannya.</p><p>Pengaju memantau perkembangan dari daftar permintaan pribadi. Pemeriksa membuka kotak masuk persetujuan, membaca nilai serta lampiran pada dokumen asal, lalu menyetujui atau memberi alasan saat mengembalikan dokumen.</p></section><section id="part-3"><h2>Periksa langkah setelah persetujuan terakhir</h2><p>Dalam pengaturan awal, pengaju kembali ke dokumen untuk menyelesaikan pembukuan. Alur tertentu mendukung pelaksanaan otomatis jika pemroses tugas berjalan.</p><p>Ubah nilai saat pemeriksaan untuk melihat kapan keputusan baru diperlukan. Tanda tangan sebelumnya tetap terkait dengan siklus persetujuan awal. Selesaikan atau tarik permintaan yang masih berjalan sebelum menerbitkan kebijakan pengganti. Selama revisi baru masih berupa draf, aturan sebelumnya tetap berlaku. Periksa kembali syarat nilai transaksi dan daftar pemeriksa sebelum menerbitkan perubahan tersebut.</p></section></article>
+            </div>
+            <section class="wrap related"><h2>Panduan terkait</h2>
+              <div class="guide-list"><a href="/id/documents/"><b>Versi dokumen dan tanda tangan PDF</b><p>Atur akses ke berkas bisnis, pulihkan versi sebelumnya, dan minta tanda tangan pada PDF tertentu. Periksa salinan akhir serta bukti penandatanganan.</p></a><a href="/id/ai-assistant/"><b>Menguji dasbor penjualan di AI Assistant</b><p>Telusuri lima pesanan dari chat ke Canvas ERPForAll. Cocokkan hasilnya dengan data penjualan, buka riwayat, lalu uji akses rekan satu tim.</p></a></div></section>
+            </main>
+  <footer id="community">
+    <div class="wrap">
+      <div class="links">
+        <div>
+          <img src="/assets/logo-dark.svg" width="1920" height="510" alt="ERPForAll" loading="lazy">
+          <p>Proyek open source independen oleh <a href="/id/community/" class="">IndoERP</a>.</p>
+          <a href="/en/approvals/?lang=en" lang="en"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg>English</a>
+        </div>
+        <div><h3>Produk</h3><a href="/id/#assistant" class="">Asisten AI</a><a href="/id/#tour" class="">Tur produk</a><a href="/id/#enterprise" class="">Enterprise</a><a href="/id/#portal" class="">Portal</a><a href="/id/#applications" class="">Aplikasi</a><a href="/id/#platform" class="">Platform</a><a href="/id/#evaluate" class="">Mulai</a></div><div><h3>Panduan</h3><a href="/id/docs/" class="">Dokumentasi</a><a href="/id/releases/" class="">Rilis</a><a href="/id/deployment/" class="">Penerapan</a><a href="/id/development/" class="">Panduan pengembang</a><a href="/id/agent-kit/" class="">Perangkat agen</a></div><div><h3>Komunitas</h3><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll di GitHub" title="ERPForAll di GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a href="/id/community/" class="">Diskusi</a><a href="/id/contribute/" class="">Berkontribusi</a><a href="/id/issues/" class="">Laporan masalah</a><a href="/id/security/" class="">Kebijakan keamanan</a></div>
+      </div>
+      <div class="fine">
+        <span>Kontributor ERPForAll</span>
+        <a href="https://db-ip.com/" class="">Geolokasi IP oleh DB-IP</a>
+        <span><a href="/id/licenses/mit/" class="">MIT</a> atau <a href="/id/licenses/apache/" class="">Apache 2.0</a> &nbsp; / &nbsp; <a href="/id/licenses/notices/" class="">Pemberitahuan pihak ketiga</a> &nbsp; / &nbsp; <a href="/id/licenses/fonts/" class="">Lisensi fon</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

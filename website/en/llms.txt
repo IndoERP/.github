@@ -1,0 +1,67 @@
+# ERPForAll
+
+> Explore ERPForAll, a self-hosted open-source ERP with AI dashboards, inventory accounting, group consolidation and portals for customers and job applicants.
+
+Early development. The public product tour uses demo data. Features depend on installed apps, company settings and permissions.
+
+- [ERPForAll](https://erfora.org/en/)
+- [Documentation](https://erfora.org/en/docs/)
+- [Business applications](https://erfora.org/en/applications/)
+
+## Sales and service
+
+- [CRM, quotations and sales orders](https://erfora.org/en/sales/)
+- [Email campaigns and consent](https://erfora.org/en/email-marketing/)
+- [Helpdesk queues and after-sales service](https://erfora.org/en/helpdesk/)
+- [Test customer support and careers in the portal](https://erfora.org/en/portal/)
+- [Customer surveys and scored assessments](https://erfora.org/en/surveys/)
+
+## Supply chain
+
+- [Purchase requests and budget control](https://erfora.org/en/purchasing/)
+- [Inventory, warehouse transfers and lot tracking](https://erfora.org/en/inventory/)
+- [Three-way matching for vendor bills](https://erfora.org/en/matching/)
+- [Production planning and the shop floor](https://erfora.org/en/manufacturing/)
+
+## Finance and retail
+
+- [Track an invoice paid in two instalments](https://erfora.org/en/accounting/)
+- [Trace a monthly expense increase to its source](https://erfora.org/en/financial-reports/)
+- [Compare FIFO and moving average in Posting Book](https://erfora.org/en/posting-book/)
+- [Reconcile a sale within a group of companies](https://erfora.org/en/consolidation/)
+- [Trace a cash dividend through a holding company](https://erfora.org/en/dividends/)
+- [Point of sale and cash reconciliation](https://erfora.org/en/pos/)
+- [Restaurant tables, kitchen tickets and billing](https://erfora.org/en/restaurants/)
+
+## People and projects
+
+- [Follow a hire from vacancy to onboarding](https://erfora.org/en/recruitment/)
+- [Check an expense claim and its reimbursement](https://erfora.org/en/expenses/)
+- [Check an overnight shift in HR attendance](https://erfora.org/en/attendance/)
+- [Verify a first payslip for a partial month](https://erfora.org/en/payroll/)
+- [Project delivery, tasks and billable time](https://erfora.org/en/projects/)
+
+## Company operations
+
+- [Approval workflows and the review inbox](https://erfora.org/en/approvals/)
+- [Document versions and PDF signatures](https://erfora.org/en/documents/)
+- [Test a sales dashboard in AI Assistant](https://erfora.org/en/ai-assistant/)
+- [Design and test a multipage quotation](https://erfora.org/en/report-designer/)
+
+## Installation and operations
+
+- [Install your first ERPForAll workspace](https://erfora.org/en/installation/)
+- [Deploy ERPForAll on a Linux server](https://erfora.org/en/deployment/)
+- [Restore a workspace and its attachments](https://erfora.org/en/backups/)
+- [Who can see and approve a purchase?](https://erfora.org/en/access/)
+- [Configure the AI Assistant for each company](https://erfora.org/en/ai-configuration/)
+- [Choose and verify an ERPForAll release](https://erfora.org/en/releases/)
+
+## Development and community
+
+- [Build an ERPForAll addon](https://erfora.org/en/development/)
+- [Develop addons with the ERPForAll Agent Kit](https://erfora.org/en/agent-kit/)
+- [Work with the ERPForAll community](https://erfora.org/en/community/)
+- [Contribute a change to ERPForAll](https://erfora.org/en/contribute/)
+- [Report a reproducible ERPForAll issue](https://erfora.org/en/issues/)
+- [Report a security concern privately](https://erfora.org/en/security/)

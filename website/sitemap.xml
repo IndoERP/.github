@@ -1,5 +1,531 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://erfora.org/en/</loc></url>
-  <url><loc>https://erfora.org/id/</loc></url>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://erfora.org/en/access/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/access/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/access/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/access/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/accounting/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/accounting/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/accounting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/accounting/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/agent-kit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/agent-kit/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/agent-kit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/agent-kit/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/ai-assistant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/ai-assistant/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/ai-assistant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/ai-assistant/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/ai-configuration/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/ai-configuration/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/ai-configuration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/ai-configuration/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/applications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/applications/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/applications/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/applications/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/approvals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/approvals/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/approvals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/approvals/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/attendance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/attendance/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/attendance/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/attendance/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/backups/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/backups/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/backups/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/backups/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/community/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/community/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/community/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/community/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/consolidation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/consolidation/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/consolidation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/consolidation/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/contribute/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/contribute/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/contribute/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/contribute/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/deployment/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/deployment/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/deployment/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/deployment/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/development/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/development/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/development/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/development/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/dividends/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/dividends/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/dividends/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/dividends/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/docs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/docs/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/docs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/docs/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/documents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/documents/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/documents/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/documents/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/email-marketing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/email-marketing/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/email-marketing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/email-marketing/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/expenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/expenses/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/expenses/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/expenses/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/financial-reports/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/financial-reports/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/financial-reports/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/financial-reports/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/helpdesk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/helpdesk/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/helpdesk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/helpdesk/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/installation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/installation/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/installation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/installation/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/inventory/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/inventory/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/inventory/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/inventory/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/issues/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/issues/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/issues/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/issues/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/licenses/apache/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/licenses/apache/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/licenses/apache/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/licenses/apache/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/licenses/fonts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/licenses/fonts/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/licenses/fonts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/licenses/fonts/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/licenses/mit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/licenses/mit/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/licenses/mit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/licenses/mit/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/licenses/notices/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/licenses/notices/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/licenses/notices/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/licenses/notices/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/manufacturing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/manufacturing/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/manufacturing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/manufacturing/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/matching/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/matching/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/matching/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/matching/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/payroll/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/payroll/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/payroll/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/payroll/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/portal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/portal/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/portal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/portal/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/pos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/pos/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/pos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/pos/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/posting-book/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/posting-book/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/posting-book/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/posting-book/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/projects/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/projects/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/projects/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/purchasing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/purchasing/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/purchasing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/purchasing/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/recruitment/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/recruitment/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/recruitment/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/recruitment/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/releases/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/releases/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/releases/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/releases/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/report-designer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/report-designer/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/report-designer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/report-designer/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/restaurants/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/sales/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/sales/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/sales/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/sales/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/security/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/security/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/security/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/en/surveys/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/surveys/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/surveys/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/surveys/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/access/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/access/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/access/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/access/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/accounting/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/accounting/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/accounting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/accounting/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/agent-kit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/agent-kit/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/agent-kit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/agent-kit/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/ai-assistant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/ai-assistant/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/ai-assistant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/ai-assistant/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/ai-configuration/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/ai-configuration/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/ai-configuration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/ai-configuration/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/applications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/applications/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/applications/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/applications/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/approvals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/approvals/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/approvals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/approvals/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/attendance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/attendance/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/attendance/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/attendance/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/backups/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/backups/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/backups/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/backups/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/community/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/community/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/community/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/community/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/consolidation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/consolidation/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/consolidation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/consolidation/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/contribute/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/contribute/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/contribute/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/contribute/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/deployment/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/deployment/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/deployment/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/deployment/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/development/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/development/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/development/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/development/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/dividends/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/dividends/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/dividends/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/dividends/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/docs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/docs/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/docs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/docs/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/documents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/documents/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/documents/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/documents/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/email-marketing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/email-marketing/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/email-marketing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/email-marketing/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/expenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/expenses/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/expenses/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/expenses/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/financial-reports/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/financial-reports/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/financial-reports/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/financial-reports/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/helpdesk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/helpdesk/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/helpdesk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/helpdesk/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/installation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/installation/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/installation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/installation/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/inventory/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/inventory/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/inventory/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/inventory/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/issues/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/issues/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/issues/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/issues/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/licenses/apache/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/licenses/apache/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/licenses/apache/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/licenses/apache/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/licenses/fonts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/licenses/fonts/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/licenses/fonts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/licenses/fonts/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/licenses/mit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/licenses/mit/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/licenses/mit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/licenses/mit/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/licenses/notices/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/licenses/notices/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/licenses/notices/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/licenses/notices/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/manufacturing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/manufacturing/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/manufacturing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/manufacturing/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/matching/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/matching/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/matching/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/matching/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/payroll/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/payroll/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/payroll/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/payroll/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/portal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/portal/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/portal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/portal/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/pos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/pos/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/pos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/pos/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/posting-book/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/posting-book/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/posting-book/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/posting-book/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/projects/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/projects/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/projects/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/purchasing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/purchasing/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/purchasing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/purchasing/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/recruitment/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/recruitment/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/recruitment/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/recruitment/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/releases/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/releases/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/releases/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/releases/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/report-designer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/report-designer/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/report-designer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/report-designer/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/restaurants/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/sales/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/sales/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/sales/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/sales/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/security/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/security/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/security/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/surveys/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/surveys/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/surveys/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/surveys/" />
+  </url>
 </urlset>

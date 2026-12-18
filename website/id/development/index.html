@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Membuat addon ERPForAll | ERPForAll</title>
+  <meta name="description" content="Rancang pencatatan referensi pemasok per perusahaan. Pilih addon deklaratif atau Rust, lalu uji pemasangan, hak akses, dan pembaruan.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://erfora.org/id/development/">
+  <link rel="alternate" hreflang="en" href="https://erfora.org/en/development/">
+  <link rel="alternate" hreflang="id" href="https://erfora.org/id/development/">
+  <link rel="alternate" hreflang="x-default" href="https://erfora.org/en/development/">
+  <link rel="describedby" type="text/plain" href="/id/llms.txt">
+  <meta property="og:site_name" content="ERPForAll">
+  <meta property="og:title" content="Membuat addon ERPForAll | ERPForAll">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://erfora.org/id/development/">
+  <meta property="og:image" content="https://erfora.org/assets/development.png">
+  <meta property="og:image:alt" content="Daftar tampilan di View Editor">
+  <meta property="og:description" content="Rancang pencatatan referensi pemasok per perusahaan. Pilih addon deklaratif atau Rust, lalu uji pemasangan, hak akses, dan pembaruan.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://erfora.org/#publisher","name":"IndoERP","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP"},{"@type":"WebSite","@id":"https://erfora.org/#website","url":"https://erfora.org/","name":"ERPForAll","inLanguage":["en","id"],"publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"SoftwareApplication","@id":"https://erfora.org/#software","name":"ERPForAll","applicationCategory":"BusinessApplication","operatingSystem":"Linux, macOS","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP/ERPForAll","publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"WebPage","@id":"https://erfora.org/id/development/#page","url":"https://erfora.org/id/development/","name":"Membuat addon ERPForAll","description":"Rancang pencatatan referensi pemasok per perusahaan. Pilih addon deklaratif atau Rust, lalu uji pemasangan, hak akses, dan pembaruan.","inLanguage":"id","image":"https://erfora.org/assets/development.png","isPartOf":{"@id":"https://erfora.org/#website"},"about":{"@id":"https://erfora.org/#software"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ERPForAll","item":"https://erfora.org/id/"},{"@type":"ListItem","position":2,"name":"Membuat addon ERPForAll","item":"https://erfora.org/id/development/"}]}}]}</script>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+  <script defer src="/navigation.js"></script>
+  <link rel="stylesheet" href="/guides.css">
+</head>
+<body>
+  <a class="skip" href="#main">Langsung ke konten</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/id/" aria-label="ERPForAll"><img src="/assets/logo.svg" width="1920" height="510" alt="ERPForAll"></a>
+      <nav id="navigation" aria-label="Utama"><a href="/id/#assistant" class="">Asisten AI</a><a href="/id/#tour" class="">Tur produk</a><a href="/id/#enterprise" class="">Enterprise</a><a href="/id/#applications" class="">Aplikasi</a><a href="/id/docs/" class="">Dokumentasi<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></nav>
+      <div class="tools"><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll di GitHub" title="ERPForAll di GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a class="locale" href="/en/development/?lang=en" lang="en" hreflang="en" title="English" aria-label="English"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg> EN</a><a href="/id/#evaluate" class="cta small">Mulai</a>
+        <button hidden class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><svg aria-hidden="true" class="i-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg><svg aria-hidden="true" class="i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      </div>
+    </div>
+  </header>
+<main id="main" class="guide"><div class="guide-head"><div class="wrap">
+          <div class="crumbs"><a href="/id/">ERPForAll</a><span aria-hidden="true">/</span><a href="/id/docs/">Dokumentasi</a></div>
+          <h1>Membuat addon ERPForAll</h1><p>Rancang pencatatan referensi pemasok per perusahaan. Pilih addon deklaratif atau Rust, lalu uji pemasangan, hak akses, dan pembaruan.</p>
+        </div></div>
+            <div class="wrap guide-body">
+              <aside>
+                <div class="takeaway"><strong>Yang perlu diperhatikan</strong>
+                  <p>Di antara 600 tampilan terpasang, model akun memiliki entri terpisah untuk formulir dan daftar. Cari berdasarkan model dan pilih daftar bila pengguna perlu membandingkan nilai beberapa baris sebelum membuka satu dokumen.</p></div>
+                <div class="guide-links"><strong>Pengembangan dan komunitas</strong><a href="#part-1">Mulai dari aturan bisnis</a><a href="#part-2">Pilih bentuk pengembangan</a><a href="#part-3">Uji layar dan izin bersama-sama</a><a href="#part-4">Uji pemasangan dan pembaruan</a></div>
+              </aside>
+              <article><figure class="guide-shot">
+              <a href="/assets/development.png" aria-label="Buka tampilan penuh · Daftar tampilan di View Editor">
+              <img src="/assets/development.png" alt="Daftar tampilan di View Editor" fetchpriority="high"></a>
+              <figcaption>Daftar tampilan di View Editor · Ruang kerja demo</figcaption>
+            </figure><section id="part-1"><h2>Mulai dari aturan bisnis</h2><p>Misalkan pemasok mengirim nomor referensi untuk setiap pengiriman. Dua perusahaan boleh menerima nomor yang sama, tetapi pencatatan dua kali dalam satu perusahaan harus menghasilkan pesan kesalahan yang jelas. Tinjau model yang tersedia. Jika dokumen penerimaan sudah memuat data yang diperlukan, cukup perluas model tersebut.</p><p>Gunakan istilah yang sudah dikenal tim penerimaan dari surat jalan sebagai nama kolom baru.</p></section><section id="part-2"><h2>Pilih bentuk pengembangan</h2><p>Addon deklaratif dapat mendefinisikan model dalam TOML serta menyediakan tampilan, hak akses, dan menu melalui berkas data. Untuk contoh ini, gunakan gabungan perusahaan dan nomor referensi sebagai kunci unik.</p><p>Jika proses membutuhkan metode khusus, gunakan addon Rust dengan SDK ERPForAll. Cantumkan dependensi pada manifes addon. Bangun ulang server ketika menambahkan paket Rust ke proyek.</p></section><section id="part-3"><h2>Uji layar dan izin bersama-sama</h2><p>Sediakan daftar, formulir, dan tindakan untuk membukanya bagi tim penerimaan. Masukkan nomor yang sama di dua perusahaan uji. Periksa apakah staf yang ditugaskan di satu perusahaan bisa mengelola datanya sendiri dan tidak bisa mengambil data perusahaan lain.</p></section><section id="part-4"><h2>Uji pemasangan dan pembaruan</h2><p>Coba pemasangan baru serta pembaruan dari versi sebelumnya. Periksa duplikasi pada data lama sebelum memberlakukan kunci unik. Tambahkan pengujian yang membedakan nomor ganda dalam satu perusahaan dengan nomor yang sah di perusahaan lain.</p></section></article>
+            </div>
+            <section class="wrap related"><h2>Panduan terkait</h2>
+              <div class="guide-list"><a href="/id/agent-kit/"><b>Mengembangkan addon dengan ERPForAll Agent Kit</b><p>Telusuri dependensi addon, periksa definisi model, dan pilih cakupan pengujian dengan alat pengembangan ERPForAll untuk agen pemrograman.</p></a><a href="/id/community/"><b>Bergabung dalam komunitas ERPForAll</b><p>Bahas kebutuhan bisnis di komunitas ERPForAll. Pelajari tempat bertanya, cara menyampaikan usulan, dan cara mengikuti perubahan hingga diuji.</p></a></div></section>
+            </main>
+  <footer id="community">
+    <div class="wrap">
+      <div class="links">
+        <div>
+          <img src="/assets/logo-dark.svg" width="1920" height="510" alt="ERPForAll" loading="lazy">
+          <p>Proyek open source independen oleh <a href="/id/community/" class="">IndoERP</a>.</p>
+          <a href="/en/development/?lang=en" lang="en"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg>English</a>
+        </div>
+        <div><h3>Produk</h3><a href="/id/#assistant" class="">Asisten AI</a><a href="/id/#tour" class="">Tur produk</a><a href="/id/#enterprise" class="">Enterprise</a><a href="/id/#portal" class="">Portal</a><a href="/id/#applications" class="">Aplikasi</a><a href="/id/#platform" class="">Platform</a><a href="/id/#evaluate" class="">Mulai</a></div><div><h3>Panduan</h3><a href="/id/docs/" class="">Dokumentasi</a><a href="/id/releases/" class="">Rilis</a><a href="/id/deployment/" class="">Penerapan</a><a href="/id/development/" class="">Panduan pengembang</a><a href="/id/agent-kit/" class="">Perangkat agen</a></div><div><h3>Komunitas</h3><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll di GitHub" title="ERPForAll di GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a href="/id/community/" class="">Diskusi</a><a href="/id/contribute/" class="">Berkontribusi</a><a href="/id/issues/" class="">Laporan masalah</a><a href="/id/security/" class="">Kebijakan keamanan</a></div>
+      </div>
+      <div class="fine">
+        <span>Kontributor ERPForAll</span>
+        <a href="https://db-ip.com/" class="">Geolokasi IP oleh DB-IP</a>
+        <span><a href="/id/licenses/mit/" class="">MIT</a> atau <a href="/id/licenses/apache/" class="">Apache 2.0</a> &nbsp; / &nbsp; <a href="/id/licenses/notices/" class="">Pemberitahuan pihak ketiga</a> &nbsp; / &nbsp; <a href="/id/licenses/fonts/" class="">Lisensi fon</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

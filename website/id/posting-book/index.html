@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Uji FIFO dan rata-rata bergerak di Posting Book | ERPForAll</title>
+  <meta name="description" content="Ikuti dua penerimaan dan satu pengiriman di ERPForAll. Hitung harga pokok penjualan serta nilai stok akhir, lalu cocokkan dengan buku besar.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://erfora.org/id/posting-book/">
+  <link rel="alternate" hreflang="en" href="https://erfora.org/en/posting-book/">
+  <link rel="alternate" hreflang="id" href="https://erfora.org/id/posting-book/">
+  <link rel="alternate" hreflang="x-default" href="https://erfora.org/en/posting-book/">
+  <link rel="describedby" type="text/plain" href="/id/llms.txt">
+  <meta property="og:site_name" content="ERPForAll">
+  <meta property="og:title" content="Uji FIFO dan rata-rata bergerak di Posting Book | ERPForAll">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://erfora.org/id/posting-book/">
+  <meta property="og:image" content="https://erfora.org/assets/posting-book.png">
+  <meta property="og:image:alt" content="Pengaturan Posting Book persediaan">
+  <meta property="og:description" content="Ikuti dua penerimaan dan satu pengiriman di ERPForAll. Hitung harga pokok penjualan serta nilai stok akhir, lalu cocokkan dengan buku besar.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://erfora.org/#publisher","name":"IndoERP","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP"},{"@type":"WebSite","@id":"https://erfora.org/#website","url":"https://erfora.org/","name":"ERPForAll","inLanguage":["en","id"],"publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"SoftwareApplication","@id":"https://erfora.org/#software","name":"ERPForAll","applicationCategory":"BusinessApplication","operatingSystem":"Linux, macOS","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP/ERPForAll","publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"WebPage","@id":"https://erfora.org/id/posting-book/#page","url":"https://erfora.org/id/posting-book/","name":"Uji FIFO dan rata-rata bergerak di Posting Book","description":"Ikuti dua penerimaan dan satu pengiriman di ERPForAll. Hitung harga pokok penjualan serta nilai stok akhir, lalu cocokkan dengan buku besar.","inLanguage":"id","image":"https://erfora.org/assets/posting-book.png","isPartOf":{"@id":"https://erfora.org/#website"},"about":{"@id":"https://erfora.org/#software"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ERPForAll","item":"https://erfora.org/id/"},{"@type":"ListItem","position":2,"name":"Uji FIFO dan rata-rata bergerak di Posting Book","item":"https://erfora.org/id/posting-book/"}]}}]}</script>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+  <script defer src="/navigation.js"></script>
+  <link rel="stylesheet" href="/guides.css">
+</head>
+<body>
+  <a class="skip" href="#main">Langsung ke konten</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/id/" aria-label="ERPForAll"><img src="/assets/logo.svg" width="1920" height="510" alt="ERPForAll"></a>
+      <nav id="navigation" aria-label="Utama"><a href="/id/#assistant" class="">Asisten AI</a><a href="/id/#tour" class="">Tur produk</a><a href="/id/#enterprise" class="">Enterprise</a><a href="/id/#applications" class="">Aplikasi</a><a href="/id/docs/" class="">Dokumentasi<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></nav>
+      <div class="tools"><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll di GitHub" title="ERPForAll di GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a class="locale" href="/en/posting-book/?lang=en" lang="en" hreflang="en" title="English" aria-label="English"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg> EN</a><a href="/id/#evaluate" class="cta small">Mulai</a>
+        <button hidden class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><svg aria-hidden="true" class="i-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg><svg aria-hidden="true" class="i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      </div>
+    </div>
+  </header>
+<main id="main" class="guide"><div class="guide-head"><div class="wrap">
+          <div class="crumbs"><a href="/id/">ERPForAll</a><span aria-hidden="true">/</span><a href="/id/applications/">Aplikasi bisnis</a></div>
+          <h1>Uji FIFO dan rata-rata bergerak di Posting Book</h1><p>Ikuti dua penerimaan dan satu pengiriman di ERPForAll. Hitung harga pokok penjualan serta nilai stok akhir, lalu cocokkan dengan buku besar.</p>
+        </div></div>
+            <div class="wrap guide-body">
+              <aside>
+                <div class="takeaway"><strong>Yang perlu diperhatikan</strong>
+                  <p>Buku yang sudah terbit ini memakai biaya rata-rata bergerak per perusahaan dan produk. Perpindahan antar gudang dalam perusahaan yang sama tetap memakai satu kelompok biaya.</p></div>
+                <div class="guide-links"><strong>Keuangan dan ritel</strong><a href="#part-1">Buat dua perusahaan uji</a><a href="#part-2">Periksa akun sebelum menerbitkan buku</a><a href="#part-3">Terima 50 unit dan kirim 35 unit</a><a href="#part-4">Telusuri selisih Rp45.000</a><a class="cta" href="/id/#enterprise">Lihat contoh →</a></div>
+              </aside>
+              <article><figure class="guide-shot">
+              <a href="/assets/posting-book.png" aria-label="Buka tampilan penuh · Pengaturan Posting Book persediaan">
+              <img src="/assets/posting-book.png" alt="Pengaturan Posting Book persediaan" fetchpriority="high"></a>
+              <figcaption>Pengaturan Posting Book persediaan · Ruang kerja demo</figcaption>
+            </figure><section id="part-1"><h2>Buat dua perusahaan uji</h2><p>Mengapa nilai persediaan bisa berbeda padahal jumlah barangnya sama? Gunakan dua perusahaan uji agar hanya metode biaya yang berbeda. Siapkan masing-masing dengan satu gudang dan satu produk tanpa saldo awal.</p><p>Pasang Inventory Accounting. Di setiap perusahaan, buat Posting Book untuk buku besar utama. Pilih Company and product sebagai lingkup biaya. Tetapkan tanggal berlaku sebelum penerimaan pertama. Gunakan FIFO di perusahaan pertama dan rata-rata bergerak di perusahaan kedua.</p></section><section id="part-2"><h2>Periksa akun sebelum menerbitkan buku</h2><p>Pilih jurnal dan tentukan akun persediaan, barang diterima yang belum ditagih, harga pokok penjualan serta selisih stok. Buka Preview Posting Accounts untuk produk uji. Periksa apakah aturan kategori mengubah akun persediaan yang akan digunakan. Setelah sesuai, terbitkan kedua buku.</p></section><section id="part-3"><h2>Terima 50 unit dan kirim 35 unit</h2><p>Di tiap perusahaan, terima 30 unit seharga Rp20.000 per unit, lalu 20 unit seharga Rp25.000 per unit. Setelah kedua penerimaan selesai, kirim 35 unit ke pelanggan. Abaikan pajak, ongkos angkut dan retur dalam latihan ini.</p><p>Dengan FIFO, pengiriman memakai 30 unit dari penerimaan pertama dan lima unit dari penerimaan kedua. Harga pokok penjualan mencapai Rp725.000. Sisa 15 unit bernilai Rp375.000.</p><p>Dengan rata-rata bergerak, total biaya Rp1.100.000 dibagi 50 unit menghasilkan Rp22.000 per unit. Harga pokok penjualan menjadi Rp770.000 dan nilai persediaan akhir Rp330.000.</p></section><section id="part-4"><h2>Telusuri selisih Rp45.000</h2><p>Buka Inventory to General Ledger pada tanggal batas yang sama. Dengan rata-rata bergerak, harga pokok penjualan lebih tinggi Rp45.000 dan stok akhir lebih rendah Rp45.000. Jika dijumlahkan, keduanya tetap Rp1.100.000 di tiap buku.</p><p>Jika saldo buku besar belum cocok, periksa Inventory Journal Queue dan telusuri distribusi biaya hingga ke pengiriman asal. Gunakan perusahaan uji terpisah karena perubahan metode dari atau ke FIFO saat ini mensyaratkan saldo stok nol.</p></section></article>
+            </div>
+            <section class="wrap related"><h2>Panduan terkait</h2>
+              <div class="guide-list"><a href="/id/consolidation/"><b>Menguji eliminasi transaksi antarperusahaan</b><p>Ikuti penjualan jasa dari induk ke anak perusahaan di ERPForAll. Cocokkan piutang, utang dan hasil eliminasi pada laporan konsolidasi grup.</p></a><a href="/id/dividends/"><b>Menghitung hak dividen dalam grup perusahaan</b><p>Uji pembagian dividen tunai di ERPForAll. Bedakan hak pemegang saham langsung dan kepemilikan tidak langsung, lalu periksa jurnal hasil persetujuan.</p></a></div></section>
+            </main>
+  <footer id="community">
+    <div class="wrap">
+      <div class="links">
+        <div>
+          <img src="/assets/logo-dark.svg" width="1920" height="510" alt="ERPForAll" loading="lazy">
+          <p>Proyek open source independen oleh <a href="/id/community/" class="">IndoERP</a>.</p>
+          <a href="/en/posting-book/?lang=en" lang="en"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg>English</a>
+        </div>
+        <div><h3>Produk</h3><a href="/id/#assistant" class="">Asisten AI</a><a href="/id/#tour" class="">Tur produk</a><a href="/id/#enterprise" class="">Enterprise</a><a href="/id/#portal" class="">Portal</a><a href="/id/#applications" class="">Aplikasi</a><a href="/id/#platform" class="">Platform</a><a href="/id/#evaluate" class="">Mulai</a></div><div><h3>Panduan</h3><a href="/id/docs/" class="">Dokumentasi</a><a href="/id/releases/" class="">Rilis</a><a href="/id/deployment/" class="">Penerapan</a><a href="/id/development/" class="">Panduan pengembang</a><a href="/id/agent-kit/" class="">Perangkat agen</a></div><div><h3>Komunitas</h3><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll di GitHub" title="ERPForAll di GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a href="/id/community/" class="">Diskusi</a><a href="/id/contribute/" class="">Berkontribusi</a><a href="/id/issues/" class="">Laporan masalah</a><a href="/id/security/" class="">Kebijakan keamanan</a></div>
+      </div>
+      <div class="fine">
+        <span>Kontributor ERPForAll</span>
+        <a href="https://db-ip.com/" class="">Geolokasi IP oleh DB-IP</a>
+        <span><a href="/id/licenses/mit/" class="">MIT</a> atau <a href="/id/licenses/apache/" class="">Apache 2.0</a> &nbsp; / &nbsp; <a href="/id/licenses/notices/" class="">Pemberitahuan pihak ketiga</a> &nbsp; / &nbsp; <a href="/id/licenses/fonts/" class="">Lisensi fon</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

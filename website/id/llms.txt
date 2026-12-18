@@ -1,0 +1,67 @@
+# ERPForAll
+
+> Jelajahi ERPForAll, ERP open source dengan dasbor AI, akuntansi persediaan, konsolidasi grup, serta portal pelanggan dan rekrutmen di infrastruktur Anda.
+
+Masih dalam pengembangan awal. Tur produk menggunakan data demo. Fitur mengikuti aplikasi yang dipasang, pengaturan perusahaan dan hak akses.
+
+- [ERPForAll](https://erfora.org/id/)
+- [Dokumentasi](https://erfora.org/id/docs/)
+- [Aplikasi bisnis](https://erfora.org/id/applications/)
+
+## Penjualan dan layanan
+
+- [CRM, penawaran, dan pesanan penjualan](https://erfora.org/id/sales/)
+- [Kampanye email dan persetujuan penerima](https://erfora.org/id/email-marketing/)
+- [Helpdesk dan layanan purnajual](https://erfora.org/id/helpdesk/)
+- [Uji layanan pelanggan dan rekrutmen di portal](https://erfora.org/id/portal/)
+- [Survei pelanggan dan evaluasi pelatihan](https://erfora.org/id/surveys/)
+
+## Rantai pasok
+
+- [Permintaan pembelian dan pengendalian anggaran](https://erfora.org/id/purchasing/)
+- [Persediaan, mutasi gudang, dan pelacakan lot](https://erfora.org/id/inventory/)
+- [Pencocokan tiga dokumen pembelian](https://erfora.org/id/matching/)
+- [Perencanaan produksi dan kegiatan pabrik](https://erfora.org/id/manufacturing/)
+
+## Keuangan dan ritel
+
+- [Menelusuri pelunasan faktur dalam dua tahap](https://erfora.org/id/accounting/)
+- [Menelusuri kenaikan biaya di laporan keuangan](https://erfora.org/id/financial-reports/)
+- [Uji FIFO dan rata-rata bergerak di Posting Book](https://erfora.org/id/posting-book/)
+- [Menguji eliminasi transaksi antarperusahaan](https://erfora.org/id/consolidation/)
+- [Menghitung hak dividen dalam grup perusahaan](https://erfora.org/id/dividends/)
+- [Kasir dan rekonsiliasi uang tunai](https://erfora.org/id/pos/)
+- [Layanan meja, tiket dapur, dan tagihan restoran](https://erfora.org/id/restaurants/)
+
+## SDM dan proyek
+
+- [Dari pembukaan lowongan ke hari pertama kerja](https://erfora.org/id/recruitment/)
+- [Menelusuri penggantian biaya karyawan](https://erfora.org/id/expenses/)
+- [Menguji pencatatan jam kerja lintas hari](https://erfora.org/id/attendance/)
+- [Memeriksa slip gaji untuk bulan pertama kerja](https://erfora.org/id/payroll/)
+- [Proyek, tugas, dan jam kerja yang ditagihkan](https://erfora.org/id/projects/)
+
+## Operasional perusahaan
+
+- [Alur persetujuan dan kotak masuk pemeriksa](https://erfora.org/id/approvals/)
+- [Versi dokumen dan tanda tangan PDF](https://erfora.org/id/documents/)
+- [Menguji dasbor penjualan di AI Assistant](https://erfora.org/id/ai-assistant/)
+- [Merancang penawaran di Report Designer](https://erfora.org/id/report-designer/)
+
+## Instalasi dan operasional
+
+- [Memasang ruang kerja ERPForAll pertama Anda](https://erfora.org/id/installation/)
+- [Menjalankan ERPForAll di server Linux](https://erfora.org/id/deployment/)
+- [Memulihkan ruang kerja beserta lampiran](https://erfora.org/id/backups/)
+- [Siapa yang boleh meninjau dan menyetujui pembelian?](https://erfora.org/id/access/)
+- [Mengatur Asisten AI untuk setiap perusahaan](https://erfora.org/id/ai-configuration/)
+- [Memilih dan memeriksa rilis ERPForAll](https://erfora.org/id/releases/)
+
+## Pengembangan dan komunitas
+
+- [Membuat addon ERPForAll](https://erfora.org/id/development/)
+- [Mengembangkan addon dengan ERPForAll Agent Kit](https://erfora.org/id/agent-kit/)
+- [Bergabung dalam komunitas ERPForAll](https://erfora.org/id/community/)
+- [Mengajukan perubahan untuk ERPForAll](https://erfora.org/id/contribute/)
+- [Melaporkan masalah ERPForAll yang bisa diulang](https://erfora.org/id/issues/)
+- [Melaporkan masalah keamanan secara privat](https://erfora.org/id/security/)

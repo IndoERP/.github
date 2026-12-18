@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Menguji eliminasi transaksi antarperusahaan | ERPForAll</title>
+  <meta name="description" content="Ikuti penjualan jasa dari induk ke anak perusahaan di ERPForAll. Cocokkan piutang, utang dan hasil eliminasi pada laporan konsolidasi grup.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://erfora.org/id/consolidation/">
+  <link rel="alternate" hreflang="en" href="https://erfora.org/en/consolidation/">
+  <link rel="alternate" hreflang="id" href="https://erfora.org/id/consolidation/">
+  <link rel="alternate" hreflang="x-default" href="https://erfora.org/en/consolidation/">
+  <link rel="describedby" type="text/plain" href="/id/llms.txt">
+  <meta property="og:site_name" content="ERPForAll">
+  <meta property="og:title" content="Menguji eliminasi transaksi antarperusahaan | ERPForAll">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://erfora.org/id/consolidation/">
+  <meta property="og:image" content="https://erfora.org/assets/consolidated-pnl.png">
+  <meta property="og:image:alt" content="Penjabaran saldo, eliminasi, dan laba grup">
+  <meta property="og:description" content="Ikuti penjualan jasa dari induk ke anak perusahaan di ERPForAll. Cocokkan piutang, utang dan hasil eliminasi pada laporan konsolidasi grup.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://erfora.org/#publisher","name":"IndoERP","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP"},{"@type":"WebSite","@id":"https://erfora.org/#website","url":"https://erfora.org/","name":"ERPForAll","inLanguage":["en","id"],"publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"SoftwareApplication","@id":"https://erfora.org/#software","name":"ERPForAll","applicationCategory":"BusinessApplication","operatingSystem":"Linux, macOS","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP/ERPForAll","publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"WebPage","@id":"https://erfora.org/id/consolidation/#page","url":"https://erfora.org/id/consolidation/","name":"Menguji eliminasi transaksi antarperusahaan","description":"Ikuti penjualan jasa dari induk ke anak perusahaan di ERPForAll. Cocokkan piutang, utang dan hasil eliminasi pada laporan konsolidasi grup.","inLanguage":"id","image":"https://erfora.org/assets/consolidated-pnl.png","isPartOf":{"@id":"https://erfora.org/#website"},"about":{"@id":"https://erfora.org/#software"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ERPForAll","item":"https://erfora.org/id/"},{"@type":"ListItem","position":2,"name":"Menguji eliminasi transaksi antarperusahaan","item":"https://erfora.org/id/consolidation/"}]}}]}</script>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+  <script defer src="/navigation.js"></script>
+  <link rel="stylesheet" href="/guides.css">
+</head>
+<body>
+  <a class="skip" href="#main">Langsung ke konten</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/id/" aria-label="ERPForAll"><img src="/assets/logo.svg" width="1920" height="510" alt="ERPForAll"></a>
+      <nav id="navigation" aria-label="Utama"><a href="/id/#assistant" class="">Asisten AI</a><a href="/id/#tour" class="">Tur produk</a><a href="/id/#enterprise" class="">Enterprise</a><a href="/id/#applications" class="">Aplikasi</a><a href="/id/docs/" class="">Dokumentasi<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></nav>
+      <div class="tools"><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll di GitHub" title="ERPForAll di GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a class="locale" href="/en/consolidation/?lang=en" lang="en" hreflang="en" title="English" aria-label="English"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg> EN</a><a href="/id/#evaluate" class="cta small">Mulai</a>
+        <button hidden class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><svg aria-hidden="true" class="i-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg><svg aria-hidden="true" class="i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      </div>
+    </div>
+  </header>
+<main id="main" class="guide"><div class="guide-head"><div class="wrap">
+          <div class="crumbs"><a href="/id/">ERPForAll</a><span aria-hidden="true">/</span><a href="/id/applications/">Aplikasi bisnis</a></div>
+          <h1>Menguji eliminasi transaksi antarperusahaan</h1><p>Ikuti penjualan jasa dari induk ke anak perusahaan di ERPForAll. Cocokkan piutang, utang dan hasil eliminasi pada laporan konsolidasi grup.</p>
+        </div></div>
+            <div class="wrap guide-body">
+              <aside>
+                <div class="takeaway"><strong>Yang perlu diperhatikan</strong>
+                  <p>Pendapatan setelah penjabaran USD 47.075,49 dikurangi beban USD 36.006,34 menghasilkan laba USD 11.069,15. Kolom eliminasi masih nol. Periksa apakah seluruh penjualan antarperusahaan sudah ditandai.</p></div>
+                <div class="guide-links"><strong>Keuangan dan ritel</strong><a href="#part-1">Tentukan perusahaan yang masuk laporan</a><a href="#part-2">Hubungkan kedua sisi transaksi</a><a href="#part-3">Periksa hasil pada tingkat grup</a></div>
+              </aside>
+              <article><figure class="guide-shot">
+              <a href="/assets/consolidated-pnl.png" aria-label="Buka tampilan penuh · Penjabaran saldo, eliminasi, dan laba grup">
+              <img src="/assets/consolidated-pnl.png" alt="Penjabaran saldo, eliminasi, dan laba grup" fetchpriority="high"></a>
+              <figcaption>Penjabaran saldo, eliminasi, dan laba grup · Ruang kerja demo</figcaption>
+            </figure><section id="part-1"><h2>Tentukan perusahaan yang masuk laporan</h2><p>Perusahaan induk menagih jasa pemeliharaan kepada anak perusahaan yang dimiliki sepenuhnya. Keduanya perlu mencatat transaksi di buku masing-masing. Berapa pendapatan dari penjualan ini yang seharusnya muncul di tingkat grup?</p><p>Aktifkan Group Consolidation di lingkungan uji. Berikan akses ke kedua perusahaan bagi pemeriksa. Gunakan rupiah pada kedua buku besar dan laporan grup. Tambahkan induk dan anak perusahaan ke grup konsolidasi. Pilih konsolidasi penuh dengan kepemilikan 100 persen.</p></section><section id="part-2"><h2>Hubungkan kedua sisi transaksi</h2><p>Tautkan kontak setiap mitra transaksi dengan perusahaan grup yang diwakilinya. Jalankan Bootstrap Group FS Chart. Periksa pemetaan akun piutang, utang, pendapatan jasa dan beban pemeliharaan ke masing-masing pos laporan grup.</p><p>Di perusahaan induk, bukukan faktur jasa senilai Rp2.400.000. Di anak perusahaan, bukukan tagihan pemasok dengan nilai yang sama. Gunakan periode yang sama, biarkan tagihan belum dibayar dan abaikan pajak untuk latihan ini.</p></section><section id="part-3"><h2>Periksa hasil pada tingkat grup</h2><p>Jalankan konsolidasi untuk periode tersebut. Buka IC Reconciliation Matrix dan cocokkan piutang induk dengan utang anak perusahaan. Periksa baris eliminasi di buku besar konsolidasi, lalu buka rincian pendapatan dan beban pada laporan laba rugi grup.</p><p>Setelah eliminasi, transaksi internal ini seharusnya menyumbang nol rupiah pada pendapatan dan beban grup. Jika ada sisa, periksa tanggal pembukuan, tautan mitra dan pemetaan akun. Pastikan aset grup sama dengan jumlah liabilitas dan ekuitas sebelum mengunci hasilnya.</p></section></article>
+            </div>
+            <section class="wrap related"><h2>Panduan terkait</h2>
+              <div class="guide-list"><a href="/id/dividends/"><b>Menghitung hak dividen dalam grup perusahaan</b><p>Uji pembagian dividen tunai di ERPForAll. Bedakan hak pemegang saham langsung dan kepemilikan tidak langsung, lalu periksa jurnal hasil persetujuan.</p></a><a href="/id/pos/"><b>Kasir dan rekonsiliasi uang tunai</b><p>Buka sif kasir, terima pembayaran gabungan, catat retur, dan cocokkan uang tunai saat penutupan. Tinjau struk cabang yang terlambat masuk.</p></a></div></section>
+            </main>
+  <footer id="community">
+    <div class="wrap">
+      <div class="links">
+        <div>
+          <img src="/assets/logo-dark.svg" width="1920" height="510" alt="ERPForAll" loading="lazy">
+          <p>Proyek open source independen oleh <a href="/id/community/" class="">IndoERP</a>.</p>
+          <a href="/en/consolidation/?lang=en" lang="en"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg>English</a>
+        </div>
+        <div><h3>Produk</h3><a href="/id/#assistant" class="">Asisten AI</a><a href="/id/#tour" class="">Tur produk</a><a href="/id/#enterprise" class="">Enterprise</a><a href="/id/#portal" class="">Portal</a><a href="/id/#applications" class="">Aplikasi</a><a href="/id/#platform" class="">Platform</a><a href="/id/#evaluate" class="">Mulai</a></div><div><h3>Panduan</h3><a href="/id/docs/" class="">Dokumentasi</a><a href="/id/releases/" class="">Rilis</a><a href="/id/deployment/" class="">Penerapan</a><a href="/id/development/" class="">Panduan pengembang</a><a href="/id/agent-kit/" class="">Perangkat agen</a></div><div><h3>Komunitas</h3><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll di GitHub" title="ERPForAll di GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a href="/id/community/" class="">Diskusi</a><a href="/id/contribute/" class="">Berkontribusi</a><a href="/id/issues/" class="">Laporan masalah</a><a href="/id/security/" class="">Kebijakan keamanan</a></div>
+      </div>
+      <div class="fine">
+        <span>Kontributor ERPForAll</span>
+        <a href="https://db-ip.com/" class="">Geolokasi IP oleh DB-IP</a>
+        <span><a href="/id/licenses/mit/" class="">MIT</a> atau <a href="/id/licenses/apache/" class="">Apache 2.0</a> &nbsp; / &nbsp; <a href="/id/licenses/notices/" class="">Pemberitahuan pihak ketiga</a> &nbsp; / &nbsp; <a href="/id/licenses/fonts/" class="">Lisensi fon</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

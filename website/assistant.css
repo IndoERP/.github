@@ -71,3 +71,5 @@ p.a-reply { margin-top: 1rem; padding-left: 1rem; border-left: 3px solid var(--t
   .a-plot text { font-size: 18px }
   p.a-reply { font-size: .85rem }
 }
+.a-more { display: inline-flex; gap: .7rem; margin-top: 2rem; align-items: center; color: var(--mint); font-weight: 650 }
+.a-more:hover { text-decoration: underline; text-underline-offset: .3rem }

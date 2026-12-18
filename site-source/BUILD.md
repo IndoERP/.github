@@ -7,13 +7,14 @@ illustrative data. From the repository root run these commands with Python 3.10
 or newer.
 
 ```sh
-python3 site-source/district.py
+python3 -B site-source/district.py
 python3 -B site-source/pages.py
+python3 -B site-source/check.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory website
 ```
 
 Open [/en/](http://127.0.0.1:8000/en/) and [/id/](http://127.0.0.1:8000/id/).
-CSS, JavaScript, the sitemap and static assets live in `website/`. Publish only
+CSS, JavaScript and static assets live in `website/`. Publish only
 that directory. All styles, scripts, fonts and images load from the same origin.
 
 The public server handles the language redirect at `/`. The language switch
@@ -36,3 +37,20 @@ or select a language by country.
   database or requests to a geolocation API are part of the static pages.
 - The [GitHub mark](https://github.com/primer/octicons/blob/main/icons/mark-github-24.svg)
   comes from Primer Octicons, distributed under the [MIT License](../website/assets/octicons-LICENSE.txt).
+
+## Guides and search
+
+The generator renders the home pages, application directories, guides, licence
+texts, language-specific llms.txt files and sitemap. Edit the business examples
+in `guides.py` and `operations.py` and the technical guides in
+`platform_guides.py`. Each guide uses an image and caption in `gallery.py`
+and a specific observation in `observations.py` or `technical_notes.py`.
+Use the same slug for both languages. The language switch preserves the path.
+
+Use only demonstration data for public captures. Verify the viewport, shown
+numbers and statuses against the note in both languages. The manufacturing,
+cost book and stock examples show the sample manufacturing company. The finance,
+HR, campaign, survey and document examples use an isolated demo database.
+Some screenshots focus on panels in the
+[ERPForAll sample manual](https://github.com/IndoERP/ERPForAll/tree/main/docs/assets/user-manual).
+Keep credentials, staff data and live customer records out of published files.

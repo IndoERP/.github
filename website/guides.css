@@ -1,0 +1,49 @@
+.guide-head { padding-block: clamp(2rem,3.35vw,3.4rem); background: var(--fog); border-bottom: 1px solid var(--cloud) }
+.crumbs { display: flex; align-items: center; gap: .85rem; font-size: .9rem; font-weight: 650; color: var(--lagoon) }
+.crumbs a:hover, .guide aside a:not(.cta):hover { text-decoration: underline; text-underline-offset: .2rem }
+.guide h1 { max-width: 31ch; margin-block: 1.5rem 1.1rem; font-size: clamp(2rem,3.8vw,3.5rem); text-wrap: balance; overflow-wrap: anywhere }
+.guide-head p { font-size: clamp(1.05rem,1.45vw,1.25rem); max-width: 64ch }
+.guide-body { display: grid; grid-template-columns: minmax(14.5rem,1fr) minmax(0,2.55fr); gap: 5%; padding-block: clamp(2rem,3.8vw,3.8rem); align-items: start }
+.guide aside { font-size: .94rem }
+.guide aside strong { font-size: 1.1rem; margin-bottom: .9rem; color: var(--heading) }
+.guide aside a:not(.cta) { padding-block: .8rem; border-bottom: 1px solid var(--cloud); color: var(--lagoon) }
+.guide aside .cta { justify-self: start; margin-top: 1.75rem }
+.guide-shot { margin-bottom: 2.5rem }
+.guide-shot img { border-radius: .5rem; border: 1px solid var(--mist); box-shadow: 0 12px 30px #10383910; cursor: zoom-in }
+.guide-shot figcaption { color: var(--slate); font-size: .86rem; display: block; padding: 1rem 0 0; min-height: 0 }
+.guide h2 { font-size: clamp(1.52rem,2.4vw,2.1rem); line-height: 1.25 }
+.guide article section { max-width: 45rem }
+.guide article section + section { margin-top: 2.9rem }
+.guide article p { font-size: 1.08rem; line-height: 1.84; color: var(--graphite); margin-top: 1rem }
+.guide-list { display: grid; grid-template-columns: repeat(2,1fr); gap: 0 6%; margin-top: 1.5rem }
+.guide-list a { display: block; border-top: 1px solid var(--mist); padding-block: 1.4rem }
+.guide-list b { color: var(--lagoon); font-size: 1.14rem }
+.guide-list p { margin-top: .5rem }
+.guide-list b::after { content: " →" }
+.guide-list a:hover b { text-decoration: underline; text-underline-offset: .25rem }
+.related,.guide-index,.legal { padding-block: 3.7rem }
+.related { border-top: 1px solid var(--mist) }
+.guide-index section + section,.legal h2 { margin-top: 3.2rem }
+.legal pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .95rem; color: var(--content) }
+@media (max-width: 50rem) {
+  .guide-body,.guide-list { grid-template-columns: 1fr; gap: 0 }
+  .guide aside { position: static; margin-bottom: 2rem }
+  .guide article p { font-size: 1rem }
+  .guide-shot { margin-bottom: 1.7rem }
+}
+.guide-links { display: grid }
+.guide-shot figcaption { margin-top: 0 }
+.takeaway { border-left: .22rem solid var(--teal); padding: 1.12rem 1.25rem; background: var(--fog); margin-bottom: 2rem }
+.takeaway strong { color: var(--lagoon); font-size: .98rem }
+.guide .takeaway p { font-size: .98rem; margin-top: .46rem; line-height: 1.7 }
+
+.guide aside .takeaway strong { color: var(--lagoon); font-size: .96rem }
+@media (min-width: 64rem) and (min-height: 50rem) {
+  .guide aside { position: sticky; top: calc(var(--bar) + 1.6rem) }
+}
+@media (max-width: 50rem) {
+  .guide-body aside, .guide-body article { display: contents }
+  .guide-body .guide-shot { order: -2 }
+  .guide-body .takeaway { order: -1 }
+  .guide-links { margin-bottom: 2.2rem }
+}

@@ -1,0 +1,32 @@
+# ERPForAll
+
+> ERPForAll is an open-source, self-hosted ERP platform from IndoERP. It uses Rust and PostgreSQL. Addons connect sales, procurement, inventory, manufacturing, accounting and HR.
+
+The project is in early development. The public demos use sample data. Available workflows depend on installed addons, company policies and user permissions.
+
+## English
+
+- [Official website](https://erfora.org/en/)
+- [English resource index](https://erfora.org/en/llms.txt)
+- [AI Assistant, Canvas and Saved Insights](https://erfora.org/en/ai-assistant/)
+- [Inventory Posting Book and costing methods](https://erfora.org/en/posting-book/)
+- [Customer support and recruitment portals](https://erfora.org/en/portal/)
+- [AI Assistant and Canvas demo](https://erfora.org/en/#assistant)
+- [Inventory Posting Book example](https://erfora.org/en/#enterprise)
+- [Customer support and careers portals](https://erfora.org/en/#portal)
+
+## Bahasa Indonesia
+
+- [Situs resmi](https://erfora.org/id/)
+- [Indeks panduan bahasa Indonesia](https://erfora.org/id/llms.txt)
+- [Asisten AI, Canvas, dan Saved Insights](https://erfora.org/id/ai-assistant/)
+- [Posting Book dan metode penilaian persediaan](https://erfora.org/id/posting-book/)
+- [Portal pelanggan dan rekrutmen](https://erfora.org/id/portal/)
+- [Demo Asisten AI dan Canvas](https://erfora.org/id/#assistant)
+- [Contoh Posting Book untuk persediaan](https://erfora.org/id/#enterprise)
+- [Portal pelanggan dan rekrutmen](https://erfora.org/id/#portal)
+
+## Project resources
+
+- [Documentation in English](https://erfora.org/en/docs/)
+- [Dokumentasi bahasa Indonesia](https://erfora.org/id/docs/)
