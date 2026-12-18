@@ -23,6 +23,7 @@
 .guide-list a:hover b { text-decoration: underline; text-underline-offset: .25rem }
 .related,.guide-index,.legal { padding-block: 3.7rem }
 .related { border-top: 1px solid var(--mist) }
+.guide-index > .subtle { margin-bottom: 2.1rem }
 .guide-index section + section,.legal h2 { margin-top: 3.2rem }
 .legal pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .95rem; color: var(--content) }
 @media (max-width: 50rem) {

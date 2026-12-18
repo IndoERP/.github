@@ -3,6 +3,7 @@ from html import escape
 import json
 from xml.etree import ElementTree as ET
 
+import erx
 from guides import guides
 from operations import guides as operations
 from platform_guides import guides as platform
@@ -56,6 +57,9 @@ def metadata(lang, slug, title, desc, asset, alt):
             {"@type": "ListItem", "position": 2, "name": title, "item": canonical}]}
     else:
         app.update(description=desc, screenshot=image)
+    if slug == "erx/":
+        page["mentions"] = {"@type": "DefinedTerm", "name": "Enterprise Resource Execution", "alternateName": "ERX"}
+        page["citation"] = [erx.GARTNER, erx.MICROSOFT]
     graph = json.dumps({"@context": "https://schema.org", "@graph": [org, website, app, page]},
                        ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     variants = "\n  ".join(f'<link rel="alternate" hreflang="{k}" href="{v}">' for k, v in urls.items())
@@ -99,10 +103,14 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
         def shared(html):
             if not slug:
                 return html
+            if slug == "erx":
+                html = html.replace(f'href="{base}erx/"', f'aria-current="page" href="{base}erx/"')
             return html.replace(other, f"/{target}/{rel}?lang={target}").replace('href="#', f'href="{base}#')
 
         extras = ('<link rel="stylesheet" href="/guides.css">' if slug else
                   '<link rel="stylesheet" href="/assistant.css">\n  <script defer src="/site.js"></script>\n  <script defer src="/assistant.js"></script>')
+        if slug == "erx":
+            extras += '\n  <link rel="stylesheet" href="/erx.css">\n  <script defer src="/erx.js"></script>'
         html = f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -127,6 +135,9 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
         (destination/"index.html").write_text(html, encoding="utf-8")
 
     save("", title, desc, body)
+    erx_title, erx_summary, erx_content = erx.feature(t, base, gallery["sales"])
+    save("erx", erx_title, erx_summary, erx_content, gallery["sales"])
+    erx_link = f'<a class="subtle" href="{base}erx/">{t("Explore the ERX sales pilot","Jelajahi uji coba ERX untuk penjualan")} →</a>'
     app_groups = [(name, [s for _, _, s in items]) for name, _, items in apps]
     tech = [(t("Installation and operations", "Instalasi dan operasional"),
              ["installation", "deployment", "backups", "access", "ai-configuration", "releases"]),
@@ -141,7 +152,8 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
              t("Early development. The public product tour uses demo data. Features depend on installed apps, company settings and permissions.",
                "Masih dalam pengembangan awal. Tur produk menggunakan data demo. Fitur mengikuti aplikasi yang dipasang, pengaturan perusahaan dan hak akses."),
              "", f"- [ERPForAll]({HOME}{lang}/)", f"- [{docs}]({HOME}{lang}/docs/)",
-             f"- [{catalog}]({HOME}{lang}/applications/)"]
+             f"- [{catalog}]({HOME}{lang}/applications/)",
+             f"- [{erx_title}]({HOME}{lang}/erx/) — {erx_summary}"]
     for category, keys in groups:
         index += ["", "## "+category, ""]
         index += [f"- [{copy[key]['title']}]({HOME}{lang}/{key}/)" for key in keys]
@@ -164,7 +176,7 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
             ("applications", catalog, t("Follow a transaction across teams and explore each app with ERPForAll demo screens.",
                                          "Ikuti alur transaksi lintas tim dan pelajari cara kerja tiap aplikasi melalui tampilan demo ERPForAll."), app_groups)]:
         sections = "".join(f'<section><h2>{escape(order)}</h2><div class="guide-list">{"".join(map(entry, keys))}</div></section>' for order, keys in rows)
-        save(slug, name, intro, head(name, intro) + f'<div class="wrap guide-index">{sections}</div></main>')
+        save(slug, name, intro, head(name, intro) + f'<div class="wrap guide-index">{erx_link}{sections}</div></main>')
 
     for group, slugs in groups:
         business = (group, slugs) in app_groups
@@ -190,13 +202,14 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
             demo_id = {"ai-assistant": "assistant", "posting-book": "enterprise", "portal": "portal",
                        "installation": "evaluate"}.get(slug)
             demo = f'<a class="cta" href="{base}#{demo_id}">{t("See the example","Lihat contoh")} →</a>' if demo_id else ""
+            pilot = erx_link if slug in ("sales", "ai-assistant", "approvals") else ""
             related = [slugs[(index+i) % len(slugs)] for i in (1, 2)]
             content = head(h, intro, label, directory) + f"""
             <div class="wrap guide-body">
               <aside>
                 <div class="takeaway"><strong>{t("What to look for","Yang perlu diperhatikan")}</strong>
                   <p>{escape(takeaways[slug])}</p></div>
-                <div class="guide-links"><strong>{escape(group)}</strong>{"".join(links)}{demo}</div>
+                <div class="guide-links"><strong>{escape(group)}</strong>{"".join(links)}{demo}{pilot}</div>
               </aside>
               <article>{shot}{"".join(sections)}</article>
             </div>

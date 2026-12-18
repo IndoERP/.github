@@ -1,12 +1,13 @@
 # ERPForAll
 
-> Explore ERPForAll, a self-hosted open-source ERP with AI dashboards, inventory accounting, group consolidation and portals for customers and job applicants.
+> Run sales, supply chain, finance and HR on open-source ERPForAll. Try AI dashboards and explore our Enterprise Resource Execution (ERX) sales pilot.
 
 Early development. The public product tour uses demo data. Features depend on installed apps, company settings and permissions.
 
 - [ERPForAll](https://erfora.org/en/)
 - [Documentation](https://erfora.org/en/docs/)
 - [Business applications](https://erfora.org/en/applications/)
+- [Enterprise Resource Execution (ERX)](https://erfora.org/en/erx/) — Explore ERPForAll’s open-source ERX pilot for expiring sales quotes. Preview tasks, test a last-minute change and check the outcome with fictional data.
 
 ## Sales and service
 

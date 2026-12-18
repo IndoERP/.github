@@ -1,0 +1,82 @@
+/* The sales pilot uses the same typography and colours as the product site. */
+.x-hero { background: var(--fog); padding-block: clamp(2rem, 3.1vw, 3.35rem) }
+.erx h1 { max-width: none; font-size: clamp(2rem, 4vw, 3.65rem); margin: 1.25rem 0 1rem; text-wrap: balance; overflow-wrap: anywhere }
+.x-hero p { max-width: 77ch; font-size: clamp(1rem, 1.35vw, 1.2rem) }
+.erx h2 { font-size: clamp(1.65rem, 2.55vw, 2.35rem); line-height: 1.23 }
+.x-example { padding-block: clamp(2.25rem, 3.45vw, 4rem) }
+.x-intro,.x-company,.x-summary,.x-change { display: flex; align-items: center; justify-content: space-between; gap: 1rem }
+.x-intro { margin-bottom: 1.6rem; flex-wrap: wrap }
+.x-intro p { max-width: 72ch; margin-top: .75rem }
+.x-reset { gap: .55rem; min-height: 2.75rem }
+.x-console { display: grid; grid-template-columns: minmax(0, 1fr) minmax(20rem, 33.5%); gap: 1.35rem; font-variant-numeric: tabular-nums }
+.x-sheet,.x-review { border-radius: .85rem; --edge: clamp(1.25rem, 2.1vw, 2rem) }
+.x-sheet { border: 1px solid var(--mist); background: white; min-width: 0; overflow: hidden }
+.x-company { padding: 1rem var(--edge); font-size: .85rem; color: var(--slate) }
+.x-company h3 { font-size: 1.17rem }
+.x-columns,.x-quotes label { display: grid; grid-template-columns: 1.25rem 1.4fr .7fr 1fr; gap: .65rem; align-items: center }
+.x-columns { color: var(--slate); padding: .55rem var(--edge); font-size: .8rem; background: var(--fog); font-weight: 660 }
+.x-columns span:first-child { grid-column: 2 }
+.x-columns span:last-child,.x-price { text-align: end }
+.x-quotes { padding: 0 var(--edge); list-style: none }
+.x-quotes label { font-size: .91rem; padding: .72rem 0; line-height: 1.4 }
+.x-quotes li + li { border-top: 1px solid var(--cloud) }
+.x-quotes label:has(input:enabled),.x-example input,.x-change { cursor: pointer }
+.x-quotes label:hover:has(input:enabled) b { color: var(--lagoon) }
+.x-example input { appearance: auto; accent-color: var(--teal); width: 1.08rem; height: 1.08rem; margin: 0; flex: none }
+.x-example input:disabled { cursor: default }
+.x-name { display: flex; align-items: baseline; gap: .12rem .7rem; flex-wrap: wrap }
+.x-name span { font-size: .79rem; color: var(--slate) }
+.x-price { font-weight: 630 }
+.x-state { grid-column: 2/-1; font-size: .8rem; color: var(--lagoon) }
+.x-quotes label:has(.x-state:not([hidden])) { row-gap: .25rem }
+.x-summary { color: var(--slate); padding: .95rem var(--edge); font-size: .85rem; border-top: 1px solid var(--mist) }
+.x-summary strong { text-align: end; color: var(--lagoon) }
+.x-review { background: var(--sea); color: white; --ring: var(--mint); display: flex; gap: 1.15rem; flex-direction: column; padding: var(--edge) }
+.x-mode { color: var(--mint); font-size: .87rem; font-weight: 680 }
+.x-review h3 { font-size: clamp(1.4rem, 1.9vw, 1.85rem); color: white; line-height: 1.21; margin-bottom: .8rem }
+.x-review p { color: var(--cloud); font-size: .96rem }
+.x-value { display: flex; flex-direction: column; font-size: .81rem; color: var(--sky) }
+.x-value strong { font-size: 1.36rem; color: white; font-weight: 660 }
+.x-change { font-size: .85rem; align-items: start; gap: .65rem; border-top: 1px solid #537574; padding-top: 1rem; justify-content: start }
+.x-change input { margin-top: .1rem; accent-color: var(--mint) }
+.x-actions { margin-top: auto; text-align: center }
+#x-next { background: var(--mint); width: 100%; font-weight: 700; color: var(--sea); min-height: 3rem; font-size: .94rem; border-radius: var(--radius); padding: .6rem }
+#x-next:hover:not(:disabled) { background: var(--sky) }
+#x-next:disabled { opacity: .61; cursor: default }
+#x-back { font-size: .85rem; text-decoration: underline; text-underline-offset: .2em; min-height: 2.4rem; margin-top: .4rem }
+.x-disclosure { font-size: .85rem; margin-top: 1rem }
+.x-context { background: var(--fog) }
+.x-context .wrap,.x-criteria,.x-background { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 6%; padding-block: clamp(2.5rem,5vw,5.5rem) }
+.x-context .wrap { align-items: center }
+.x-context h3,.x-criteria h3 { font-size: 1.19rem; margin: 1.5rem 0 .55rem }
+.x-criteria h3:first-child { margin-top: 0 }
+.x-context .guide-shot { margin: 0 }
+.x-background { border-top: 1px solid var(--mist) }
+.x-criteria a,.x-background a { color: var(--lagoon); font-weight: 650; text-decoration: underline; text-underline-offset: .22em }
+.x-criteria a:hover,.x-background a:hover { color: var(--plum) }
+@media (max-width: 68rem) {
+  .x-intro p { max-width: 62ch }
+  .x-name { display: grid }
+  .x-console { gap: 1rem }
+}
+@media (max-width: 57rem) {
+  .x-console,.x-context .wrap,.x-criteria,.x-background { grid-template-columns: minmax(0, 1fr); gap: 1.5rem }
+  .x-reset { font-size: .88rem }
+  .x-intro { gap: .6rem; margin-bottom: .95rem }
+}
+@media (max-width: 43rem) {
+  .erx h1 { font-size: clamp(1.86rem,8.3vw,2.55rem); letter-spacing: -.02em }
+  .x-console { gap: .85rem }
+  .x-company h3 { font-size: 1rem }
+  .x-company { font-size: .76rem; gap: .25rem; flex-wrap: wrap }
+  .x-sheet { --edge: .9rem }
+  .x-columns,.x-quotes label { grid-template-columns: 1.05rem 1fr auto; gap: .12rem .63rem; font-size: .82rem }
+  .x-columns { font-size: .75rem }
+  .x-columns span:nth-child(2) { display: none }
+  .x-quotes input,.x-name { grid-row: 1 / 3 }
+  .x-price { grid-row: 1; grid-column: 3 }
+  .x-quotes time { grid-row: 2; grid-column: 3; text-align: end; color: var(--slate); font-size: .8rem }
+  .x-summary { display: grid; gap: .25rem; font-size: .8rem }
+  .x-summary strong { text-align: start }
+  .x-review { gap: .95rem }
+}

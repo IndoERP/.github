@@ -4,6 +4,7 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 from assistant import assistant
+from erx import overview
 from publishing import publish, write_sitemap
 from gallery import screenshots
 from observations import observations
@@ -45,10 +46,10 @@ def build(lang):
     path = f"/{lang}/"
     other = t("/id/?lang=id", "/en/?lang=en")
     base = path + "docs/"
-    title = t("ERPForAll | Open-source ERP with AI dashboards",
-              "ERPForAll | ERP open source dengan dasbor AI")
-    desc = t("Explore ERPForAll, a self-hosted open-source ERP with AI dashboards, inventory accounting, group consolidation and portals for customers and job applicants.",
-             "Jelajahi ERPForAll, ERP open source dengan dasbor AI, akuntansi persediaan, konsolidasi grup, serta portal pelanggan dan rekrutmen di infrastruktur Anda.")
+    title = t("ERPForAll | Open-source ERP, AI dashboards and ERX",
+              "ERPForAll | ERP open source, dasbor AI dan ERX")
+    desc = t("Run sales, supply chain, finance and HR on open-source ERPForAll. Try AI dashboards and explore our Enterprise Resource Execution (ERX) sales pilot.",
+             "Kelola penjualan, rantai pasok, keuangan dan SDM dengan ERPForAll. Coba dasbor AI dan simulasi Enterprise Resource Execution (ERX) untuk penjualan.")
     labels = {
         "assistant": t("AI Assistant", "Asisten AI"),
         "tour": t("Product tour", "Tur produk"),
@@ -60,7 +61,8 @@ def build(lang):
         "community": t("Community", "Komunitas"),
     }
     guide = t("Documentation", "Dokumentasi")
-    nav = "".join(link("#"+name, labels[name]) for name in ("assistant","tour","enterprise","applications"))
+    nav = link(path+"erx/", "ERX")
+    nav += "".join(link("#"+name, labels[name]) for name in ("assistant","tour","enterprise","applications"))
     nav += link(base, guide, "", "go")
     brand = f'<a class="brand" href="{path}" aria-label="ERPForAll"><img src="/assets/logo.svg" width="1920" height="510" alt="ERPForAll"></a>'
     language = f'<a class="locale" href="{other}" lang="{t("id","en")}" hreflang="{t("id","en")}" title="{t("Bahasa Indonesia","English")}" aria-label="{t("Bahasa Indonesia","English")}">{icon("lang")} {t("ID","EN")}</a>'
@@ -129,7 +131,7 @@ def build(lang):
     questions = "".join(f'<article><h3>{q}</h3><p>{answer}</p>{link(url,label,"subtle","go")}</article>' for q,answer,url,label in decisions)
     command = "git clone --depth 1 --branch main https://github.com/IndoERP/ERPForAll.git\ncd ERPForAll\nscripts/install.sh --setup"
     footer = [
-        (t("Product","Produk"), [("#"+k, labels[k]) for k in ("assistant","tour","enterprise","portal","applications","platform","evaluate")]),
+        (t("Product","Produk"), [(path+"erx/", "ERX")] + [("#"+k, labels[k]) for k in ("assistant","tour","enterprise","portal","applications","platform","evaluate")]),
         (t("Resources","Panduan"), [(base,guide),(path+"releases/",t("Releases","Rilis")),(path+"deployment/",t("Deployment","Penerapan")),(path+"development/",t("Developer guide","Panduan pengembang")),(path+"agent-kit/",t("Agent toolkit","Perangkat agen"))]),
         (labels["community"], [(repo,"GitHub"),(path+"community/",t("Discussions","Diskusi")),(path+"contribute/",t("Contribute","Berkontribusi")),(path+"issues/",t("Issues","Laporan masalah")),(path+"security/",t("Security policy","Kebijakan keamanan"))]),
     ]
@@ -148,9 +150,9 @@ def build(lang):
     body = f"""  <main id="main">
     <section class="hero wrap">
       <div class="pitch">
-        <h1>{t("One ERP system for your entire business.", "Satu sistem ERP untuk seluruh perusahaan.")}</h1>
-        <p>{t("Run sales, procurement, supply chain, finance and HR on one open-source platform you host. Ask the AI assistant for a dashboard built from the data you can access.", "Kelola penjualan, pengadaan, rantai pasok, keuangan, dan SDM dalam satu ERP open source di infrastruktur Anda. Asisten AI menyusun dasbor sesuai hak akses setiap pengguna.")}</p>
-        <div class="act">{link("#assistant",t("Try the AI demo","Coba demo AI"),"cta","go")}{link("#tour",labels["tour"],"subtle")}</div>
+        <h1>{t("Open-source ERP for your entire business.", "ERP open source untuk seluruh perusahaan.")}</h1>
+        <p>{t("Manage sales, purchasing, production, finance and HR on your own infrastructure. Try AI dashboards and explore our first Enterprise Resource Execution (ERX) pilot.", "Kelola penjualan, pengadaan, produksi, keuangan, dan SDM di infrastruktur Anda. Coba dasbor AI dan simulasi Enterprise Resource Execution (ERX) untuk tim penjualan.")}</p>
+        <div class="act">{link("#assistant",t("Try the AI demo","Coba demo AI"),"cta","go")}{link(path+"erx/",t("Explore ERX","Jelajahi ERX"),"subtle")}</div>
       </div>
       <div class="district">
         <div class="map">
@@ -160,6 +162,7 @@ def build(lang):
         <div class="steps" aria-live="polite">{steps}</div>
       </div>
     </section>
+    {overview(t, path)}
     {assistant(lang).strip()}
     <section class="screens pad" id="tour">
       <div class="wrap">

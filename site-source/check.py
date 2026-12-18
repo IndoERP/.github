@@ -6,6 +6,8 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 from xml.etree import ElementTree
 
+from erx import GARTNER, MICROSOFT
+
 SITE = Path(__file__).resolve().parents[1] / "website"
 HOME = "https://erfora.org"
 REPO = "https://github.com/IndoERP/ERPForAll"
@@ -19,6 +21,7 @@ class Page(HTMLParser):
         self.fields = defaultdict(list)
         self.ids = set()
         self.links = []
+        self.citations = set()
         self.errors = []
         self.region = self.capture = None
         self.feed(source)
@@ -45,6 +48,9 @@ class Page(HTMLParser):
                 continue
             url = a[attr] or ""
             if tag == "a" and attr == "href":
+                if self.path in ("/en/erx/", "/id/erx/") and url in (GARTNER, MICROSOFT):
+                    self.citations.add(url)
+                    continue
                 if url == "https://db-ip.com/":
                     continue
                 if url == REPO and self.region in ("header", "footer") and "github" in (a.get("class") or "").split():
@@ -69,6 +75,7 @@ class Page(HTMLParser):
         expected = {"canonical": HOME + self.path}
         for lang in LANGUAGES:
             expected[lang] = HOME + "/" + lang + "/" + self.path.split("/", 2)[2]
+        expected["x-default"] = HOME + "/" if self.path.count("/") == 2 else expected["en"]
         for field, url in expected.items():
             if self.fields[field] != [url]:
                 self.errors.append(f"expected {field} link to {url}")
@@ -116,6 +123,15 @@ def main():
             pages[path] = Page(path, file.read_text(encoding="utf-8"))
         if f"/{lang}/" not in pages:
             errors.append(f"missing {lang}/index.html")
+        pilot = f"/{lang}/erx/"
+        if pilot not in pages or pages[pilot].citations != {GARTNER, MICROSOFT}:
+            errors.append(f"missing {pilot} page or source references")
+        for index in (SITE / "llms.txt", SITE / lang / "llms.txt"):
+            if f"({HOME}{pilot})" not in index.read_text(encoding="utf-8"):
+                errors.append(f"{index.relative_to(SITE)}: missing {pilot}")
+        for path in (f"/{lang}/", f"/{lang}/sales/", f"/{lang}/ai-assistant/"):
+            if path not in pages or not any(url == pilot for _, url in pages[path].links):
+                errors.append(f"{path}: missing link to {pilot}")
     for path, page in pages.items():
         page.check(pages)
         errors.extend(f"{path[1:]}index.html: {error}" for error in page.errors)

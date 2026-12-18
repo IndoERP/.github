@@ -264,6 +264,8 @@ dialog button:hover { background:var(--surface-soft) }
 .zoom img { width:auto; max-width:100%; max-height:calc(96dvh - 4rem); object-fit:contain }
 html:has(dialog[open]) { overflow:hidden }
 
+@media (max-width: 73rem) { nav { gap: .86rem } }
+@media (max-width: 64rem) { nav { gap: .75rem } nav a { font-size: .85rem } }
 @media (max-width: 68rem) {
   :root { --gutter: 4vw }
   .brand { width:8rem }
@@ -273,7 +275,6 @@ html:has(dialog[open]) { overflow:hidden }
   h1 { font-size: 4.55vw }
   .act { gap:1.3rem }
   .platform .wrap,.enterprise,.portal .wrap { gap:6% }
-  nav { gap:.86rem }
   .start { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:4% }
   .overview p,.apps > p { font-size: 1rem }
 }
@@ -379,4 +380,25 @@ html:has(dialog[open]) { overflow:hidden }
 
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior:auto; --short:0s }
+}
+
+/* Each short segment represents one open quote in the ERX example. */
+.erx-story { background: var(--fog); padding-block: clamp(3rem,5.5vw,5.5rem) }
+.erx-story .wrap { display: grid; grid-template-columns: 1.12fr 1fr; gap: 8%; align-items: center }
+.erx-story .erx-label { font-size: .94rem; margin: 0 0 .9rem; font-weight: 690; color: var(--lagoon) }
+.erx-week { background: var(--surface); border: 1px solid var(--mist); border-radius: .9rem; padding: clamp(1.25rem,2.3vw,2.25rem); font-variant-numeric: tabular-nums }
+.erx-week p { font-size: .9rem; margin-top: .45rem }
+.erx-week dl { display: grid; gap: .46rem; border-bottom: 1px solid var(--cloud); padding-bottom: 1rem }
+.erx-week dl div { display: flex; align-items: center; justify-content: space-between; font-size: .95rem }
+.erx-week dd { color: var(--heading); font-weight: 700; margin: 0 }
+.erx-units { display: grid; grid-template-columns: 5fr 5fr 2fr; gap: 3px; margin-top: 1.25rem }
+.erx-week dl div:first-child,.erx-units span:first-child { --group: #b45913 }
+.erx-week dl div:nth-child(2),.erx-units span:nth-child(2) { --group: var(--teal) }
+.erx-week dl div:nth-child(3),.erx-units span:nth-child(3) { --group: var(--plum) }
+.erx-week dt::before { display: inline-block; content: ""; width: .56rem; height: .56rem; border-radius: 50%; margin-right: .6rem; background: var(--group) }
+.erx-units span { display: block; height: .78rem; background: repeating-linear-gradient(90deg,var(--group) 0 calc(20% - 3px),white calc(20% - 3px) 20%) }
+.erx-units span:last-child { background: repeating-linear-gradient(90deg,var(--group) 0 calc(50% - 3px),white calc(50% - 3px) 50%) }
+@media (max-width: 61rem) {
+  .erx-story .wrap { grid-template-columns: minmax(0,1fr); gap: 1.8rem }
+  .erx-week dl div { font-size: .88rem }
 }

@@ -12,6 +12,9 @@ This repository hosts the [organization profile](profile/README.md), community g
 
 [English](https://erfora.org/en/) · [Bahasa Indonesia](https://erfora.org/id/) · [Application catalog](https://erfora.org/en/applications/) · [ERPForAll source](https://github.com/IndoERP/ERPForAll)
 
+Explore the Enterprise Resource Execution (ERX) pilot through a quotation follow-up in
+[English](https://erfora.org/en/erx/) or [Bahasa Indonesia](https://erfora.org/id/erx/).
+
 ## Which orders should the warehouse plan for?
 
 [![ERPForAll Assistant comparing seven confirmed orders and three draft quotations in a demo company](website/assets/assistant-chart-1280.png)](https://erfora.org/en/ai-assistant/)

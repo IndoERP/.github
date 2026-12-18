@@ -1,12 +1,13 @@
 # ERPForAll
 
-> Jelajahi ERPForAll, ERP open source dengan dasbor AI, akuntansi persediaan, konsolidasi grup, serta portal pelanggan dan rekrutmen di infrastruktur Anda.
+> Kelola penjualan, rantai pasok, keuangan dan SDM dengan ERPForAll. Coba dasbor AI dan simulasi Enterprise Resource Execution (ERX) untuk penjualan.
 
 Masih dalam pengembangan awal. Tur produk menggunakan data demo. Fitur mengikuti aplikasi yang dipasang, pengaturan perusahaan dan hak akses.
 
 - [ERPForAll](https://erfora.org/id/)
 - [Dokumentasi](https://erfora.org/id/docs/)
 - [Aplikasi bisnis](https://erfora.org/id/applications/)
+- [Enterprise Resource Execution (ERX)](https://erfora.org/id/erx/) — Jelajahi uji coba ERX di ERPForAll untuk penawaran penjualan yang hampir kedaluwarsa. Tinjau tugas, uji perubahan status dan periksa hasil dengan data fiktif.
 
 ## Penjualan dan layanan
 

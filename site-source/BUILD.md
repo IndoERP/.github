@@ -1,8 +1,8 @@
 # erfora.org
 
 Edit both languages in `site-source/pages.py`, the assistant demonstration
-in `site-source/assistant.py` and the isometric illustration in
-`site-source/district.py`. The AI and inventory examples run locally using
+in `site-source/assistant.py`, the ERX sales pilot in `site-source/erx.py` and the isometric illustration in
+`site-source/district.py`. The ERX, AI and inventory examples run locally using
 illustrative data. From the repository root run these commands with Python 3.10
 or newer.
 
@@ -57,3 +57,14 @@ Keep credentials, staff data and live customer records out of published files.
 
 The two responsive Assistant chart captures use the running ERPForAll client
 and the ten-order sample response from the browser workspace test.
+
+
+## ERX simulation
+
+Keep the shipped features, the optional sales pilot in development and possible
+future uses separate. The example in `website/erx.js` uses fictional records
+rendered by `erx.py` and never calls the ERP. In both languages, preview three
+tasks, let the first quote become an order, then confirm the remaining two.
+Repeat the confirmation and check that the same two tasks are shown. Reset and
+uncheck the change simulation to verify the three-task path. Without JavaScript,
+the scenario, records, product status and references remain visible.

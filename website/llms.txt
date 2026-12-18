@@ -2,11 +2,12 @@
 
 > ERPForAll is an open-source, self-hosted ERP platform from IndoERP. It uses Rust and PostgreSQL. Addons connect sales, procurement, inventory, manufacturing, accounting and HR.
 
-The project is in early development. The public demos use sample data. Available workflows depend on installed addons, company policies and user permissions.
+The project is in early development. The public demos use sample data. Available workflows depend on installed addons, company policies and user permissions. The optional Enterprise Resource Execution (ERX) sales pilot is in development. Its public simulation runs locally with fictional data.
 
 ## English
 
 - [Official website](https://erfora.org/en/)
+- [Enterprise Resource Execution (ERX) sales pilot](https://erfora.org/en/erx/)
 - [English resource index](https://erfora.org/en/llms.txt)
 - [AI Assistant, Canvas and Saved Insights](https://erfora.org/en/ai-assistant/)
 - [Inventory Posting Book and costing methods](https://erfora.org/en/posting-book/)
@@ -18,6 +19,7 @@ The project is in early development. The public demos use sample data. Available
 ## Bahasa Indonesia
 
 - [Situs resmi](https://erfora.org/id/)
+- [Uji coba Enterprise Resource Execution (ERX) untuk penjualan](https://erfora.org/id/erx/)
 - [Indeks panduan bahasa Indonesia](https://erfora.org/id/llms.txt)
 - [Asisten AI, Canvas, dan Saved Insights](https://erfora.org/id/ai-assistant/)
 - [Posting Book dan metode penilaian persediaan](https://erfora.org/id/posting-book/)

@@ -5,13 +5,17 @@
   </picture>
 </p>
 
-<h3 align="center">Open-source ERP from Indonesia</h3>
+<h3 align="center">Open-source ERP and Enterprise Resource Execution from Indonesia</h3>
 
 <p align="center"><strong><a href="https://erfora.org/">erfora.org</a> · <a href="https://erfora.org/id/">Bahasa Indonesia</a> · <a href="https://github.com/IndoERP/ERPForAll">Source code</a> · <a href="https://erfora.org/en/docs/">Documentation</a></strong></p>
 
 IndoERP develops **ERPForAll**, a self-hosted ERP system built with Rust and PostgreSQL.
 Finance, manufacturing and commercial teams share one workspace. Choose applications for each database,
 then define which records people can see and which decisions require approval in each company.
+
+[Try Enterprise Resource Execution (ERX)](https://erfora.org/en/erx/) with a sample quotation.
+See how a salesperson can review an approaching expiration, confirm an internal task and check its receipt.
+[Simulasi ERX dalam Bahasa Indonesia](https://erfora.org/id/erx/).
 
 <p align="center">
   <a href="https://erfora.org/en/sales/"><img src="https://erfora.org/assets/pipeline-dark.jpg" alt="Sales pipeline with six opportunities across four stages in the ERPForAll demo" width="880"></a>

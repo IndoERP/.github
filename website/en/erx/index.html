@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Enterprise Resource Execution (ERX) | ERPForAll</title>
+  <meta name="description" content="Explore ERPForAll’s open-source ERX pilot for expiring sales quotes. Preview tasks, test a last-minute change and check the outcome with fictional data.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://erfora.org/en/erx/">
+  <link rel="alternate" hreflang="en" href="https://erfora.org/en/erx/">
+  <link rel="alternate" hreflang="id" href="https://erfora.org/id/erx/">
+  <link rel="alternate" hreflang="x-default" href="https://erfora.org/en/erx/">
+  <link rel="describedby" type="text/plain" href="/en/llms.txt">
+  <meta property="og:site_name" content="ERPForAll">
+  <meta property="og:title" content="Enterprise Resource Execution (ERX) | ERPForAll">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:url" content="https://erfora.org/en/erx/">
+  <meta property="og:image" content="https://erfora.org/assets/pipeline-dark.jpg">
+  <meta property="og:image:alt" content="Opportunities by stage in CRM">
+  <meta property="og:description" content="Explore ERPForAll’s open-source ERX pilot for expiring sales quotes. Preview tasks, test a last-minute change and check the outcome with fictional data.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://erfora.org/#publisher","name":"IndoERP","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP"},{"@type":"WebSite","@id":"https://erfora.org/#website","url":"https://erfora.org/","name":"ERPForAll","inLanguage":["en","id"],"publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"SoftwareApplication","@id":"https://erfora.org/#software","name":"ERPForAll","applicationCategory":"BusinessApplication","operatingSystem":"Linux, macOS","url":"https://erfora.org/","sameAs":"https://github.com/IndoERP/ERPForAll","publisher":{"@id":"https://erfora.org/#publisher"}},{"@type":"WebPage","@id":"https://erfora.org/en/erx/#page","url":"https://erfora.org/en/erx/","name":"Enterprise Resource Execution (ERX)","description":"Explore ERPForAll’s open-source ERX pilot for expiring sales quotes. Preview tasks, test a last-minute change and check the outcome with fictional data.","inLanguage":"en","image":"https://erfora.org/assets/pipeline-dark.jpg","isPartOf":{"@id":"https://erfora.org/#website"},"about":{"@id":"https://erfora.org/#software"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ERPForAll","item":"https://erfora.org/en/"},{"@type":"ListItem","position":2,"name":"Enterprise Resource Execution (ERX)","item":"https://erfora.org/en/erx/"}]},"mentions":{"@type":"DefinedTerm","name":"Enterprise Resource Execution","alternateName":"ERX"},"citation":["https://www.gartner.com/en/articles/hype-cycle-for-erp","https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-process"]}]}</script>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+  <script defer src="/navigation.js"></script>
+  <link rel="stylesheet" href="/guides.css">
+  <link rel="stylesheet" href="/erx.css">
+  <script defer src="/erx.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/en/" aria-label="ERPForAll"><img src="/assets/logo.svg" width="1920" height="510" alt="ERPForAll"></a>
+      <nav id="navigation" aria-label="Main"><a aria-current="page" href="/en/erx/" class="">ERX</a><a href="/en/#assistant" class="">AI Assistant</a><a href="/en/#tour" class="">Product tour</a><a href="/en/#enterprise" class="">Enterprise</a><a href="/en/#applications" class="">Applications</a><a href="/en/docs/" class="">Documentation<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></nav>
+      <div class="tools"><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll on GitHub" title="ERPForAll on GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a class="locale" href="/id/erx/?lang=id" lang="id" hreflang="id" title="Bahasa Indonesia" aria-label="Bahasa Indonesia"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg> ID</a><a href="/en/#evaluate" class="cta small">Get started</a>
+        <button hidden class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><svg aria-hidden="true" class="i-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg><svg aria-hidden="true" class="i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      </div>
+    </div>
+  </header>
+<main id="main" class="erx">
+    <div class="x-hero"><div class="wrap">
+      <div class="crumbs"><a href="/en/">ERPForAll</a><span aria-hidden="true">/</span>Pilot in development</div>
+      <h1>Enterprise Resource Execution (ERX)</h1>
+      <p>ERX connects business events to the people who can act on them. In our sales pilot, ERP rules identify quotes that need attention. The seller reviews the proposed work and checks the result.</p>
+    </div></div>
+    <section class="x-example wrap" id="simulation" aria-labelledby="x-title">
+      <div class="x-intro">
+        <div>
+          <h2 id="x-title">Review five expiring quotes</h2>
+          <p>Of 12 sent quotes, five have open tasks and two have recorded outcomes. Choose from the five that still need attention.</p>
+        </div>
+        <button type="button" class="x-reset subtle" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>
+          Restart simulation
+        </button>
+      </div>
+      <div class="x-console">
+        <div class="x-sheet">
+          <div class="x-company"><h3>Contoh Niaga</h3><span>4–10 January 2027</span></div>
+          <div class="x-columns" aria-hidden="true"><span>Quote</span><span>Expires</span><span>Quoted value</span></div>
+          <ul class="x-quotes" aria-label="Choose quotes for follow-up"><li>
+          <label><input type="checkbox" value="PN-301" data-amount="18500000" checked disabled>
+            <span class="x-name"><b>Display shelving</b><span>PN-301</span></span>
+            <time datetime="2027-01-04">4 Jan</time>
+            <span class="x-price">IDR 18,500,000</span>
+            <strong class="x-state" hidden></strong>
+          </label>
+        </li><li>
+          <label><input type="checkbox" value="PN-302" data-amount="9600000" checked disabled>
+            <span class="x-name"><b>Checkout counter</b><span>PN-302</span></span>
+            <time datetime="2027-01-05">5 Jan</time>
+            <span class="x-price">IDR 9,600,000</span>
+            <strong class="x-state" hidden></strong>
+          </label>
+        </li><li>
+          <label><input type="checkbox" value="PN-303" data-amount="14700000" checked disabled>
+            <span class="x-name"><b>Filing cabinet</b><span>PN-303</span></span>
+            <time datetime="2027-01-05">5 Jan</time>
+            <span class="x-price">IDR 14,700,000</span>
+            <strong class="x-state" hidden></strong>
+          </label>
+        </li><li>
+          <label><input type="checkbox" value="PN-304" data-amount="8400000"  disabled>
+            <span class="x-name"><b>Office chairs</b><span>PN-304</span></span>
+            <time datetime="2027-01-07">7 Jan</time>
+            <span class="x-price">IDR 8,400,000</span>
+            <strong class="x-state" hidden></strong>
+          </label>
+        </li><li>
+          <label><input type="checkbox" value="PN-305" data-amount="22500000"  disabled>
+            <span class="x-name"><b>Conference table</b><span>PN-305</span></span>
+            <time datetime="2027-01-09">9 Jan</time>
+            <span class="x-price">IDR 22,500,000</span>
+            <strong class="x-state" hidden></strong>
+          </label>
+        </li></ul>
+          <div class="x-summary" hidden><span>Selection</span><strong id="x-choice"></strong></div>
+        </div>
+        <div class="x-review">
+          <span class="x-mode">Interactive prototype</span>
+          <div role="status" aria-atomic="true">
+            <h3>A quote expires today</h3>
+            <p>PN-301 expires on 4 January. Review your selection before scheduling internal follow-ups.</p>
+          </div>
+          <div class="x-value" hidden>
+            <span>Selected quote value</span>
+            <strong id="x-value"></strong>
+          </div>
+          <label class="x-change" hidden><input type="checkbox" checked><span></span></label>
+          <div class="x-actions" hidden>
+            <button type="button" id="x-next"></button>
+            <button type="button" id="x-back" hidden>Change selection</button>
+          </div>
+          <noscript>Enable JavaScript to test a change in quote status during confirmation.</noscript>
+        </div>
+      </div>
+      <p class="x-disclosure">This browser simulation groups fictional quotes for review. The pilot handles one quote at a time. No request goes to an ERP or AI provider, and no tasks or emails are sent.</p>
+    </section>
+    <section class="x-context">
+      <div class="wrap">
+        <div>
+          <h2>Where the pilot fits</h2>
+          <h3>In ERPForAll today</h3>
+          <p>The sales team tracks opportunities, prepares quotes and schedules activities. With Sales and a configured AI Assistant, a seller can ask how many open quotes expire over the next few days. Access follows the active company and the seller’s permissions.</p>
+          <h3>In development</h3>
+          <p>The optional ERX addon checks your sent quotes due today or in the next six days. Review a quote, confirm an internal activity and check the receipt. The pilot checks for duplicate follow-ups and leaves customer contact to the salesperson.</p>
+        </div>
+        <figure class="guide-shot">
+          <a href="/assets/pipeline-dark.jpg" aria-label="Open the sales pipeline screenshot">
+            <img src="/assets/pipeline-dark.jpg" alt="Opportunities by stage in CRM" width="1512" height="930" loading="lazy">
+          </a>
+          <figcaption>ERPForAll CRM demo. Two opportunities worth USD 44,500 in total are still at proposal. The USD 36,000 deal is in negotiation. Check the actual quotes before assigning follow-ups.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap x-criteria">
+      <h2>What to verify before expanding</h2>
+      <div>
+        <h3>Start with a test database</h3>
+        <p>Use a <a href="/en/installation/">test installation</a> that includes the ERX addon. Install ERX explicitly, then grant a test seller access to Sales and ERX quotation follow-ups. In the active company, open ERX, select Quotation follow-ups and compare one proposed activity with the original quote.</p>
+        <h3>Scope and authority</h3>
+        <p>Compare the counts with the original documents. Switch company and role, then confirm that the user cannot act on records outside their scope. An internal reminder gives no authority to change prices, confirm an order or contact a customer.</p>
+        <h3>Changes and retries</h3>
+        <p>Change one quote between preview and confirmation. Check that the seller can review the revised list. Repeat the confirmation and compare the receipt with the activity list. Count completed follow-ups separately from tasks created.</p>
+        <h3>Business results</h3>
+        <p>Measure time spent reviewing each case and the share of quotes that expire without follow-up. Compare manual work, ERP rules alone and rules with AI explanations. Orders awaiting shipment and discrepancies on vendor bills are possible future trials.</p>
+      </div>
+    </section>
+    <section class="wrap x-background">
+      <h2>How the industry uses ERX</h2>
+      <p>In July 2026, <a href="https://www.gartner.com/en/articles/hype-cycle-for-erp">Gartner</a> described ERX as the convergence of connected data, embedded analysis and automation. For a related example, <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-process">Microsoft documents how Sales Order Agent</a> presents quotes and orders for review. The ERPForAll pilot focuses on internal work before a quotation expires.</p>
+    </section>
+    <section class="wrap related">
+      <h2>Explore the underlying applications</h2>
+      <div class="guide-list">
+        <a href="/en/sales/"><b>CRM and sales</b><p>Review the sales pipeline and follow a quote into an order.</p></a>
+        <a href="/en/ai-assistant/"><b>AI Assistant and Canvas</b><p>Compare chart and table totals with the sales list.</p></a>
+        <a href="/en/approvals/"><b>Approval workflows</b><p>Test a request, a review and the resulting decision.</p></a>
+        <a href="/en/access/"><b>Company and role access</b><p>Check which records each person can see and change.</p></a>
+      </div>
+    </section>
+  </main>
+  <footer id="community">
+    <div class="wrap">
+      <div class="links">
+        <div>
+          <img src="/assets/logo-dark.svg" width="1920" height="510" alt="ERPForAll" loading="lazy">
+          <p>An independent open-source project by <a href="/en/community/" class="">IndoERP</a>.</p>
+          <a href="/id/erx/?lang=id" lang="id"><svg aria-hidden="true" class="i-lang" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z"/></svg>Bahasa Indonesia</a>
+        </div>
+        <div><h3>Product</h3><a aria-current="page" href="/en/erx/" class="">ERX</a><a href="/en/#assistant" class="">AI Assistant</a><a href="/en/#tour" class="">Product tour</a><a href="/en/#enterprise" class="">Enterprise</a><a href="/en/#portal" class="">Portal</a><a href="/en/#applications" class="">Applications</a><a href="/en/#platform" class="">Platform</a><a href="/en/#evaluate" class="">Get started</a></div><div><h3>Resources</h3><a href="/en/docs/" class="">Documentation</a><a href="/en/releases/" class="">Releases</a><a href="/en/deployment/" class="">Deployment</a><a href="/en/development/" class="">Developer guide</a><a href="/en/agent-kit/" class="">Agent toolkit</a></div><div><h3>Community</h3><a class="github" href="https://github.com/IndoERP/ERPForAll" aria-label="ERPForAll on GitHub" title="ERPForAll on GitHub"><span aria-hidden="true"></span><b>GitHub</b></a><a href="/en/community/" class="">Discussions</a><a href="/en/contribute/" class="">Contribute</a><a href="/en/issues/" class="">Issues</a><a href="/en/security/" class="">Security policy</a></div>
+      </div>
+      <div class="fine">
+        <span>ERPForAll contributors</span>
+        <a href="https://db-ip.com/" class="">IP geolocation by DB-IP</a>
+        <span><a href="/en/licenses/mit/" class="">MIT</a> or <a href="/en/licenses/apache/" class="">Apache 2.0</a> &nbsp; / &nbsp; <a href="/en/licenses/notices/" class="">Third-party notices</a> &nbsp; / &nbsp; <a href="/en/licenses/fonts/" class="">Font license</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

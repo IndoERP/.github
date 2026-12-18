@@ -109,6 +109,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/email-marketing/" />
   </url>
   <url>
+    <loc>https://erfora.org/en/erx/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/erx/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/erx/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/erx/" />
+  </url>
+  <url>
     <loc>https://erfora.org/en/expenses/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/expenses/" />
     <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/expenses/" />
@@ -371,6 +377,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/email-marketing/" />
     <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/email-marketing/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/email-marketing/" />
+  </url>
+  <url>
+    <loc>https://erfora.org/id/erx/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erfora.org/en/erx/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://erfora.org/id/erx/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erfora.org/en/erx/" />
   </url>
   <url>
     <loc>https://erfora.org/id/expenses/</loc>
