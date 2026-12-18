@@ -14,12 +14,16 @@ Finance, manufacturing and commercial teams share one workspace. Choose applicat
 then define which records people can see and which decisions require approval in each company.
 
 <p align="center">
-  <a href="https://erfora.org/#tour"><img src="accounting-dashboard.png" alt="ERPForAll accounting dashboard with demo invoices, vendor bills, bank and cash journals" width="880"></a>
+  <a href="https://erfora.org/en/sales/"><img src="https://erfora.org/assets/pipeline-dark.jpg" alt="Sales pipeline with six opportunities across four stages in the ERPForAll demo" width="880"></a>
 </p>
+
+**Which deals belong in the forecast?** In this demo, two proposals worth USD 44,500 are marked Best Case.
+Only the USD 36,000 negotiation is marked Commit. [Review the pipeline](https://erfora.org/en/sales/) before
+including the proposals in a sales forecast.
 
 ### From a question to a dashboard
 
-Ask the [AI Assistant](https://erfora.org/#assistant) whether orders kept growing after a strong March. Compare a
+Ask the [AI Assistant](https://erfora.org/#assistant) how November order volume compared with October. Compare a
 chart and table in **Canvas Studio**, change the date range and open the orders behind a count.
 New dashboards retain their title and layout in chat history. Reopening one reads current data under your
 permissions. Share a report with a group through **Saved Insights** so each colleague sees only the results they can access.
@@ -52,5 +56,3 @@ Ask a question in [Discussions](https://github.com/IndoERP/ERPForAll/discussions
 We welcome workflow examples, documentation, translations, tests and code.
 Read the [contribution guide](https://github.com/IndoERP/ERPForAll/blob/main/CONTRIBUTING.md) and sign off your commits with `git commit -s`.
 Report [security concerns](https://github.com/IndoERP/ERPForAll/blob/main/SECURITY.md) privately.
-
-<sub>The accounting dashboard shows fictional demo records.</sub>
