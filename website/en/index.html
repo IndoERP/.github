@@ -334,12 +334,41 @@
     <section class="wrap pad start" id="install">
       <div class="setup" id="evaluate">
         <h2>Install ERPForAll</h2>
-        <p>ERPForAll is in early development. Select “Include sample data” during setup to evaluate workflows in an isolated workspace before considering a live rollout.</p>
-        <p>For guided setup on Linux or macOS, use Git, Bash, Python 3.10+, curl and Docker Compose v2 with linux/amd64 support.</p>
-        <div class="code"><pre><code>git clone --depth 1 --branch main https://github.com/IndoERP/ERPForAll.git
+        <p>ERPForAll is in early development. Choose “Include sample data” during setup to explore workflows in a separate workspace.</p>
+        <div class="install-tabs" role="tablist" aria-label="Installation method" hidden>
+          <button type="button" role="tab" id="terminal-tab" aria-controls="install-terminal"><svg aria-hidden="true" class="i-terminal" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l6 6-6 6m9 0h7"/></svg>Terminal</button>
+          <button type="button" role="tab" id="agent-tab" aria-controls="install-agent"><svg aria-hidden="true" class="i-agent" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4c0 5-3 8-8 8 5 0 8 3 8 8 0-5 3-8 8-8-5 0-8-3-8-8ZM19 2v6m-3-3h6m-3 11v5m-2.5-2.5h5"/></svg>Copy this prompt to your agent</button>
+        </div>
+        <div class="install-panel" id="install-terminal">
+          <noscript><h3>Terminal</h3></noscript>
+          <p>For guided setup on Linux or macOS, use Git, Bash, Python 3.10+, curl and Docker Compose v2 with linux/amd64 support.</p>
+          <div class="code"><pre><code>git clone --depth 1 --branch main https://github.com/IndoERP/ERPForAll.git
 cd ERPForAll
-scripts/install.sh --setup</code></pre><button hidden type="button" aria-label="Copy commands"><svg aria-hidden="true" class="i-copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h13v14H7V7Zm-3 9V3h12"/></svg><svg aria-hidden="true" class="i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></button></div>
-        <span class="notice" role="status" data-ok="Commands copied" data-failed="Select the commands and copy manually."></span>
+scripts/install.sh --setup</code></pre><button class="copy-install" hidden type="button" aria-label="Copy commands"><svg aria-hidden="true" class="i-copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h13v14H7V7Zm-3 9V3h12"/></svg><svg aria-hidden="true" class="i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></button></div>
+          <span class="notice" role="status" data-ok="Commands copied" data-failed="Text selected. Copy it manually."></span>
+        </div>
+        <div class="install-panel" id="install-agent">
+          <noscript><h3>Copy this prompt to your agent</h3></noscript>
+          <p>Paste this into Codex, Claude Code, Gemini CLI or Antigravity to set up ERPForAll with the <a href="/en/agent-kit/" class="subtle">ERPForAll Agent Kit</a>.</p>
+          <div class="prompt">
+            <div class="prompt-bar"><span>Setup prompt</span><button class="copy-install" hidden type="button"><svg aria-hidden="true" class="i-copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h13v14H7V7Zm-3 9V3h12"/></svg><svg aria-hidden="true" class="i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Copy prompt</button></div>
+            <pre>Set up ERPForAll on my computer with sample data. Leave existing workspaces untouched. Keep passwords and private setup links out of chat and logs.<span id="prompt-steps">
+
+1. Clone https://github.com/IndoERP/ERPForAll.git (main) and https://github.com/IndoERP/erpforall-agent-kit.git side by side in a new directory. Check the prerequisites in ERPForAll/docs/install.md and read the Agent Kit README.
+
+2. Work from ERPForAll. Install the kit for this project only. Replace AGENT with your client (codex, claude, gemini or antigravity). For other clients, read the kit’s skills directly.
+../erpforall-agent-kit/install.sh --agent AGENT --scope project --project-dir .
+
+3. Read skills/erpforall-knowledge-graph/SKILL.md in the kit and check the Contacts dependencies with its tool.
+python3 -I -B ../erpforall-agent-kit/tools/addon-graph.py addon contacts
+
+4. Run scripts/install.sh --setup and guide me through creating a new local workspace with “Include sample data” selected. Verify that /erp/health/ready returns HTTP 200. Ask me to sign in and check that Contacts opens with sample records.
+
+Report the local ERP URL, the dependencies you found, what you verified and anything still pending.</span></pre>
+            <button class="read-prompt" type="button" hidden aria-controls="prompt-steps" data-more="Read full prompt" data-less="Show less"></button>
+          </div>
+          <span class="notice" role="status" data-ok="Prompt copied" data-failed="Text selected. Copy it manually."></span>
+        </div>
         <div class="act"><a href="/en/installation/" class="cta">Installation guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="/en/releases/" class="subtle">View releases<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
       </div>
       <a href="/assets/guided-setup.png" class="preview" aria-label="Enlarge guided setup">

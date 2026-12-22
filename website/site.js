@@ -94,17 +94,62 @@ search.addEventListener("input", () => {
   one("#empty").hidden = shown().length !== 0;
 });
 
-if (navigator.clipboard?.writeText) {
-  const button = one(".code button");
-  const notice = one(".notice");
+const promptToggle = one(".read-prompt");
+const promptSteps = one("#prompt-steps");
+function expandPrompt(open) {
+  promptSteps.hidden = !open;
+  promptToggle.setAttribute("aria-expanded", String(open));
+  promptToggle.textContent = open ? promptToggle.dataset.less : promptToggle.dataset.more;
+}
+expandPrompt(false);
+promptToggle.hidden = false;
+promptToggle.addEventListener("click", () => expandPrompt(promptSteps.hidden));
+
+const installTabs = all(".install-tabs button");
+function showInstallTab(active) {
+  installTabs.forEach(tab => {
+    const selected = tab === active;
+    tab.setAttribute("aria-selected", String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+    document.getElementById(tab.getAttribute("aria-controls")).hidden = !selected;
+  });
+}
+installTabs.forEach((tab, index) => {
+  const panel = document.getElementById(tab.getAttribute("aria-controls"));
+  panel.setAttribute("role", "tabpanel");
+  panel.setAttribute("aria-labelledby", tab.id);
+  tab.addEventListener("click", () => {
+    showInstallTab(tab);
+    history.replaceState(null, "", index === 0 ? "#install" : "#install-agent");
+  });
+  tab.addEventListener("keydown", event => {
+    const count = installTabs.length;
+    const next = {
+      ArrowLeft: (index + count - 1) % count,
+      ArrowRight: (index + 1) % count,
+      Home: 0,
+      End: count - 1
+    }[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    installTabs[next].focus();
+    installTabs[next].click();
+  });
+
+  const button = one(".copy-install", panel);
+  const notice = one(".notice", panel);
+  const text = one("pre", panel);
   button.hidden = false;
   let timer;
   button.addEventListener("click", async () => {
     try {
-      await navigator.clipboard.writeText(one(".code code").textContent);
+      await navigator.clipboard.writeText(text.textContent);
       button.classList.add("copied");
       notice.textContent = notice.dataset.ok;
     } catch {
+      button.classList.remove("copied");
+      if (panel.contains(promptSteps)) expandPrompt(true);
+      window.getSelection().selectAllChildren(text);
       notice.textContent = notice.dataset.failed;
     }
     clearTimeout(timer);
@@ -113,4 +158,10 @@ if (navigator.clipboard?.writeText) {
       notice.textContent = "";
     }, 4000);
   });
+});
+function installFromHash() {
+  showInstallTab(location.hash === "#install-agent" ? one("#agent-tab") : one("#terminal-tab"));
 }
+installFromHash();
+one(".install-tabs").hidden = false;
+window.addEventListener("hashchange", installFromHash);

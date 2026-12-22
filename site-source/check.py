@@ -22,6 +22,7 @@ class Page(HTMLParser):
         self.fields = defaultdict(list)
         self.ids = set()
         self.links = []
+        self.install_tabs = {}
         self.screens = 0
         self.themed_images = 0
         self.modes = []
@@ -37,7 +38,8 @@ class Page(HTMLParser):
         if tag in ("head", "header", "footer"):
             self.region = tag
         json_ld = tag == "script" and a.get("type") == "application/ld+json"
-        if json_ld or tag == "h1" or (tag == "title" and self.region == "head"):
+        prompt = tag == "span" and a.get("id") == "prompt-steps"
+        if json_ld or prompt or tag == "h1" or (tag == "title" and self.region == "head"):
             self.capture = tag
             self.fields[tag].append("")
         if tag == "meta" and a.get("name") == "description":
@@ -48,6 +50,8 @@ class Page(HTMLParser):
             self.fields[a["hreflang"]].append(a.get("href"))
         if "id" in a:
             self.ids.add(a["id"])
+        if tag == "button" and a.get("role") == "tab" and a.get("id") in ("terminal-tab", "agent-tab"):
+            self.install_tabs[a["id"]] = a.get("aria-controls")
         if tag == "figure" and a.get("class") == "screen":
             self.screens += 1
         if tag == "img" and a.get("src", "").startswith("/assets/tour/"):
@@ -107,6 +111,19 @@ class Page(HTMLParser):
             label = "Install Now" if self.path == "/en/" else "Instal Sekarang"
             if f'<a href="#install" class="cta">{label}' not in self.source:
                 self.errors.append("missing installation call to action")
+            tabs = {"terminal-tab": "install-terminal", "agent-tab": "install-agent"}
+            if self.install_tabs != tabs or not set(tabs.values()) <= self.ids:
+                self.errors.append("missing installation tab or panel")
+            prompt_label = "Copy this prompt to your agent" if self.path == "/en/" else "Salin prompt ini untuk agen AI"
+            if prompt_label not in self.source:
+                self.errors.append("missing localized agent prompt label")
+            steps = "".join(self.fields["span"])
+            for text in (REPO + ".git", "https://github.com/IndoERP/erpforall-agent-kit.git",
+                         "../erpforall-agent-kit/install.sh --agent AGENT --scope project --project-dir .",
+                         "python3 -I -B ../erpforall-agent-kit/tools/addon-graph.py addon contacts",
+                         "scripts/install.sh --setup", "/erp/health/ready"):
+                if text not in steps:
+                    self.errors.append(f"missing installation instruction {text}")
             if not self.screens or self.screens != self.themed_images:
                 self.errors.append("each tour screen needs two captures")
         elif self.path not in ("/en/portal/", "/id/portal/", "/en/installation/", "/id/installation/"):

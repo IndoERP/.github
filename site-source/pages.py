@@ -23,6 +23,8 @@ def icon(name):
         "plus": "M4 12h16M12 4v16",
         "menu": "M2 8h20M2 16h20",
         "search": "M20 20l-5-5m2-6a7 7 0 1 0 0 .1Z",
+        "terminal": "M4 6l6 6-6 6m9 0h7",
+        "agent": "M10 4c0 5-3 8-8 8 5 0 8 3 8 8 0-5 3-8 8-8-5 0-8-3-8-8ZM19 2v6m-3-3h6m-3 11v5m-2.5-2.5h5",
         "copy": "M7 7h13v14H7V7Zm-3 9V3h12",
         "check": "M4 12l5 5L20 6",
         "buyer": "M5 21h14V4H5ZM9 2h6v4H9ZM8 11h8m-8 4h5",
@@ -132,6 +134,33 @@ def build(lang):
     ]
     questions = "".join(f'<article><h3>{q}</h3><p>{answer}</p>{link(url,label,"subtle","go")}</article>' for q,answer,url,label in decisions)
     command = "git clone --depth 1 --branch main https://github.com/IndoERP/ERPForAll.git\ncd ERPForAll\nscripts/install.sh --setup"
+    agent_label = t("Copy this prompt to your agent", "Salin prompt ini untuk agen AI")
+    agent_intro = t("Set up ERPForAll on my computer with sample data. Leave existing workspaces untouched. Keep passwords and private setup links out of chat and logs.",
+                    "Bantu saya memasang ERPForAll di komputer ini dengan data contoh. Biarkan lingkungan yang sudah ada tetap utuh. Jaga agar kata sandi dan tautan privat instalasi tidak muncul di percakapan atau log.")
+    install_kit = "../erpforall-agent-kit/install.sh --agent AGENT --scope project --project-dir ."
+    graph = "python3 -I -B ../erpforall-agent-kit/tools/addon-graph.py addon contacts"
+    agent_steps = t(f"""1. Clone {repo}.git (main) and {org}/erpforall-agent-kit.git side by side in a new directory. Check the prerequisites in ERPForAll/docs/install.md and read the Agent Kit README.
+
+2. Work from ERPForAll. Install the kit for this project only. Replace AGENT with your client (codex, claude, gemini or antigravity). For other clients, read the kit’s skills directly.
+{install_kit}
+
+3. Read skills/erpforall-knowledge-graph/SKILL.md in the kit and check the Contacts dependencies with its tool.
+{graph}
+
+4. Run scripts/install.sh --setup and guide me through creating a new local workspace with “Include sample data” selected. Verify that /erp/health/ready returns HTTP 200. Ask me to sign in and check that Contacts opens with sample records.
+
+Report the local ERP URL, the dependencies you found, what you verified and anything still pending.""", f"""1. Di folder baru, klon {repo}.git (main) dan {org}/erpforall-agent-kit.git secara berdampingan. Cek prasyarat di ERPForAll/docs/install.md dan baca README Agent Kit.
+
+2. Dari folder ERPForAll, pasang kit hanya untuk proyek ini. Ganti AGENT dengan nama klien yang kamu gunakan (codex, claude, gemini atau antigravity). Untuk klien lain, baca langsung berkas skill di dalam kit.
+{install_kit}
+
+3. Baca skills/erpforall-knowledge-graph/SKILL.md di dalam kit dan periksa dependensi Contacts dengan alat berikut.
+{graph}
+
+4. Jalankan scripts/install.sh --setup dan pandu saya membuat lingkungan lokal baru dengan opsi “Include sample data”. Pastikan /erp/health/ready mengembalikan HTTP 200. Minta saya masuk dan memeriksa apakah Contacts menampilkan data contoh.
+
+Laporkan URL lokal ERP, dependensi yang ditemukan, hasil pemeriksaan dan langkah yang masih perlu dilakukan.""")
+    manual_copy = t("Text selected. Copy it manually.", "Teks dipilih. Salin secara manual.")
     footer = [
         (t("Product","Produk"), [(path+"erx/", "ERX")] + [("#"+k, labels[k]) for k in ("assistant","tour","enterprise","portal","applications","platform","evaluate")]),
         (t("Resources","Panduan"), [(base,guide),(path+"releases/",t("Releases","Rilis")),(path+"deployment/",t("Deployment","Penerapan")),(path+"development/",t("Developer guide","Panduan pengembang")),(path+"agent-kit/",t("Agent toolkit","Perangkat agen"))]),
@@ -249,10 +278,29 @@ def build(lang):
     <section class="wrap pad start" id="install">
       <div class="setup" id="evaluate">
         <h2>{t("Install ERPForAll","Instal ERPForAll")}</h2>
-        <p>{t("ERPForAll is in early development. Select “Include sample data” during setup to evaluate workflows in an isolated workspace before considering a live rollout.", "ERPForAll masih dalam tahap awal pengembangan. Pilih “Include sample data” saat instalasi untuk menguji alur kerja di lingkungan terpisah sebelum mempertimbangkan penerapan.")}</p>
-        <p>{t("For guided setup on Linux or macOS, use Git, Bash, Python 3.10+, curl and Docker Compose v2 with linux/amd64 support.", "Untuk instalasi terpandu di Linux atau macOS, gunakan Git, Bash, Python 3.10+, curl, dan Docker Compose v2 dengan dukungan linux/amd64.")}</p>
-        <div class="code"><pre><code>{escape(command)}</code></pre><button hidden type="button" aria-label="{t("Copy commands","Salin perintah")}">{icon("copy")}{icon("check")}</button></div>
-        <span class="notice" role="status" data-ok="{t("Commands copied","Perintah disalin")}" data-failed="{t("Select the commands and copy manually.","Pilih perintah dan salin secara manual.")}"></span>
+        <p>{t("ERPForAll is in early development. Choose “Include sample data” during setup to explore workflows in a separate workspace.", "ERPForAll masih dalam tahap awal pengembangan. Pilih “Include sample data” saat instalasi untuk mencoba alur kerja di lingkungan terpisah.")}</p>
+        <div class="install-tabs" role="tablist" aria-label="{t("Installation method","Metode instalasi")}" hidden>
+          <button type="button" role="tab" id="terminal-tab" aria-controls="install-terminal">{icon("terminal")}Terminal</button>
+          <button type="button" role="tab" id="agent-tab" aria-controls="install-agent">{icon("agent")}{agent_label}</button>
+        </div>
+        <div class="install-panel" id="install-terminal">
+          <noscript><h3>Terminal</h3></noscript>
+          <p>{t("For guided setup on Linux or macOS, use Git, Bash, Python 3.10+, curl and Docker Compose v2 with linux/amd64 support.", "Untuk instalasi terpandu di Linux atau macOS, gunakan Git, Bash, Python 3.10+, curl, dan Docker Compose v2 dengan dukungan linux/amd64.")}</p>
+          <div class="code"><pre><code>{escape(command)}</code></pre><button class="copy-install" hidden type="button" aria-label="{t("Copy commands","Salin perintah")}">{icon("copy")}{icon("check")}</button></div>
+          <span class="notice" role="status" data-ok="{t("Commands copied","Perintah disalin")}" data-failed="{manual_copy}"></span>
+        </div>
+        <div class="install-panel" id="install-agent">
+          <noscript><h3>{agent_label}</h3></noscript>
+          <p>{t("Paste this into Codex, Claude Code, Gemini CLI or Antigravity to set up ERPForAll with the", "Tempelkan prompt ini ke Codex, Claude Code, Gemini CLI, atau Antigravity untuk memasang ERPForAll dengan")} {link(path+"agent-kit/","ERPForAll Agent Kit","subtle")}.</p>
+          <div class="prompt">
+            <div class="prompt-bar"><span>{t("Setup prompt","Prompt instalasi")}</span><button class="copy-install" hidden type="button">{icon("copy")}{icon("check")}{t("Copy prompt","Salin prompt")}</button></div>
+            <pre>{escape(agent_intro)}<span id="prompt-steps">
+
+{escape(agent_steps)}</span></pre>
+            <button class="read-prompt" type="button" hidden aria-controls="prompt-steps" data-more="{t("Read full prompt","Lihat prompt lengkap")}" data-less="{t("Show less","Ringkas prompt")}"></button>
+          </div>
+          <span class="notice" role="status" data-ok="{t("Prompt copied","Prompt disalin")}" data-failed="{manual_copy}"></span>
+        </div>
         <div class="act">{link(path+"installation/",t("Installation guide","Panduan instalasi"),"cta","go")}{link(path+"releases/",t("View releases","Lihat rilis"),"subtle","go")}</div>
       </div>
       <a href="/assets/guided-setup.png" class="preview" aria-label="{t("Enlarge guided setup","Perbesar panduan instalasi")}">

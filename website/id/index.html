@@ -334,12 +334,41 @@
     <section class="wrap pad start" id="install">
       <div class="setup" id="evaluate">
         <h2>Instal ERPForAll</h2>
-        <p>ERPForAll masih dalam tahap awal pengembangan. Pilih “Include sample data” saat instalasi untuk menguji alur kerja di lingkungan terpisah sebelum mempertimbangkan penerapan.</p>
-        <p>Untuk instalasi terpandu di Linux atau macOS, gunakan Git, Bash, Python 3.10+, curl, dan Docker Compose v2 dengan dukungan linux/amd64.</p>
-        <div class="code"><pre><code>git clone --depth 1 --branch main https://github.com/IndoERP/ERPForAll.git
+        <p>ERPForAll masih dalam tahap awal pengembangan. Pilih “Include sample data” saat instalasi untuk mencoba alur kerja di lingkungan terpisah.</p>
+        <div class="install-tabs" role="tablist" aria-label="Metode instalasi" hidden>
+          <button type="button" role="tab" id="terminal-tab" aria-controls="install-terminal"><svg aria-hidden="true" class="i-terminal" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l6 6-6 6m9 0h7"/></svg>Terminal</button>
+          <button type="button" role="tab" id="agent-tab" aria-controls="install-agent"><svg aria-hidden="true" class="i-agent" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4c0 5-3 8-8 8 5 0 8 3 8 8 0-5 3-8 8-8-5 0-8-3-8-8ZM19 2v6m-3-3h6m-3 11v5m-2.5-2.5h5"/></svg>Salin prompt ini untuk agen AI</button>
+        </div>
+        <div class="install-panel" id="install-terminal">
+          <noscript><h3>Terminal</h3></noscript>
+          <p>Untuk instalasi terpandu di Linux atau macOS, gunakan Git, Bash, Python 3.10+, curl, dan Docker Compose v2 dengan dukungan linux/amd64.</p>
+          <div class="code"><pre><code>git clone --depth 1 --branch main https://github.com/IndoERP/ERPForAll.git
 cd ERPForAll
-scripts/install.sh --setup</code></pre><button hidden type="button" aria-label="Salin perintah"><svg aria-hidden="true" class="i-copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h13v14H7V7Zm-3 9V3h12"/></svg><svg aria-hidden="true" class="i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></button></div>
-        <span class="notice" role="status" data-ok="Perintah disalin" data-failed="Pilih perintah dan salin secara manual."></span>
+scripts/install.sh --setup</code></pre><button class="copy-install" hidden type="button" aria-label="Salin perintah"><svg aria-hidden="true" class="i-copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h13v14H7V7Zm-3 9V3h12"/></svg><svg aria-hidden="true" class="i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></button></div>
+          <span class="notice" role="status" data-ok="Perintah disalin" data-failed="Teks dipilih. Salin secara manual."></span>
+        </div>
+        <div class="install-panel" id="install-agent">
+          <noscript><h3>Salin prompt ini untuk agen AI</h3></noscript>
+          <p>Tempelkan prompt ini ke Codex, Claude Code, Gemini CLI, atau Antigravity untuk memasang ERPForAll dengan <a href="/id/agent-kit/" class="subtle">ERPForAll Agent Kit</a>.</p>
+          <div class="prompt">
+            <div class="prompt-bar"><span>Prompt instalasi</span><button class="copy-install" hidden type="button"><svg aria-hidden="true" class="i-copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h13v14H7V7Zm-3 9V3h12"/></svg><svg aria-hidden="true" class="i-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Salin prompt</button></div>
+            <pre>Bantu saya memasang ERPForAll di komputer ini dengan data contoh. Biarkan lingkungan yang sudah ada tetap utuh. Jaga agar kata sandi dan tautan privat instalasi tidak muncul di percakapan atau log.<span id="prompt-steps">
+
+1. Di folder baru, klon https://github.com/IndoERP/ERPForAll.git (main) dan https://github.com/IndoERP/erpforall-agent-kit.git secara berdampingan. Cek prasyarat di ERPForAll/docs/install.md dan baca README Agent Kit.
+
+2. Dari folder ERPForAll, pasang kit hanya untuk proyek ini. Ganti AGENT dengan nama klien yang kamu gunakan (codex, claude, gemini atau antigravity). Untuk klien lain, baca langsung berkas skill di dalam kit.
+../erpforall-agent-kit/install.sh --agent AGENT --scope project --project-dir .
+
+3. Baca skills/erpforall-knowledge-graph/SKILL.md di dalam kit dan periksa dependensi Contacts dengan alat berikut.
+python3 -I -B ../erpforall-agent-kit/tools/addon-graph.py addon contacts
+
+4. Jalankan scripts/install.sh --setup dan pandu saya membuat lingkungan lokal baru dengan opsi “Include sample data”. Pastikan /erp/health/ready mengembalikan HTTP 200. Minta saya masuk dan memeriksa apakah Contacts menampilkan data contoh.
+
+Laporkan URL lokal ERP, dependensi yang ditemukan, hasil pemeriksaan dan langkah yang masih perlu dilakukan.</span></pre>
+            <button class="read-prompt" type="button" hidden aria-controls="prompt-steps" data-more="Lihat prompt lengkap" data-less="Ringkas prompt"></button>
+          </div>
+          <span class="notice" role="status" data-ok="Prompt disalin" data-failed="Teks dipilih. Salin secara manual."></span>
+        </div>
         <div class="act"><a href="/id/installation/" class="cta">Panduan instalasi<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="/id/releases/" class="subtle">Lihat rilis<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
       </div>
       <a href="/assets/guided-setup.png" class="preview" aria-label="Perbesar panduan instalasi">
