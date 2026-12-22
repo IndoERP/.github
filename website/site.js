@@ -45,22 +45,6 @@ const initialScreen = location.hash.slice(1);
 chooseScreen(screens.some(s => s.id === initialScreen) ? initialScreen : screens[0].id, true);
 window.addEventListener("hashchange", () => chooseScreen(location.hash.slice(1), true));
 
-const dialog = one("dialog");
-if (typeof dialog.showModal === "function") {
-  all(".preview").forEach(preview => preview.addEventListener("click", event => {
-    if (event.metaKey || event.ctrlKey || event.shiftKey) return;
-    event.preventDefault();
-    const screenshot = one("img",preview).cloneNode();
-    screenshot.loading = "eager";
-    one(".zoom").replaceChildren(screenshot);
-    one("#shot-title").textContent = one("strong",preview.parentElement)?.textContent || one("h2",preview.parentElement).textContent;
-    dialog.showModal();
-    one(".zoom").scrollLeft = 0;
-  }));
-  one("button",dialog).addEventListener("click", () => dialog.close());
-  dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); });
-}
-
 // Two lots of 100 units, received at IDR 10,000 and IDR 14,000 before any sales.
 const sold = one("#sold");
 const amount = new Intl.NumberFormat(document.documentElement.lang);

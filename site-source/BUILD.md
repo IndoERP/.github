@@ -47,17 +47,24 @@ in `guides.py` and `operations.py` and the technical guides in
 and a specific observation in `observations.py` or `technical_notes.py`.
 Use the same slug for both languages. The language switch preserves the path.
 
-Use only demonstration data for public captures. Verify the viewport, shown
-numbers and statuses against the note in both languages. The manufacturing,
-cost book and stock examples show the sample manufacturing company. The finance,
-HR, campaign, survey and document examples use an isolated demo database.
-Some screenshots focus on panels in the
-[ERPForAll sample manual](https://github.com/IndoERP/ERPForAll/tree/main/docs/assets/user-manual).
-Keep credentials, staff data and live customer records out of published files.
+## Product tour and screenshots
 
-The two responsive Assistant chart captures use the running ERPForAll client
-and the ten-order sample response from the browser workspace test.
+Use only demonstration data for public captures. The workspace pairs under
+`website/assets/tour/` show the same records at the same size in the client's
+light and dark themes. The browser captures use ERPForAll 1.2.1 with an isolated
+demo database. The Assistant uses the browser workspace fixture with seven
+confirmed orders and three drafts at both 390 and 1280 pixels. The public
+support portal and standalone installer have their own fixed appearance.
 
+Set the guide image in `gallery.py` to `tour/<name>-light.png` and supply
+`tour/<name>-dark.png` beside it. Check the values, statuses and observation
+in both languages. Keep credentials, staff data and live records out of assets.
+
+In a clean browser, open the product tour and check the device preference.
+Switch themes, change screens, enlarge a screenshot, switch again and dismiss
+with Escape. Open the guide and check that the preference survives navigation.
+Repeat on a narrow viewport and with local storage blocked. Disable JavaScript
+and confirm that the original image links and installation commands still work.
 
 ## ERX simulation
 

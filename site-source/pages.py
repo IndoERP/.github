@@ -6,7 +6,7 @@ from xml.etree import ElementTree
 from assistant import assistant
 from erx import overview
 from publishing import publish, write_sitemap
-from gallery import screenshots
+from gallery import mode_switch, picture, screenshots
 from observations import observations
 
 site = Path(__file__).resolve().parents[1] / "website"
@@ -48,8 +48,8 @@ def build(lang):
     base = path + "docs/"
     title = t("ERPForAll | Open-source ERP, AI dashboards and ERX",
               "ERPForAll | ERP open source, dasbor AI dan ERX")
-    desc = t("Run sales, supply chain, finance and HR on open-source ERPForAll. Try AI dashboards and explore our Enterprise Resource Execution (ERX) sales pilot.",
-             "Kelola penjualan, rantai pasok, keuangan dan SDM dengan ERPForAll. Coba dasbor AI dan simulasi Enterprise Resource Execution (ERX) untuk penjualan.")
+    desc = t("Run sales, supply chain, finance and HR on open-source ERPForAll. Build AI dashboards and explore our Enterprise Resource Execution (ERX) sales pilot.",
+             "Kelola penjualan, rantai pasok, keuangan dan SDM dengan ERPForAll. Susun dasbor AI dan jelajahi simulasi Enterprise Resource Execution (ERX) untuk penjualan.")
     labels = {
         "assistant": t("AI Assistant", "Asisten AI"),
         "tour": t("Product tour", "Tur produk"),
@@ -78,29 +78,31 @@ def build(lang):
                ["Tim pembelian","Tim gudang","Tim keuangan"])
     steps = ''.join(f'<p data-step="{key}"><strong>{actor}</strong> {detail}</p>' for actor,(key,_,detail,_) in zip(actors,areas))
     screens = [
-        ("manufacturing", t("Manufacturing", "Manufaktur"), 1440, 651),
-        ("sales", t("Sales pipeline","Peluang penjualan"), 1512, 930),
-        ("purchasing", t("Purchasing","Pembelian"), 1272, 662),
-        ("accounting", t("Accounting","Akuntansi"), 1272, 662),
-        ("projects", t("Projects","Proyek"), 1024, 525),
-        ("payroll", t("Payroll","Penggajian"), 1440, 788),
-        ("attendance", t("Workforce","Penjadwalan"), 1272, 662),
-        ("helpdesk", "Helpdesk", 1280, 665),
-        ("saved-insight", "Saved Insights", 1272, 662),
+        ("manufacturing", t("Manufacturing", "Manufaktur")),
+        ("sales", t("Sales pipeline", "Peluang penjualan")),
+        ("purchasing", t("Purchasing", "Pembelian")),
+        ("accounting", t("Accounting", "Akuntansi")),
+        ("projects", t("Projects", "Proyek")),
+        ("payroll", t("Payroll", "Penggajian")),
+        ("attendance", t("Workforce", "Penjadwalan")),
+        ("helpdesk", "Helpdesk"),
+        ("ai-assistant", "AI Canvas"),
+        ("releases", t("App launcher", "Daftar aplikasi")),
     ]
     gallery = screenshots(t)
-    gallery["saved-insight"] = ("saved-insight.jpg", t("Confirmed orders by month", "Pesanan terkonfirmasi per bulan"))
     notes = observations(t)
     selectors = ''.join(f'<a href="#screen-{i}" data-screen="{i}">{s[1]}</a>' for i,s in enumerate(screens))
     panels = ""
-    for i,(slug,name,w,h) in enumerate(screens):
+    for i,(slug,name) in enumerate(screens):
         img, alt = gallery[slug]
+        if not img.endswith("-light.png"):
+            raise ValueError(f"Both screenshot modes required in the product tour: {slug}")
         caption = notes[slug]
-        url = path + ("ai-assistant" if slug == "saved-insight" else slug) + "/"
+        url = path + slug + "/"
         panels += f"""
         <figure id="screen-{i}" class="screen">
           <a href="/assets/{img}" class="preview" aria-label="{t("Enlarge","Perbesar")} · {name}">
-            <img alt="{alt}" src="/assets/{img}" width="{w}" height="{h}" loading="lazy">
+            {picture(img, alt, lazy=True)}
             <span>{icon("expand")}</span>
           </a>
           <figcaption><strong>{name}</strong><span>{caption}</span>{link(url,t("Read guide","Baca panduan"),"subtle","go")}</figcaption>
@@ -142,7 +144,7 @@ def build(lang):
     <div class="wrap bar">
       {brand}
       <nav id="navigation" aria-label="{t("Main","Utama")}">{nav}</nav>
-      <div class="tools">{github}{language}{link("#evaluate",labels["evaluate"],"cta small")}
+      <div class="tools">{github}{language}{link("#install",labels["evaluate"],"cta small")}
         <button hidden class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu">{icon("menu")}{icon("close")}</button>
       </div>
     </div>
@@ -151,8 +153,8 @@ def build(lang):
     <section class="hero wrap">
       <div class="pitch">
         <h1>{t("Open-source ERP for your entire business.", "ERP open source untuk seluruh perusahaan.")}</h1>
-        <p>{t("Manage sales, purchasing, production, finance and HR on your own infrastructure. Try AI dashboards and explore our first Enterprise Resource Execution (ERX) pilot.", "Kelola penjualan, pengadaan, produksi, keuangan, dan SDM di infrastruktur Anda. Coba dasbor AI dan simulasi Enterprise Resource Execution (ERX) untuk tim penjualan.")}</p>
-        <div class="act">{link("#assistant",t("Try the AI demo","Coba demo AI"),"cta","go")}{link(path+"erx/",t("Explore ERX","Jelajahi ERX"),"subtle")}</div>
+        <p>{t("Manage sales, purchasing, production, finance and HR on your own infrastructure. Build AI dashboards and explore our first Enterprise Resource Execution (ERX) pilot.", "Kelola penjualan, pengadaan, produksi, keuangan, dan SDM di infrastruktur Anda. Susun dasbor AI dan jelajahi simulasi Enterprise Resource Execution (ERX) untuk tim penjualan.")}</p>
+        <div class="act">{link("#install",t("Install Now","Instal Sekarang"),"cta","go")}{link(path+"erx/",t("Explore ERX","Jelajahi ERX"),"subtle")}</div>
       </div>
       <div class="district">
         <div class="map">
@@ -167,8 +169,11 @@ def build(lang):
     <section class="screens pad" id="tour">
       <div class="wrap">
         <div class="intro">
-          <h2>{t("Inside the workspace","Ruang kerja ERPForAll")}</h2>
-          <span>{t("Product screenshots with demo data","Tampilan produk dengan data demo")}</span>
+          <div>
+            <h2>{t("Inside the workspace","Ruang kerja ERPForAll")}</h2>
+            <p>{t("Compare light and dark mode with the same sample data.", "Bandingkan tema terang dan gelap dengan data contoh yang sama.")}</p>
+          </div>
+          {mode_switch(t)}
         </div>
         <div class="showcase">
           <div class="selector" role="group" aria-label="{t("Choose a screen","Pilih tampilan")}">{selectors}</div>
@@ -241,9 +246,9 @@ def build(lang):
         <div class="decisions">{questions}</div>
       </div>
     </section>
-    <section class="wrap pad start" id="evaluate">
-      <div class="setup">
-        <h2>{t("Try a demo company","Coba perusahaan demo")}</h2>
+    <section class="wrap pad start" id="install">
+      <div class="setup" id="evaluate">
+        <h2>{t("Install ERPForAll","Instal ERPForAll")}</h2>
         <p>{t("ERPForAll is in early development. Select “Include sample data” during setup to evaluate workflows in an isolated workspace before considering a live rollout.", "ERPForAll masih dalam tahap awal pengembangan. Pilih “Include sample data” saat instalasi untuk menguji alur kerja di lingkungan terpisah sebelum mempertimbangkan penerapan.")}</p>
         <p>{t("For guided setup on Linux or macOS, use Git, Bash, Python 3.10+, curl and Docker Compose v2 with linux/amd64 support.", "Untuk instalasi terpandu di Linux atau macOS, gunakan Git, Bash, Python 3.10+, curl, dan Docker Compose v2 dengan dukungan linux/amd64.")}</p>
         <div class="code"><pre><code>{escape(command)}</code></pre><button hidden type="button" aria-label="{t("Copy commands","Salin perintah")}">{icon("copy")}{icon("check")}</button></div>
@@ -272,12 +277,6 @@ def build(lang):
       </div>
     </div>
   </footer>"""
-    body += f"""
-  <dialog aria-labelledby="shot-title">
-    <div><h2 id="shot-title"></h2><button type="button" aria-label="{t("Close","Tutup")}">{icon("close")}</button></div>
-    <div class="zoom"></div>
-  </dialog>
-"""
     publish(site, lang, title, desc, header, footer_html, body, apps, other, t)
 
 

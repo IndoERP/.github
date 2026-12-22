@@ -7,7 +7,7 @@ import erx
 from guides import guides
 from operations import guides as operations
 from platform_guides import guides as platform
-from gallery import screenshots
+from gallery import mode_switch, picture, screenshots
 from observations import observations
 
 
@@ -111,6 +111,20 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
                   '<link rel="stylesheet" href="/assistant.css">\n  <script defer src="/site.js"></script>\n  <script defer src="/assistant.js"></script>')
         if slug == "erx":
             extras += '\n  <link rel="stylesheet" href="/erx.css">\n  <script defer src="/erx.js"></script>'
+        viewer = ""
+        if "<picture>" in content:
+            extras += '\n  <script defer src="/screenshots.js"></script>'
+            viewer = f"""
+  <dialog aria-labelledby="shot-title">
+    <div>
+      <h2 id="shot-title"></h2>
+      {mode_switch(t)}
+      <button type="button" class="close-shot" aria-label="{t("Close","Tutup")}">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </div>
+    <div class="zoom"></div>
+  </dialog>"""
         html = f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -128,7 +142,7 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
   <a class="skip" href="#main">{t("Skip to content","Langsung ke konten")}</a>
 {shared(header)}
 {content}
-{shared(footer)}
+{shared(footer)}{viewer}
 </body>
 </html>
 """
@@ -146,7 +160,7 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
     groups = app_groups+tech
     all_slugs = [s for _, slugs in groups for s in slugs]
     assert len(all_slugs) == len(set(all_slugs)) and set(all_slugs) == set(copy) == set(gallery)
-    assert set(takeaways) == set(copy) | {"saved-insight"}
+    assert set(takeaways) == set(copy)
 
     index = ["# ERPForAll", "", "> " + desc, "",
              t("Early development. The public product tour uses demo data. Features depend on installed apps, company settings and permissions.",
@@ -192,16 +206,21 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
             file, alt = gallery[slug]
             if not (site/"assets"/file).is_file():
                 raise FileNotFoundError(file)
-            small = ('<source media="(max-width: 32rem)" srcset="/assets/assistant-chart-390.png">'
-                     if slug == "ai-assistant" else "")
-            shot = f"""<figure class="guide-shot">
+            modes = mode_switch(t) if file.endswith("-light.png") else ""
+            shot = f"""<figure class="guide-shot">{modes}
               <a href="/assets/{file}" aria-label="{t("Open full screenshot", "Buka tampilan penuh")} · {escape(alt)}">
-              <picture>{small}<img src="/assets/{file}" alt="{escape(alt)}" fetchpriority="high"></picture></a>
+              {picture(file, alt)}</a>
               <figcaption>{escape(alt)} · {t("Demo workspace", "Ruang kerja demo")}</figcaption>
             </figure>"""
             demo_id = {"ai-assistant": "assistant", "posting-book": "enterprise", "portal": "portal",
                        "installation": "evaluate"}.get(slug)
             demo = f'<a class="cta" href="{base}#{demo_id}">{t("See the example","Lihat contoh")} →</a>' if demo_id else ""
+            reference = {
+                "matching": ("vendor-bill-3way-match.png", t("View a matched vendor bill", "Lihat contoh pencocokan tagihan")),
+                "consolidation": ("consolidated-pnl.png", t("View a consolidated income statement", "Lihat laporan laba rugi konsolidasi")),
+                "contribute": ("landed-cost-valuation.png", t("View the landed cost example", "Lihat contoh biaya perolehan")),
+            }.get(slug)
+            example = (f'<a href="/assets/{reference[0]}">{reference[1]}</a>' if reference else "")
             pilot = erx_link if slug in ("sales", "ai-assistant", "approvals") else ""
             related = [slugs[(index+i) % len(slugs)] for i in (1, 2)]
             content = head(h, intro, label, directory) + f"""
@@ -209,7 +228,7 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
               <aside>
                 <div class="takeaway"><strong>{t("What to look for","Yang perlu diperhatikan")}</strong>
                   <p>{escape(takeaways[slug])}</p></div>
-                <div class="guide-links"><strong>{escape(group)}</strong>{"".join(links)}{demo}{pilot}</div>
+                <div class="guide-links"><strong>{escape(group)}</strong>{"".join(links)}{example}{demo}{pilot}</div>
               </aside>
               <article>{shot}{"".join(sections)}</article>
             </div>

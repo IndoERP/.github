@@ -8,50 +8,50 @@ def observations(t):
             "Of six opportunities, two are at proposal and only one is in negotiation. Before forecasting a close, ask what would move each proposal to the next stage.",
             "Dari enam peluang, dua berada di tahap proposal dan baru satu masuk negosiasi. Sebelum membuat proyeksi penjualan, periksa apa yang masih ditunggu dari kedua calon pembeli itu."),
         "email-marketing": t(
-            "The draft targets wholesale partners within the product updates list. Check the intersection of the two groups, then use the agenda link to distinguish clicks from this newsletter.",
-            "Draf ini menyaring mitra grosir dari daftar pelanggan informasi produk. Tinjau siapa yang memenuhi kedua kriteria, lalu gunakan tautan agenda untuk melacak klik dari kampanye ini."),
+            "The draft links a partner briefing to the January campaign. Open the agenda link and check that clicks are attributed to the newsletter before queuing the mailing.",
+            "Draf ini menghubungkan undangan mitra dengan kampanye Januari. Sebelum menjadwalkan pengiriman, pastikan klik tautan agenda tercatat sebagai hasil buletin."),
         "helpdesk": t(
-            "Three tickets are new and two await customers. Assign the three new ones first, then set a follow-up date for the other two so they stay visible.",
-            "Tiga tiket baru belum ditangani dan dua tiket menunggu pelanggan. Tetapkan penanggung jawab untuk tiga tiket baru, lalu jadwalkan tindak lanjut bagi dua tiket lainnya."),
+            "The customer requested a replacement. The ticket is still new because no agent covers all the routing tags. Assign an owner before arranging a return.",
+            "Pelanggan meminta penggantian barang. Tiket masih baru karena belum ada agen yang memenuhi semua kriteria penugasan. Tetapkan penanggung jawab sebelum memproses retur."),
         "portal": t(
             "Account access is already a help topic. A customer who cannot sign in can start with the guide and include the steps already tried if a ticket is still needed.",
             "Panduan akses akun tersedia sebelum pelanggan membuka tiket. Jika panduan belum menyelesaikan masalah, pelanggan bisa menyertakan langkah yang sudah dicoba agar petugas langsung melanjutkan pemeriksaan."),
         "surveys": t(
-            "The two required answers capture delivery time and a rating. Compare ratings for deliveries of similar duration, then review optional photos to investigate low scores.",
-            "Dua jawaban wajib mencatat waktu pengiriman dan nilai layanan. Bandingkan nilai untuk durasi yang sama, lalu periksa foto kemasan yang dilampirkan saat menelusuri nilai rendah."),
+            "The rating and delivery time are required. Compare ratings for deliveries of similar duration, then review the optional list of items to replace.",
+            "Nilai layanan dan lama pengiriman wajib diisi. Bandingkan penilaian untuk durasi yang sama, lalu periksa daftar barang yang perlu diganti jika pelanggan mengisinya."),
         "purchasing": t(
-            "Fifty units at Rp48,000 give a subtotal of Rp2.4 million. The order is fully billed. Check the linked receipt before accepting that all 50 units arrived.",
-            "Sebanyak 50 unit dengan harga Rp48.000 menghasilkan subtotal Rp2,4 juta. Pesanan sudah ditagih penuh. Buka bukti penerimaan untuk memastikan 50 unit benar-benar tiba."),
+            "Ten shelving units account for USD 700 of the USD 800 request. Negotiate the shelving price first and confirm the paper quantity before placing the order.",
+            "Sepuluh rak menyumbang USD 700 dari total permintaan USD 800. Negosiasikan harga rak terlebih dahulu dan periksa jumlah kertas sebelum memesan."),
         "inventory": t(
-            "Follow the rack through 21 movements. One frame and two fastener kits leave stock for production. One finished rack returns to stock before delivery to the customer.",
-            "Telusuri alur rak di antara 21 mutasi. Gudang mengeluarkan satu rangka dan dua set pengikat untuk produksi. Satu rak jadi masuk kembali ke stok sebelum dikirim ke pelanggan."),
+            "All three transfers are complete. Trace the return to the original delivery before arranging a replacement so the warehouse does not ship twice.",
+            "Ketiga transfer sudah selesai. Telusuri retur ke pengiriman awal sebelum menyiapkan penggantian agar gudang tidak mengirim barang dua kali."),
         "matching": t(
-            "The draft matches a purchase for ten units at USD 50 each. Confirm the USD 500 subtotal against the receipt and check who can authorize payment.",
-            "Draf tagihan cocok dengan pesanan sepuluh unit seharga USD 50 per unit. Cocokkan subtotal USD 500 dengan bukti penerimaan, kemudian periksa siapa yang berwenang menyetujui pembayaran."),
+            "A receipt is linked to this USD 180 purchase order. Open it and check the quantities received for each type of coffee before approving a vendor bill.",
+            "Ada satu penerimaan terkait pesanan pembelian senilai USD 180 ini. Buka penerimaannya dan periksa jumlah setiap jenis kopi yang diterima sebelum menyetujui tagihan pemasok."),
         "manufacturing": t(
-            "The order closed with one rack produced. Posted quantities match the plan for both the frame and the two fastener kits. If the margin looks low, inspect conversion costs next.",
-            "Produksi satu rak sudah ditutup. Pemakaian satu rangka dan dua set pengikat sesuai rencana. Bila margin masih rendah, langkah berikutnya adalah memeriksa biaya konversi."),
+            "Each display rack needs one frame and two fastener kits. The recipe is still a draft. Check that the kits are available in pairs before publishing this revision.",
+            "Satu rak pajang memerlukan satu rangka dan dua set pengikat. Resep masih berupa draf. Pastikan set pengikat tersedia berpasangan sebelum menerbitkan revisi ini."),
         "accounting": t(
-            "Two debits of Rp70,000 and Rp30,000 balance a single Rp100,000 payable. Check the 70/30 allocation against the cost center agreement before reviewing each department’s spending.",
-            "Dua debit Rp70.000 dan Rp30.000 mengimbangi satu utang Rp100.000. Pastikan alokasi 70 banding 30 sesuai kesepakatan pusat biaya sebelum menilai pengeluaran tiap bagian."),
+            "The invoice posts USD 15 to receivables and the same amount to sales. Check the customer balance before treating the sale as cash collected.",
+            "Faktur mencatat piutang USD 15 dan penjualan dengan nilai yang sama. Periksa saldo pelanggan sebelum mengakui penerimaan kas."),
         "financial-reports": t(
-            "November income reached USD 56,855.49, yet cost of revenue is zero. Reconcile inventory costs and posting dates before interpreting the reported gross margin.",
-            "Pendapatan November mencapai USD 56.855,49, sementara beban pokok pendapatan masih nol. Cocokkan biaya persediaan dan tanggal jurnal sebelum menilai margin kotor."),
+            "Sales of Rp100,000 and expenses of Rp1,000 leave Rp99,000 in net profit. Cost of revenue is zero. Check inventory postings before interpreting the margin.",
+            "Penjualan Rp100.000 dan beban Rp1.000 menghasilkan laba bersih Rp99.000. Beban pokok masih nol. Periksa jurnal persediaan sebelum menilai margin."),
         "posting-book": t(
-            "This published book uses moving average costs pooled by company and product. A transfer between two warehouses within the same company stays in a single cost pool.",
-            "Buku yang sudah terbit ini memakai biaya rata-rata bergerak per perusahaan dan produk. Perpindahan antar gudang dalam perusahaan yang sama tetap memakai satu kelompok biaya."),
+            "The moving average method uses a single cost pool per product and company. Check the opening stock and posting accounts before publishing the book.",
+            "Metode rata-rata bergerak memakai satu kelompok biaya per produk dan perusahaan. Periksa stok awal dan akun jurnal sebelum menerbitkan buku."),
         "consolidation": t(
-            "Translated revenue of USD 47,075.49 less expenses of USD 36,006.34 leaves USD 11,069.15. The elimination column is zero. Check for unclassified intercompany sales before approving the result.",
-            "Pendapatan setelah penjabaran USD 47.075,49 dikurangi beban USD 36.006,34 menghasilkan laba USD 11.069,15. Kolom eliminasi masih nol. Periksa apakah seluruh penjualan antarperusahaan sudah ditandai."),
+            "Before consolidating, check that this company’s liabilities of Rp1,500 and equity of Rp99,000 match total assets of Rp100,500. Then identify any balances with other group companies.",
+            "Sebelum konsolidasi, cocokkan liabilitas Rp1.500 dan ekuitas Rp99.000 dengan total aset Rp100.500. Kemudian identifikasi saldo dengan perusahaan lain dalam grup."),
         "dividends": t(
             "This proposal is still under review. The four holders would receive USD 78,400 after USD 1,600 in deductions. Two different rates produce the same USD 800 deduction on different bases.",
             "Usulan ini masih ditinjau. Empat pemegang saham akan menerima USD 78.400 setelah potongan USD 1.600. Dua tarif berbeda menghasilkan potongan yang sama, masing-masing USD 800, karena dasar perhitungannya berbeda."),
         "pos": t(
-            "Opening cash of Rp200,000 plus Rp90,000 in receipts matches the Rp290,000 counted. With no difference to investigate, the next check is the closing journal entry.",
-            "Kas awal Rp200.000 ditambah penerimaan Rp90.000 sama dengan hasil hitung Rp290.000. Selisih kas nol, jadi pemeriksaan bisa dilanjutkan ke jurnal penutupan."),
+            "The Jakarta register shows one sale for Rp100,000 and no refunds today. Match it to the payment method before closing the shift.",
+            "Kasir Jakarta mencatat satu penjualan Rp100.000 tanpa pengembalian dana hari ini. Cocokkan dengan metode pembayarannya sebelum menutup sif."),
         "restaurants": t(
-            "The occupied table has two guests and the available table seats two. The next pair can sit immediately. A larger group needs a different arrangement.",
-            "Satu meja terisi dua tamu, satu lagi tersedia untuk dua orang. Dua tamu berikutnya bisa langsung duduk. Rombongan yang lebih besar membutuhkan pengaturan meja berbeda."),
+            "One table seats four and the other seats six. Seat a group of four at the smaller table to leave space for a larger party.",
+            "Satu meja memiliki empat kursi dan meja lainnya enam. Tempatkan empat tamu di meja yang lebih kecil agar meja lainnya tersedia untuk rombongan yang lebih besar."),
         "recruitment": t(
             "Compare target hires against current staffing across eight positions. Check whether the gap is concentrated in engineering or operations before choosing which vacancy to publish first.",
             "Bandingkan target perekrutan dan jumlah karyawan saat ini untuk delapan posisi. Perhatikan apakah kekurangan tenaga terkonsentrasi di teknik atau operasional sebelum menentukan lowongan prioritas."),
@@ -59,14 +59,14 @@ def observations(t):
             "The six drafts total USD 778. Employees paid USD 607 and the company covered USD 171. Separate the two before the review to avoid reimbursing company purchases twice.",
             "Enam draf berjumlah USD 778. Karyawan membayar USD 607 dan perusahaan menanggung USD 171. Pisahkan keduanya saat pemeriksaan agar pembelian yang dibayar perusahaan tidak diganti dua kali."),
         "attendance": t(
-            "The weekend schedule has fewer shifts and a later start than weekdays. Compare this plan with attendance records before treating a later check-in as an exception.",
-            "Jadwal akhir pekan memuat lebih sedikit sif dengan jam mulai lebih siang. Cocokkan rencana ini dengan catatan kehadiran sebelum menandai jam masuk sebagai keterlambatan."),
+            "Three teams cover Tuesday. Check the handover between the afternoon and night shifts before comparing the roster with attendance records.",
+            "Tiga tim bertugas hari Selasa. Periksa serah terima antara sif sore dan malam sebelum mencocokkan jadwal dengan catatan kehadiran."),
         "payroll": t(
             "Six calculated payslips total USD 21,300. The April 16–30 contract yields USD 1,600. Check the partial period against the contract before approving the batch.",
             "Total enam slip yang sudah dihitung mencapai USD 21.300. Kontrak 16–30 April menghasilkan USD 1.600. Periksa masa kerja parsial terhadap kontrak sebelum menyetujui penggajian."),
         "projects": t(
-            "Both projects have seven open tasks in total and none has an assignee. Start by assigning the overdue task, then agree on a deadline for the requested changes.",
-            "Tujuh tugas dari dua proyek masih terbuka dan semuanya belum memiliki penanggung jawab. Tetapkan pemilik tugas yang terlambat terlebih dahulu, lalu sepakati tenggat untuk permintaan perubahan."),
+            "Seven tasks are open across two projects. All seven are unassigned and five are overdue. Assign an owner and a new deadline to the overdue work first.",
+            "Dua proyek masih memiliki tujuh tugas terbuka. Semuanya belum ditugaskan dan lima sudah terlambat. Dahulukan penetapan penanggung jawab dan tenggat baru untuk kelima tugas tersebut."),
         "approvals": t(
             "The active rule covers destructive actions requested by an agent on any model. Test that a second person must review the request before the action can proceed.",
             "Aturan aktif ini mencakup tindakan destruktif yang diajukan agen pada semua model. Uji apakah orang kedua harus meninjau permintaan sebelum tindakan dapat dijalankan."),
@@ -76,9 +76,6 @@ def observations(t):
         "ai-assistant": t(
             "Seven of the ten orders are confirmed. The three drafts account for 30% of the count. Exclude them before reporting confirmed demand to the warehouse.",
             "Tujuh dari sepuluh pesanan sudah terkonfirmasi. Tiga draf menyumbang 30% dari jumlah pesanan. Keluarkan draf saat menghitung permintaan pasti untuk gudang."),
-        "saved-insight": t(
-            "Confirmed orders doubled from two to four in November, then fell to two in December. Check whether December is complete before calling this a reversal.",
-            "Pesanan terkonfirmasi naik dari dua menjadi empat pada November, lalu kembali ke dua pada Desember. Sebelum menyimpulkan tren berbalik, periksa apakah data Desember sudah lengkap."),
         "report-designer": t(
             "The catalog contains 12 reports. Invoices and delivery slips belong to different models. Open the delivery slip to change warehouse paperwork without changing the customer invoice.",
             "Katalog memuat 12 laporan. Faktur dan surat jalan memakai model berbeda. Pilih surat jalan saat mengubah dokumen gudang agar format faktur pelanggan tetap terjaga."),

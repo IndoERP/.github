@@ -1,6 +1,6 @@
 # ERPForAll
 
-> Run sales, supply chain, finance and HR on open-source ERPForAll. Try AI dashboards and explore our Enterprise Resource Execution (ERX) sales pilot.
+> Run sales, supply chain, finance and HR on open-source ERPForAll. Build AI dashboards and explore our Enterprise Resource Execution (ERX) sales pilot.
 
 Early development. The public product tour uses demo data. Features depend on installed apps, company settings and permissions.
 

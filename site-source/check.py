@@ -18,9 +18,14 @@ class Page(HTMLParser):
     def __init__(self, path, source):
         super().__init__()
         self.path = path
+        self.source = source
         self.fields = defaultdict(list)
         self.ids = set()
         self.links = []
+        self.screens = 0
+        self.themed_images = 0
+        self.modes = []
+        self.pairs = []
         self.citations = set()
         self.errors = []
         self.region = self.capture = None
@@ -43,7 +48,17 @@ class Page(HTMLParser):
             self.fields[a["hreflang"]].append(a.get("href"))
         if "id" in a:
             self.ids.add(a["id"])
-        for attr in ("href", "src"):
+        if tag == "figure" and a.get("class") == "screen":
+            self.screens += 1
+        if tag == "img" and a.get("src", "").startswith("/assets/tour/"):
+            if not a.get("data-dark"):
+                self.errors.append("missing dark screenshot")
+            self.themed_images += 1
+        if tag == "button" and "data-mode" in a:
+            self.modes.append(a["data-mode"])
+        if tag in ("source", "img") and "data-dark" in a:
+            self.pairs.append((a.get("srcset" if tag == "source" else "src", ""), a["data-dark"]))
+        for attr in ("href", "src", "srcset", "data-dark"):
             if attr not in a:
                 continue
             url = a[attr] or ""
@@ -88,6 +103,27 @@ class Page(HTMLParser):
                     self.errors.append("expected JSON-LD object or array")
             except ValueError as exc:
                 self.errors.append(f"invalid JSON-LD: {exc}")
+        if self.path in ("/en/", "/id/"):
+            label = "Install Now" if self.path == "/en/" else "Instal Sekarang"
+            if f'<a href="#install" class="cta">{label}' not in self.source:
+                self.errors.append("missing installation call to action")
+            if not self.screens or self.screens != self.themed_images:
+                self.errors.append("each tour screen needs two captures")
+        elif self.path not in ("/en/portal/", "/id/portal/", "/en/installation/", "/id/installation/"):
+            if 'class="guide-shot"' in self.source and not self.pairs:
+                self.errors.append("missing workspace theme variants")
+        if self.pairs:
+            if self.modes != ["light", "dark"] * 2 or 'src="/screenshots.js"' not in self.source:
+                self.errors.append("missing inline or enlarged theme controls")
+            for light, dark in self.pairs:
+                if not light.endswith("-light.png") or light.removesuffix("-light.png") + "-dark.png" != dark:
+                    self.errors.append(f"invalid capture pair {light} and {dark}")
+                    continue
+                paths = [SITE / name.lstrip("/") for name in (light, dark)]
+                if all(p.is_file() and p.resolve().is_relative_to(SITE) for p in paths):
+                    a, b = [p.read_bytes() for p in paths]
+                    if a == b or a[:8] != b"\x89PNG\r\n\x1a\n" or a[:24] != b[:24]:
+                        self.errors.append(f"expected distinct PNGs of equal size for {light}")
         for line, url in self.links:
             try:
                 target = urlsplit(urljoin(HOME + self.path, url))
@@ -141,7 +177,7 @@ def main():
         errors.append(f"sitemap.xml: missing {missing}")
     if errors:
         raise SystemExit("\n".join(errors))
-    print(f"Checked {len(pages)} pages, local links, language alternates, JSON-LD and sitemap.")
+    print(f"Checked {len(pages)} pages, screenshot pairs, local links, language alternates, JSON-LD and sitemap.")
 
 
 if __name__ == "__main__":

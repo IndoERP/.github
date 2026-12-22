@@ -1,6 +1,6 @@
 # ERPForAll
 
-> Kelola penjualan, rantai pasok, keuangan dan SDM dengan ERPForAll. Coba dasbor AI dan simulasi Enterprise Resource Execution (ERX) untuk penjualan.
+> Kelola penjualan, rantai pasok, keuangan dan SDM dengan ERPForAll. Susun dasbor AI dan jelajahi simulasi Enterprise Resource Execution (ERX) untuk penjualan.
 
 Masih dalam pengembangan awal. Tur produk menggunakan data demo. Fitur mengikuti aplikasi yang dipasang, pengaturan perusahaan dan hak akses.
 

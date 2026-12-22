@@ -258,8 +258,8 @@ dialog { width:fit-content; max-width:96vw; max-height: 96dvh; background:var(--
 dialog::backdrop { background: #172e33d9 }
 dialog > div:first-child { display:flex; align-items:center; gap: 1rem; justify-content:space-between; padding: .5rem .75rem .5rem 1.25rem }
 dialog h2 { font-size: 1.05rem; letter-spacing: -.015em }
-dialog button { width:2.6rem; height:2.6rem; border-radius:var(--radius); flex-shrink:0 }
-dialog button:hover { background:var(--surface-soft) }
+dialog .close-shot { width:2.6rem; height:2.6rem; border-radius:var(--radius); flex-shrink:0 }
+dialog .close-shot:hover { background:var(--surface-soft) }
 .zoom { max-height: calc(96dvh - 4rem); overflow:auto; overscroll-behavior: contain }
 .zoom img { width:auto; max-width:100%; max-height:calc(96dvh - 4rem); object-fit:contain }
 html:has(dialog[open]) { overflow:hidden }
@@ -402,3 +402,48 @@ html:has(dialog[open]) { overflow:hidden }
   .erx-story .wrap { grid-template-columns: minmax(0,1fr); gap: 1.8rem }
   .erx-week dl div { font-size: .88rem }
 }
+
+/* The switch previews the ERP workspace while the reading surface stays put. */
+.screens .intro { align-items: center; flex-wrap: wrap }
+.shot-mode {
+  display: inline-flex;
+  align-items: center;
+  gap: .2rem;
+  padding: .22rem;
+  border: 1px solid var(--mist);
+  border-radius: .8rem;
+  background: var(--white);
+  flex: none;
+}
+.shot-mode button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-height: 2.4rem;
+  padding: .45rem .9rem;
+  border-radius: .56rem;
+  color: var(--slate);
+  font-size: .9rem;
+  font-weight: 650;
+}
+.shot-mode svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round }
+.shot-mode button:hover { background: var(--fog) }
+.shot-mode [aria-pressed=true] { color: var(--lagoon); background: var(--sky) }
+.shot-mode [data-mode=dark][aria-pressed=true] { color: var(--white); background: var(--night) }
+.shot-mode [data-mode=dark][aria-pressed=true] svg { color: var(--mint) }
+.guide-shot .shot-mode:not([hidden]) { display: flex; width: fit-content; margin: 0 0 .85rem auto }
+dialog .shot-mode { margin-left: auto }
+dialog h2 { text-overflow: ellipsis; overflow: hidden; white-space: nowrap; min-width: 0 }
+dialog .zoom img { margin-inline: auto }
+@media (max-width: 40rem) {
+  dialog > div:first-child { padding: .5rem; gap: .4rem }
+  dialog h2 { font-size: .86rem; padding-left: .25rem }
+  dialog:has(.shot-mode:not([hidden])) h2 {
+    position: absolute; width: 1px; height: 1px; clip-path: inset(50%); padding: 0;
+  }
+  dialog .shot-mode { margin-left: 0 }
+  .shot-mode button { padding-inline: .72rem }
+  .zoom picture:has(source) img { min-width: 0; width: 100% }
+}
+.screens .intro p { margin-top: .65rem; font-size: .95rem }

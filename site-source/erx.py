@@ -1,5 +1,5 @@
 """The public ERX pilot. All scenarios use fictional records and run in the browser."""
-from html import escape
+from gallery import mode_switch, picture
 
 GARTNER = "https://www.gartner.com/en/articles/hype-cycle-for-erp"
 MICROSOFT = "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-process"
@@ -95,11 +95,11 @@ def simulator(t):
     </section>"""
 
 
-def feature(t, path, picture):
+def feature(t, path, capture):
     title = "Enterprise Resource Execution (ERX)"
     summary = t("Explore ERPForAll’s open-source ERX pilot for expiring sales quotes. Preview tasks, test a last-minute change and check the outcome with fictional data.",
                 "Jelajahi uji coba ERX di ERPForAll untuk penawaran penjualan yang hampir kedaluwarsa. Tinjau tugas, uji perubahan status dan periksa hasil dengan data fiktif.")
-    image, alt = picture
+    image, alt = capture
     content = f"""<main id="main" class="erx">
     <div class="x-hero"><div class="wrap">
       <div class="crumbs"><a href="{path}">ERPForAll</a><span aria-hidden="true">/</span>{t("Pilot in development", "Uji coba dalam pengembangan")}</div>
@@ -139,8 +139,9 @@ def feature(t, path, picture):
                 "Addon ERX bersifat opsional. Periksa penawaran terkirim milik Anda yang berakhir hari ini atau dalam enam hari berikutnya. Tinjau penawaran, konfirmasikan aktivitas internal dan periksa bukti pencatatan. Sistem memeriksa tugas ganda. Penjual tetap memutuskan kapan menghubungi pelanggan.")}</p>
         </div>
         <figure class="guide-shot">
+          {mode_switch(t)}
           <a href="/assets/{image}" aria-label="{t("Open the sales pipeline screenshot", "Buka gambar peluang penjualan")}">
-            <img src="/assets/{image}" alt="{escape(alt)}" width="1512" height="930" loading="lazy">
+            {picture(image, alt, lazy=True)}
           </a>
           <figcaption>{t("ERPForAll CRM demo. Two opportunities worth USD 44,500 in total are still at proposal. The USD 36,000 deal is in negotiation. Check the actual quotes before assigning follow-ups.",
                           "Demo CRM ERPForAll. Dua peluang senilai total USD 44.500 masih di tahap proposal. Satu peluang senilai USD 36.000 masuk negosiasi. Periksa penawaran terkait sebelum membagikan tugas.")}</figcaption>
