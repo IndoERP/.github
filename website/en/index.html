@@ -25,12 +25,12 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/assistant.css">
-  <script defer src="/site.js"></script>
-  <script defer src="/assistant.js"></script>
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/assistant.css?v=a098d84723c8">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/site.js?v=137faf75f687"></script>
+  <script defer src="/assistant.js?v=60bb35f8de6a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -52,7 +52,7 @@
       </div>
       <div class="district">
         <div class="map">
-          <img src="/assets/district.svg" width="780" height="500" alt="A purchase order connects two offices and the warehouse">
+          <img src="/assets/district.svg" fetchpriority="high" width="780" height="500" alt="A purchase order connects two offices and the warehouse">
           <div class="locations" role="group" aria-label="Follow a purchase"><a href="/en/purchasing/" class="marker buyer" data-zone="buyer"><svg aria-hidden="true" class="i-buyer" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h14V4H5ZM9 2h6v4H9ZM8 11h8m-8 4h5"/></svg>Purchasing</a><a href="/en/inventory/" class="marker stock" data-zone="stock"><svg aria-hidden="true" class="i-stock" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21V8l10-5 10 5v13h-4V11H6v10H2Zm7-1h6m-6-4h6"/></svg>Warehouse</a><a href="/en/matching/" class="marker ledger" data-zone="ledger"><svg aria-hidden="true" class="i-ledger" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h16v16H3zM6 2h15v16M8 5v16m3-11h5m-5 4h4"/></svg>Finance</a></div>
         </div>
         <div class="steps" aria-live="polite"><p data-step="buyer"><strong>The buyer</strong> compares quotations and confirms the order with a delivery date.</p><p data-step="stock"><strong>The receiving team</strong> records the quantity received and links the receipt to the order.</p><p data-step="ledger"><strong>The accountant</strong> checks the bill against the order and receipts before posting it.</p></div>
@@ -175,70 +175,70 @@
           <div class="gallery">
         <figure id="screen-0" class="screen">
           <a href="/assets/tour/manufacturing-light.png" class="preview" aria-label="Enlarge · Manufacturing">
-            <picture><img src="/assets/tour/manufacturing-light.png" data-dark="/assets/tour/manufacturing-dark.png" width="1440" height="689" alt="Materials and outputs for a display rack" loading="lazy"></picture>
+            <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/manufacturing-dark.webp"><source type="image/webp" srcset="/assets/tour/manufacturing-light.webp"><img src="/assets/tour/manufacturing-light.png" data-dark="/assets/tour/manufacturing-dark.png" width="1440" height="689" alt="Materials and outputs for a display rack" loading="lazy" decoding="async"></picture>
             <span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
           </a>
           <figcaption><strong>Manufacturing</strong><span>Each display rack needs one frame and two fastener kits. The recipe is still a draft. Check that the kits are available in pairs before publishing this revision.</span><a href="/en/manufacturing/" class="subtle">Read guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></figcaption>
         </figure>
         <figure id="screen-1" class="screen">
           <a href="/assets/tour/sales-light.png" class="preview" aria-label="Enlarge · Sales pipeline">
-            <picture><img src="/assets/tour/sales-light.png" data-dark="/assets/tour/sales-dark.png" width="1440" height="631" alt="Opportunities by stage in CRM" loading="lazy"></picture>
+            <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/sales-dark.webp"><source type="image/webp" srcset="/assets/tour/sales-light.webp"><img src="/assets/tour/sales-light.png" data-dark="/assets/tour/sales-dark.png" width="1440" height="631" alt="Opportunities by stage in CRM" loading="lazy" decoding="async"></picture>
             <span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
           </a>
           <figcaption><strong>Sales pipeline</strong><span>Of six opportunities, two are at proposal and only one is in negotiation. Before forecasting a close, ask what would move each proposal to the next stage.</span><a href="/en/sales/" class="subtle">Read guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></figcaption>
         </figure>
         <figure id="screen-2" class="screen">
           <a href="/assets/tour/purchasing-light.png" class="preview" aria-label="Enlarge · Purchasing">
-            <picture><img src="/assets/tour/purchasing-light.png" data-dark="/assets/tour/purchasing-dark.png" width="1440" height="999" alt="Two lines on a request for quotation" loading="lazy"></picture>
+            <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/purchasing-dark.webp"><source type="image/webp" srcset="/assets/tour/purchasing-light.webp"><img src="/assets/tour/purchasing-light.png" data-dark="/assets/tour/purchasing-dark.png" width="1440" height="999" alt="Two lines on a request for quotation" loading="lazy" decoding="async"></picture>
             <span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
           </a>
           <figcaption><strong>Purchasing</strong><span>Ten shelving units account for USD 700 of the USD 800 request. Negotiate the shelving price first and confirm the paper quantity before placing the order.</span><a href="/en/purchasing/" class="subtle">Read guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></figcaption>
         </figure>
         <figure id="screen-3" class="screen">
           <a href="/assets/tour/accounting-light.png" class="preview" aria-label="Enlarge · Accounting">
-            <picture><img src="/assets/tour/accounting-light.png" data-dark="/assets/tour/accounting-dark.png" width="1440" height="587" alt="Journal entry for a customer invoice" loading="lazy"></picture>
+            <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/accounting-dark.webp"><source type="image/webp" srcset="/assets/tour/accounting-light.webp"><img src="/assets/tour/accounting-light.png" data-dark="/assets/tour/accounting-dark.png" width="1440" height="587" alt="Journal entry for a customer invoice" loading="lazy" decoding="async"></picture>
             <span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
           </a>
           <figcaption><strong>Accounting</strong><span>The invoice posts USD 15 to receivables and the same amount to sales. Check the customer balance before treating the sale as cash collected.</span><a href="/en/accounting/" class="subtle">Read guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></figcaption>
         </figure>
         <figure id="screen-4" class="screen">
           <a href="/assets/tour/projects-light.png" class="preview" aria-label="Enlarge · Projects">
-            <picture><img src="/assets/tour/projects-light.png" data-dark="/assets/tour/projects-dark.png" width="1440" height="518" alt="Open tasks across two projects" loading="lazy"></picture>
+            <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/projects-dark.webp"><source type="image/webp" srcset="/assets/tour/projects-light.webp"><img src="/assets/tour/projects-light.png" data-dark="/assets/tour/projects-dark.png" width="1440" height="518" alt="Open tasks across two projects" loading="lazy" decoding="async"></picture>
             <span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
           </a>
           <figcaption><strong>Projects</strong><span>Seven tasks are open across two projects. All seven are unassigned and five are overdue. Assign an owner and a new deadline to the overdue work first.</span><a href="/en/projects/" class="subtle">Read guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></figcaption>
         </figure>
         <figure id="screen-5" class="screen">
           <a href="/assets/tour/payroll-light.png" class="preview" aria-label="Enlarge · Payroll">
-            <picture><img src="/assets/tour/payroll-light.png" data-dark="/assets/tour/payroll-dark.png" width="1440" height="788" alt="Payroll batch" loading="lazy"></picture>
+            <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/payroll-dark.webp"><source type="image/webp" srcset="/assets/tour/payroll-light.webp"><img src="/assets/tour/payroll-light.png" data-dark="/assets/tour/payroll-dark.png" width="1440" height="788" alt="Payroll batch" loading="lazy" decoding="async"></picture>
             <span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
           </a>
           <figcaption><strong>Payroll</strong><span>Six calculated payslips total USD 21,300. The April 16–30 contract yields USD 1,600. Check the partial period against the contract before approving the batch.</span><a href="/en/payroll/" class="subtle">Read guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></figcaption>
         </figure>
         <figure id="screen-6" class="screen">
           <a href="/assets/tour/attendance-light.png" class="preview" aria-label="Enlarge · Workforce">
-            <picture><img src="/assets/tour/attendance-light.png" data-dark="/assets/tour/attendance-dark.png" width="1440" height="847" alt="Team shift calendar" loading="lazy"></picture>
+            <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/attendance-dark.webp"><source type="image/webp" srcset="/assets/tour/attendance-light.webp"><img src="/assets/tour/attendance-light.png" data-dark="/assets/tour/attendance-dark.png" width="1440" height="847" alt="Team shift calendar" loading="lazy" decoding="async"></picture>
             <span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
           </a>
           <figcaption><strong>Workforce</strong><span>Three teams cover Tuesday. Check the handover between the afternoon and night shifts before comparing the roster with attendance records.</span><a href="/en/attendance/" class="subtle">Read guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></figcaption>
         </figure>
         <figure id="screen-7" class="screen">
           <a href="/assets/tour/helpdesk-light.png" class="preview" aria-label="Enlarge · Helpdesk">
-            <picture><img src="/assets/tour/helpdesk-light.png" data-dark="/assets/tour/helpdesk-dark.png" width="1440" height="790" alt="Replacement request awaiting assignment" loading="lazy"></picture>
+            <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/helpdesk-dark.webp"><source type="image/webp" srcset="/assets/tour/helpdesk-light.webp"><img src="/assets/tour/helpdesk-light.png" data-dark="/assets/tour/helpdesk-dark.png" width="1440" height="790" alt="Replacement request awaiting assignment" loading="lazy" decoding="async"></picture>
             <span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
           </a>
           <figcaption><strong>Helpdesk</strong><span>The customer requested a replacement. The ticket is still new because no agent covers all the routing tags. Assign an owner before arranging a return.</span><a href="/en/helpdesk/" class="subtle">Read guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></figcaption>
         </figure>
         <figure id="screen-8" class="screen">
           <a href="/assets/tour/assistant-chart-1280-light.png" class="preview" aria-label="Enlarge · AI Canvas">
-            <picture><source media="(max-width: 32rem)" width="390" height="850" srcset="/assets/tour/assistant-chart-390-light.png" data-dark="/assets/tour/assistant-chart-390-dark.png"><img src="/assets/tour/assistant-chart-1280-light.png" data-dark="/assets/tour/assistant-chart-1280-dark.png" width="1280" height="850" alt="Draft and confirmed orders in chat and Canvas" loading="lazy"></picture>
+            <picture><source type="image/webp" media="(max-width: 32rem) and (prefers-color-scheme: dark)" srcset="/assets/tour/assistant-chart-390-dark.webp" width="390" height="850"><source type="image/webp" media="(max-width: 32rem)" srcset="/assets/tour/assistant-chart-390-light.webp" width="390" height="850"><source media="(max-width: 32rem)" width="390" height="850" srcset="/assets/tour/assistant-chart-390-light.png" data-dark="/assets/tour/assistant-chart-390-dark.png"><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/assistant-chart-1280-dark.webp"><source type="image/webp" srcset="/assets/tour/assistant-chart-1280-light.webp"><img src="/assets/tour/assistant-chart-1280-light.png" data-dark="/assets/tour/assistant-chart-1280-dark.png" width="1280" height="850" alt="Draft and confirmed orders in chat and Canvas" loading="lazy" decoding="async"></picture>
             <span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
           </a>
           <figcaption><strong>AI Canvas</strong><span>Seven of the ten orders are confirmed. The three drafts account for 30% of the count. Exclude them before reporting confirmed demand to the warehouse.</span><a href="/en/ai-assistant/" class="subtle">Read guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></figcaption>
         </figure>
         <figure id="screen-9" class="screen">
           <a href="/assets/tour/releases-light.png" class="preview" aria-label="Enlarge · App launcher">
-            <picture><img src="/assets/tour/releases-light.png" data-dark="/assets/tour/releases-dark.png" width="1440" height="900" alt="Check the app launcher after an update" loading="lazy"></picture>
+            <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/releases-dark.webp"><source type="image/webp" srcset="/assets/tour/releases-light.webp"><img src="/assets/tour/releases-light.png" data-dark="/assets/tour/releases-dark.png" width="1440" height="900" alt="Check the app launcher after an update" loading="lazy" decoding="async"></picture>
             <span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
           </a>
           <figcaption><strong>App launcher</strong><span>After an update, check the launcher with the same role. Open Purchase and Accounting to confirm that a buyer can still trace an order to its bill.</span><a href="/en/releases/" class="subtle">Read guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></figcaption>
@@ -284,7 +284,7 @@
           <a href="/en/portal/" class="subtle">Explore ERPForAll Portal<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
         </div>
         <a href="/assets/customer-portal.jpg" class="preview" aria-label="Enlarge customer portal demo">
-          <img src="/assets/customer-portal.jpg" width="1440" height="940" alt="Customer portal demo with a search field and support guides" loading="lazy"><span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
+          <picture><source type="image/webp" srcset="/assets/customer-portal.webp"><img src="/assets/customer-portal.jpg" width="1440" height="940" alt="Customer portal demo with a search field and support guides" loading="lazy" decoding="async"></picture><span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
         </a>
       </div>
     </section>
@@ -372,7 +372,7 @@ Report the local ERP URL, the dependencies you found, what you verified and anyt
         <div class="act"><a href="/en/installation/" class="cta">Installation guide<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="/en/releases/" class="subtle">View releases<svg aria-hidden="true" class="i-go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
       </div>
       <a href="/assets/guided-setup.png" class="preview" aria-label="Enlarge guided setup">
-        <img src="/assets/guided-setup.png" width="1400" height="950" alt="Guided setup showing a professional services workspace" loading="lazy"><span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
+        <picture><source type="image/webp" srcset="/assets/guided-setup.webp"><img src="/assets/guided-setup.png" width="1400" height="950" alt="Guided setup showing a professional services workspace" loading="lazy" decoding="async"></picture><span><svg aria-hidden="true" class="i-expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
       </a>
     </section>
   </main>

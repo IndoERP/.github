@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Langsung ke konten</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/matching-light.png" aria-label="Buka tampilan penuh · Pesanan pembelian terkonfirmasi dengan satu penerimaan terkait">
-              <picture><img src="/assets/tour/matching-light.png" data-dark="/assets/tour/matching-dark.png" width="1440" height="1005" alt="Pesanan pembelian terkonfirmasi dengan satu penerimaan terkait" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/matching-dark.webp"><source type="image/webp" srcset="/assets/tour/matching-light.webp"><img src="/assets/tour/matching-light.png" data-dark="/assets/tour/matching-dark.png" width="1440" height="1005" alt="Pesanan pembelian terkonfirmasi dengan satu penerimaan terkait" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Pesanan pembelian terkonfirmasi dengan satu penerimaan terkait · Ruang kerja demo</figcaption>
             </figure><section id="part-1"><h2>Mulai dari baris pesanan</h2><p>Modul Purchase Bill Matching memeriksa tagihan pemasok yang sudah disimpan berdasarkan tautan ke baris pesanan pembelian. Buka status Purchase Match pada tagihan dan periksa setiap baris. Jika tautan pesanan kosong, telusuri dokumen asal meskipun nama barang dan nilainya tampak sesuai.</p><p>Pemeriksa memerlukan akses ke data akuntansi dan pembelian. Jika jumlah baris melampaui batas pemeriksaan atau dokumen terkait tidak dapat dibuka, sistem memberi tahu bahwa pencocokan belum dapat diverifikasi. Periksa kewenangan pengguna dan cakupan pemeriksaan sebelum mengambil keputusan.</p></section><section id="part-2"><h2>Mengapa tagihan kecil memicu peringatan?</h2><p>Buat pesanan dua belas unit dan catat penerimaan delapan unit. Simpan tagihan pertama untuk lima unit, lalu tagihan kedua untuk empat unit dengan harga yang sama. Kedua tagihan aktif mencakup sembilan unit, satu unit lebih banyak dari jumlah yang diterima.</p><p>Periksa tanggal penerimaan dan sisa kiriman bersama petugas gudang. Setelah satu unit lagi benar-benar tiba, validasi penerimaannya dan tinjau kembali status pencocokan. Perhitungan mencakup draf dan tagihan yang sudah dibukukan. Tagihan yang dibatalkan dikeluarkan dari jumlah aktif.</p></section><section id="part-3"><h2>Tentukan selisih yang perlu ditangani</h2><p>Bandingkan satuan dan mata uang dengan ketentuan pesanan. Periksa kredit atau jumlah negatif secara terpisah. Setelah jumlah tagihan sesuai batas pesanan dan penerimaan, tinjau harga per unit serta diskon.</p><p>Status Matched berarti seluruh baris tagihan cocok. Hasil ini menjadi bahan pemeriksaan tim utang usaha. Otorisasi pembayaran tetap mengikuti keputusan dan prosedur perusahaan.</p></section></article>
             </div>

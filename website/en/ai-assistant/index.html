@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/assistant-chart-1280-light.png" aria-label="Open full screenshot · Draft and confirmed orders in chat and Canvas">
-              <picture><source media="(max-width: 32rem)" width="390" height="850" srcset="/assets/tour/assistant-chart-390-light.png" data-dark="/assets/tour/assistant-chart-390-dark.png"><img src="/assets/tour/assistant-chart-1280-light.png" data-dark="/assets/tour/assistant-chart-1280-dark.png" width="1280" height="850" alt="Draft and confirmed orders in chat and Canvas" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(max-width: 32rem) and (prefers-color-scheme: dark)" srcset="/assets/tour/assistant-chart-390-dark.webp" width="390" height="850"><source type="image/webp" media="(max-width: 32rem)" srcset="/assets/tour/assistant-chart-390-light.webp" width="390" height="850"><source media="(max-width: 32rem)" width="390" height="850" srcset="/assets/tour/assistant-chart-390-light.png" data-dark="/assets/tour/assistant-chart-390-dark.png"><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/assistant-chart-1280-dark.webp"><source type="image/webp" srcset="/assets/tour/assistant-chart-1280-light.webp"><img src="/assets/tour/assistant-chart-1280-light.png" data-dark="/assets/tour/assistant-chart-1280-dark.png" width="1280" height="850" alt="Draft and confirmed orders in chat and Canvas" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Draft and confirmed orders in chat and Canvas · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Start with a count you can verify</h2><p>For a weekly sales review, the team needs to know how many orders have been confirmed. Use an empty test company with Sales and AI Assistant installed. Ask an administrator to configure the AI provider, company route and budget, and enable interactive reports.</p><p>Create ten sample orders. Confirm seven and keep three as draft quotations. Put several products on one order to catch a report that counts lines twice.</p></section><section id="part-2"><h2>Ask once, then check both views</h2><p>Try this in chat. “How many sales orders do we have in each status, including draft quotations? Give me a bar chart and a table that share a status filter.”</p><p>Open Canvas Studio. If the filter appears, choose Sales Order for confirmed orders. Both views should show seven. Choose Open source records and match the order numbers against Sales. If you see Partial results, check which groups are missing before quoting a total.</p></section><section id="part-3"><h2>What changes when you reopen the conversation?</h2><p>Reset the filter and note the dashboard title and layout. Confirm one draft in Sales, then reopen the conversation. New read-only dashboards like this one keep their title and layout. ERPForAll checks access again and reads current records. You should now see eight confirmed orders and ten orders overall.</p></section><section id="part-4"><h2>Share the report with a second reader</h2><p>When Save insight is available, review the labels and query before saving. An ERP manager can share the definition with an internal group through Saved Insights. Temporary filter choices stay out of the definition.</p><p>Ask a colleague with narrower access to compare the result with their own Sales list. Their total can differ from yours. Sharing the dashboard grants no additional record access.</p></section></article>
             </div>

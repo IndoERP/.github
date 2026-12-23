@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/attendance-light.png" aria-label="Open full screenshot · Team shift calendar">
-              <picture><img src="/assets/tour/attendance-light.png" data-dark="/assets/tour/attendance-dark.png" width="1440" height="847" alt="Team shift calendar" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/attendance-dark.webp"><source type="image/webp" srcset="/assets/tour/attendance-light.webp"><img src="/assets/tour/attendance-light.png" data-dark="/assets/tour/attendance-dark.png" width="1440" height="847" alt="Team shift calendar" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Team shift calendar · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Set a common time zone</h2><p>A shift starts at ten on Monday night and finishes at six on Tuesday morning. The supervisor needs one continuous attendance record. In a test company, link a fictional active employee to a user. Set the employee and HR reviewer to the same time zone so they can compare times directly.</p><p>ERPForAll stores timestamps in UTC and displays them in each user&#x27;s selected time zone. Use a week without a clock change for this eight-hour example.</p></section><section id="part-2"><h2>Recreate the missing record</h2><p>As an HR officer, open Attendance Records and choose Add Missing Attendance. Enter Monday at 22:00 through Tuesday at 06:00 and record why the interval was missing. Try adding another interval starting at 05:30 on Tuesday. The overlap should prevent it.</p><p>If the employee checked in but forgot to check out, find the open shift and use Correct attendance to add the end time. Each employee can have only one open shift.</p></section><section id="part-3"><h2>Review what changed</h2><p>Correct the end time to 06:15 and enter a reason. In Correction History, verify the previous and revised times, who made the change and when. Ask the employee to check their own record in My Attendance.</p><p>For everyday check-ins, a dropped connection can leave the result uncertain. Use Retry check-in or Retry check-out in the same browser tab to resolve the original request.</p></section></article>
             </div>

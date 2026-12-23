@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/consolidation-light.png" aria-label="Open full screenshot · Balance sheet of a single company before consolidation">
-              <picture><img src="/assets/tour/consolidation-light.png" data-dark="/assets/tour/consolidation-dark.png" width="1440" height="983" alt="Balance sheet of a single company before consolidation" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/consolidation-dark.webp"><source type="image/webp" srcset="/assets/tour/consolidation-light.webp"><img src="/assets/tour/consolidation-light.png" data-dark="/assets/tour/consolidation-dark.png" width="1440" height="983" alt="Balance sheet of a single company before consolidation" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Balance sheet of a single company before consolidation · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Set the reporting boundary</h2><p>A parent company bills its wholly owned subsidiary for maintenance. Both companies need the invoice in their own books. How much revenue should this sale contribute to the group?</p><p>Enable Group Consolidation in a test environment. Give the reviewer access to both companies. Use rupiah for both ledgers and the group reporting currency. Add the parent and subsidiary to a consolidation group and use full consolidation with 100 percent ownership.</p></section><section id="part-2"><h2>Connect both sides of the transaction</h2><p>Link each trading partner contact to the group company it represents. Use Bootstrap Group FS Chart and verify how local receivables, payables, service revenue and maintenance expenses map to group statement lines.</p><p>Post a service invoice for IDR 2,400,000 at the parent and a matching vendor bill at the subsidiary. Use the same period, leave both unpaid and exclude tax for this exercise.</p></section><section id="part-3"><h2>Check the group result</h2><p>Run consolidation for that period. In the IC Reconciliation Matrix, compare the two companies. The receivable and payable should match. Inspect the elimination lines in the consolidation ledger and unfold the corresponding rows in consolidated profit and loss.</p><p>The internal sale should contribute zero group revenue and zero group expense after elimination. If an amount remains, compare posting dates, trading partner links and account mappings. Check that group assets equal liabilities plus equity before locking the run.</p></section></article>
             </div>

@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/ai-configuration-light.png" aria-label="Open full screenshot · Assistant spending limits and example rates">
-              <picture><img src="/assets/tour/ai-configuration-light.png" data-dark="/assets/tour/ai-configuration-dark.png" width="968" height="622" alt="Assistant spending limits and example rates" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/ai-configuration-dark.webp"><source type="image/webp" srcset="/assets/tour/ai-configuration-light.webp"><img src="/assets/tour/ai-configuration-light.png" data-dark="/assets/tour/ai-configuration-dark.png" width="968" height="622" alt="Assistant spending limits and example rates" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Assistant spending limits and example rates · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Connect an approved provider</h2><p>Install AI Assistant in a test workspace. On a system you have upgraded, check the installed AI addon against the server and client versions. Configure the provider credential on the server. In the technical AI settings, match the provider name, protocol and endpoint to that registration.</p></section><section id="part-2"><h2>Choose models and a spending limit</h2><p>Select the model IDs that the company may use. Refresh the provider’s list if its catalog has changed. Configure the route and budget for the company in which you plan to ask the first question.</p><p>Check the billing currency before entering a limit. The budget uses millionths of a currency unit. For example, a monthly allowance of ten US dollars is entered as 10,000,000 micro-units in USD.</p></section><section id="part-3"><h2>Compare the answer with a known total</h2><p>Use fictional orders. Ask how many confirmed sales orders the active company recorded in a specific month. A local slash search stays inside the client, so use a natural-language question to exercise the provider. Compare the result with the filtered Sales list.</p><p>For a report that spans several companies, check the totals separately for each company and order currency.</p></section><section id="part-4"><h2>Verify the audience</h2><p>Share the analysis with a test group through Saved Insights. Open it as a colleague with narrower rights. Check the refreshed figures and the records that colleague can open from the result.</p></section></article>
             </div>

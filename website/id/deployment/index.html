@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Langsung ke konten</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/deployment-light.png" aria-label="Buka tampilan penuh · Pengaturan keuangan global">
-              <picture><img src="/assets/tour/deployment-light.png" data-dark="/assets/tour/deployment-dark.png" width="1440" height="1422" alt="Pengaturan keuangan global" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/deployment-dark.webp"><source type="image/webp" srcset="/assets/tour/deployment-light.webp"><img src="/assets/tour/deployment-light.png" data-dark="/assets/tour/deployment-dark.png" width="1440" height="1422" alt="Pengaturan keuangan global" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Pengaturan keuangan global · Ruang kerja demo</figcaption>
             </figure><section id="part-1"><h2>Siapkan satu paket rilis</h2><p>Untuk evaluasi bersama, siapkan program ERP, direktori addon, dan berkas antarmuka web dari versi yang sama. Gunakan mesin terpisah untuk membangun paket. Catat revisi sumber dan simpan salinan rilis sebelumnya agar tim dapat menyiapkan kembali kedua versi.</p><p>Tentukan lokasi addon dan manifes aset web dalam konfigurasi server. Apabila menggunakan jalur relatif, periksa letaknya dari direktori tempat berkas konfigurasi berada.</p></section><section id="part-2"><h2>Pisahkan peran basis data</h2><p>ERPForAll menggunakan PostgreSQL 18 atau lebih baru. Siapkan koneksi terpisah untuk pemilik basis data, permintaan aplikasi, dan operasi simpul server. Ketiganya harus terhubung ke basis data yang sama. Siapkan pula peran pemeliharaan. Jika memakai pengelola kumpulan koneksi, pilih mode sesi.</p></section><section id="part-3"><h2>Periksa kesiapan layanan</h2><p>Jalankan aplikasi di bawah pengelola layanan. Atur alamat publik dan tempatkan proksi balik dengan autentikasi di depan layanan lokal. Setelah server dimulai ulang, tunggu hasil pemeriksaan kesiapan HTTP 200. Jika hasilnya 503, periksa penyebabnya sebelum mengarahkan pengguna ke server tersebut.</p></section><section id="part-4"><h2>Uji pembaruan modul</h2><p>Pulihkan cadangan di lingkungan terpisah. Tinjau rencana pembaruan dan addon lain yang bergantung pada modul tersebut. Setelah memperbarui modul, terapkan kembali hak akses basis data untuk aplikasi. Uji satu proses kerja dengan akun pengguna biasa sebelum menjadwalkan pembaruan di server bersama.</p></section></article>
             </div>

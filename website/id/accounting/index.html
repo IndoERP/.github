@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Langsung ke konten</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/accounting-light.png" aria-label="Buka tampilan penuh · Jurnal untuk faktur pelanggan">
-              <picture><img src="/assets/tour/accounting-light.png" data-dark="/assets/tour/accounting-dark.png" width="1440" height="587" alt="Jurnal untuk faktur pelanggan" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/accounting-dark.webp"><source type="image/webp" srcset="/assets/tour/accounting-light.webp"><img src="/assets/tour/accounting-light.png" data-dark="/assets/tour/accounting-dark.png" width="1440" height="587" alt="Jurnal untuk faktur pelanggan" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Jurnal untuk faktur pelanggan · Ruang kerja demo</figcaption>
             </figure><section id="part-1"><h2>Siapkan satu faktur pelanggan</h2><p>Pelanggan membayar sebagian tagihan pada hari Jumat dan berjanji melunasinya pekan depan. Berapa yang perlu ditagih tim piutang pada Senin pagi? Gunakan perusahaan uji bermata uang rupiah. Buat pelanggan tanpa transaksi sebelumnya dan siapkan jurnal bank untuk latihan ini.</p><p>Dari Accounting, buka Customers lalu Invoices. Buat faktur untuk dua unit jasa masing-masing seharga Rp600.000. Abaikan pajak dan diskon dalam contoh ini. Simpan dan konfirmasi faktur. Catat nomornya lalu periksa bahwa Amount Due menunjukkan Rp1.200.000.</p></section><section id="part-2"><h2>Sisakan piutang yang belum dibayar</h2><p>Pilih Register Payment, tentukan jurnal bank dan masukkan Rp450.000. Pilih Keep open untuk selisihnya, lalu buat pembayaran. Total faktur tetap Rp1.200.000, sedangkan jumlah yang masih harus dibayar turun menjadi Rp750.000.</p><p>Buka Partner Ledger untuk perusahaan dan pelanggan yang sama. Pilih periode yang mencakup tanggal faktur dan pembayaran pertama. Cocokkan kedua transaksi dengan saldo berjalan. Tim piutang kini bisa menagih sisa Rp750.000 kepada pelanggan. Sertakan nomor faktur dan tanggal pembayaran pertama agar pelanggan dapat mencocokkan jumlah tersebut dengan catatannya.</p></section><section id="part-3"><h2>Periksa pelunasan dari dua sisi</h2><p>Kembali ke faktur dan catat pembayaran kedua sebesar Rp750.000. Pastikan status faktur sudah lunas, sisa tagihan nol dan kedua pembayaran terhubung ke faktur tersebut.</p><p>Minta rekan menelusuri dua pembayaran dari buku besar pelanggan. Jika masih ada saldo, periksa tanggal pembayaran dan kontak pelanggan sebelum memasukkan pembayaran lain. Lakukan rekonsiliasi rekening koran secara terpisah.</p></section></article>
             </div>

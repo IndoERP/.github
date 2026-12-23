@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/accounting-light.png" aria-label="Open full screenshot · Journal entry for a customer invoice">
-              <picture><img src="/assets/tour/accounting-light.png" data-dark="/assets/tour/accounting-dark.png" width="1440" height="587" alt="Journal entry for a customer invoice" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/accounting-dark.webp"><source type="image/webp" srcset="/assets/tour/accounting-light.webp"><img src="/assets/tour/accounting-light.png" data-dark="/assets/tour/accounting-dark.png" width="1440" height="587" alt="Journal entry for a customer invoice" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Journal entry for a customer invoice · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Give the customer one open invoice</h2><p>A customer pays part of an invoice on Friday and promises the balance next week. What should the collections team ask for on Monday? In a test company using rupiah, create a customer with no previous transactions and select a bank journal for the exercise.</p><p>In Accounting, open Customers and then Invoices. Create an invoice for two service units at IDR 600,000 each. Leave tax and discounts out of this example. Save and confirm the invoice. Record its number and check that Amount Due is IDR 1,200,000.</p></section><section id="part-2"><h2>Keep the shortfall open</h2><p>Choose Register Payment and enter IDR 450,000 in the bank journal. Select Keep open for the difference and create the payment. The invoice total should stay at IDR 1,200,000 while Amount Due falls to IDR 750,000.</p><p>Open Partner Ledger for the same company and customer. Include both dates in the period. Match the invoice and the first payment to the running balance. The collections team should now follow up on IDR 750,000.</p></section><section id="part-3"><h2>Verify the second payment</h2><p>Return to the invoice and register the remaining IDR 750,000. Check for a paid invoice, a zero balance and two linked payments. Ask a colleague to trace both payments from the customer ledger. If a balance remains, check the payment dates and customer before recording another payment. Reconcile the bank statement separately.</p></section></article>
             </div>

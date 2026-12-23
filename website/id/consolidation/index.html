@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Langsung ke konten</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/consolidation-light.png" aria-label="Buka tampilan penuh · Neraca satu perusahaan sebelum konsolidasi">
-              <picture><img src="/assets/tour/consolidation-light.png" data-dark="/assets/tour/consolidation-dark.png" width="1440" height="983" alt="Neraca satu perusahaan sebelum konsolidasi" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/consolidation-dark.webp"><source type="image/webp" srcset="/assets/tour/consolidation-light.webp"><img src="/assets/tour/consolidation-light.png" data-dark="/assets/tour/consolidation-dark.png" width="1440" height="983" alt="Neraca satu perusahaan sebelum konsolidasi" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Neraca satu perusahaan sebelum konsolidasi · Ruang kerja demo</figcaption>
             </figure><section id="part-1"><h2>Tentukan perusahaan yang masuk laporan</h2><p>Perusahaan induk menagih jasa pemeliharaan kepada anak perusahaan yang dimiliki sepenuhnya. Keduanya perlu mencatat transaksi di buku masing-masing. Berapa pendapatan dari penjualan ini yang seharusnya muncul di tingkat grup?</p><p>Aktifkan Group Consolidation di lingkungan uji. Berikan akses ke kedua perusahaan bagi pemeriksa. Gunakan rupiah pada kedua buku besar dan laporan grup. Tambahkan induk dan anak perusahaan ke grup konsolidasi. Pilih konsolidasi penuh dengan kepemilikan 100 persen.</p></section><section id="part-2"><h2>Hubungkan kedua sisi transaksi</h2><p>Tautkan kontak setiap mitra transaksi dengan perusahaan grup yang diwakilinya. Jalankan Bootstrap Group FS Chart. Periksa pemetaan akun piutang, utang, pendapatan jasa dan beban pemeliharaan ke masing-masing pos laporan grup.</p><p>Di perusahaan induk, bukukan faktur jasa senilai Rp2.400.000. Di anak perusahaan, bukukan tagihan pemasok dengan nilai yang sama. Gunakan periode yang sama, biarkan tagihan belum dibayar dan abaikan pajak untuk latihan ini.</p></section><section id="part-3"><h2>Periksa hasil pada tingkat grup</h2><p>Jalankan konsolidasi untuk periode tersebut. Buka IC Reconciliation Matrix dan cocokkan piutang induk dengan utang anak perusahaan. Periksa baris eliminasi di buku besar konsolidasi, lalu buka rincian pendapatan dan beban pada laporan laba rugi grup.</p><p>Setelah eliminasi, transaksi internal ini seharusnya menyumbang nol rupiah pada pendapatan dan beban grup. Jika ada sisa, periksa tanggal pembukuan, tautan mitra dan pemetaan akun. Pastikan aset grup sama dengan jumlah liabilitas dan ekuitas sebelum mengunci hasilnya.</p></section></article>
             </div>

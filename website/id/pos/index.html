@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Langsung ke konten</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/pos-light.png" aria-label="Buka tampilan penuh · Penjualan dan pengembalian dana harian di kasir Jakarta">
-              <picture><img src="/assets/tour/pos-light.png" data-dark="/assets/tour/pos-dark.png" width="1440" height="355" alt="Penjualan dan pengembalian dana harian di kasir Jakarta" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/pos-dark.webp"><source type="image/webp" srcset="/assets/tour/pos-light.webp"><img src="/assets/tour/pos-light.png" data-dark="/assets/tour/pos-dark.png" width="1440" height="355" alt="Penjualan dan pengembalian dana harian di kasir Jakarta" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Penjualan dan pengembalian dana harian di kasir Jakarta · Ruang kerja demo</figcaption>
             </figure><section id="part-1"><h2>Siapkan kasir sebelum transaksi pertama</h2><p>Manajer ritel menghubungkan terminal kasir dengan toko, gudang, jurnal, dan akun pembayaran. Tentukan metode pembayaran yang diterima serta batas toleransi selisih kas. Tetapkan petugas dan modal awal untuk sif yang dijadwalkan.</p><p>Buka terminal dan periksa mesin kasir serta sif yang aktif. Pindai beberapa produk contoh dan bandingkan harganya dengan hasil simulasi promosi untuk toko dan tanggal yang sama. Periksa manfaat keanggotaan sebelum menerima pembayaran.</p></section><section id="part-2"><h2>Pisahkan nilai penjualan dari uang di laci</h2><p>Mulai dengan uang Rp300.000 di laci. Terima penjualan senilai Rp250.000 dengan pembayaran Rp100.000 tunai dan Rp150.000 menggunakan kartu. Saldo laci menjadi Rp400.000. Buka struk dan pastikan rincian kedua pembayaran tercatat.</p><p>Catat setoran Rp50.000 ke brankas beserta alasannya. Jika tidak ada mutasi lain, saldo akhir laci seharusnya Rp350.000. Untuk retur, petugas berwenang mencari struk awal, memilih jumlah barang yang dikembalikan, lalu memproses pengembalian dana pada sif terbuka yang menjadi tanggung jawabnya. Periksa metode pengembalian untuk mengetahui dampaknya pada saldo kas.</p></section><section id="part-3"><h2>Telusuri selisih pada penutupan sif</h2><p>Masukkan hasil penghitungan uang fisik. Manajer perlu menjelaskan selisih yang melewati batas toleransi. Cocokkan mutasi kas, pengembalian dana tunai, dan struk penjualan sebelum menerima selisih tersebut.</p><p>Jika cabang mencatat transaksi tunai saat koneksi terputus, uji pengiriman struk ke server setelah sif ditutup. Struk tersebut masuk ke daftar Late Receipts untuk ditinjau manajer. Cocokkan struk itu dengan bukti pembayaran yang tersimpan di cabang.</p></section></article>
             </div>

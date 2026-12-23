@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/security-light.png" aria-label="Open full screenshot · Traceability and delivery controls">
-              <picture><img src="/assets/tour/security-light.png" data-dark="/assets/tour/security-dark.png" width="1440" height="1782" alt="Traceability and delivery controls" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/security-dark.webp"><source type="image/webp" srcset="/assets/tour/security-light.webp"><img src="/assets/tour/security-light.png" data-dark="/assets/tour/security-dark.png" width="1440" height="1782" alt="Traceability and delivery controls" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Traceability and delivery controls · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Choose the private reporting channel</h2><p>If a user unexpectedly sees another company’s records, treat the observation as a potential security issue. Keep the details out of public issues, discussions and pull requests. Open the ERPForAll repository’s Security tab and choose Report a vulnerability.</p></section><section id="part-2"><h2>Describe the access you expected</h2><p>Identify the release or commit and the affected app. Explain which user role and company were active, what the person was allowed to do and what appeared on screen. Tell the maintainers whether the problem occurred during normal use, after a configuration change or following an upgrade.</p><p>Separate what you observed from any assumptions about the cause. This helps a maintainer reproduce the precise situation without access to your environment.</p></section><section id="part-3"><h2>Share only what is needed</h2><p>Provide the steps that led to the observation. If you can illustrate the behavior with invented records in an isolated workspace, include that example. Omit passwords, session information, private documents and personal data. Avoid opening additional records to estimate the impact.</p></section><section id="part-4"><h2>Follow the report</h2><p>Keep follow-up communication in the private report. The project asks reporters to allow time for a fix before publishing details. ERPForAll is in early development and fixes land on the main branch. Record the revision you use to verify the correction in your own evaluation environment.</p></section></article>
             </div>

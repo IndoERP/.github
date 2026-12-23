@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/issues-light.png" aria-label="Open full screenshot · Sales and margin by customer">
-              <picture><img src="/assets/tour/issues-light.png" data-dark="/assets/tour/issues-dark.png" width="1440" height="366" alt="Sales and margin by customer" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/issues-dark.webp"><source type="image/webp" srcset="/assets/tour/issues-light.webp"><img src="/assets/tour/issues-light.png" data-dark="/assets/tour/issues-dark.png" width="1440" height="366" alt="Sales and margin by customer" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Sales and margin by customer · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Describe the discrepancy</h2><p>Name the screen and the result that surprised you. Suppose a filtered order list and a dashboard show different counts. Record both numbers, the period, the order status and the active company. Explain why you expected them to agree.</p><p>A useful title names the task and the symptom. For example, “Monthly dashboard counts a confirmed order twice when it has two lines.”</p></section><section id="part-2"><h2>Reduce the example</h2><p>Try the same steps in a disposable company with two confirmed orders and one draft. Note whether a single order contains multiple lines. Use the same account for both views and check the business time zone. These details help a reviewer distinguish a counting error from a difference in filters.</p></section><section id="part-3"><h2>Record the environment</h2><p>Include the ERPForAll release or commit, operating system, PostgreSQL version and affected addons. For a browser issue, add the browser version and screen size. Review every image and log excerpt for customer details, account information and credentials. Use private vulnerability reporting for suspected security problems.</p></section><section id="part-4"><h2>Define the acceptance check</h2><p>Search for an existing report before opening an issue. For the example above, a reviewer should be able to select confirmed orders and see two in both views. Repeat that check on the integrated revision and record the outcome.</p></section></article>
             </div>

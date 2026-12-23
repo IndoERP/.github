@@ -4,6 +4,8 @@
   const zoom = one(".zoom", dialog);
   const key = "erfora.screenshot-mode";
   const system = matchMedia("(prefers-color-scheme: dark)");
+  // The next source has the same viewport condition without the OS theme.
+  const darkSources = all('source[media*="prefers-color-scheme"]');
   let choice;
   try {
     const saved = localStorage.getItem(key);
@@ -14,9 +16,14 @@
 
   function update() {
     const mode = choice || (system.matches ? "dark" : "light");
-    all("[data-mode]").forEach(button => {
+    all(".shot-mode [data-mode]").forEach(button => {
       button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
     });
+    if (choice) {
+      darkSources.forEach(source => {
+        source.media = choice === "dark" ? (source.nextElementSibling.media || "all") : "not all";
+      });
+    }
     all("picture [data-dark]").forEach(image => {
       const attr = image.tagName === "SOURCE" ? "srcset" : "src";
       image.dataset.light ??= image.getAttribute(attr);
@@ -50,6 +57,7 @@
     event.preventDefault();
     const img = one("img", link);
     const copy = (one("picture", link) || img).cloneNode(true);
+    all('source[type="image/webp"]', copy).forEach(source => source.remove());
     (one("img", copy) || copy).loading = "eager";
     zoom.replaceChildren(copy);
     one("#shot-title").textContent = one("figcaption strong", link.parentElement)?.textContent || img.alt;

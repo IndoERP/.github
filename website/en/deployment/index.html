@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/deployment-light.png" aria-label="Open full screenshot · Global finance settings">
-              <picture><img src="/assets/tour/deployment-light.png" data-dark="/assets/tour/deployment-dark.png" width="1440" height="1422" alt="Global finance settings" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/deployment-dark.webp"><source type="image/webp" srcset="/assets/tour/deployment-light.webp"><img src="/assets/tour/deployment-light.png" data-dark="/assets/tour/deployment-dark.png" width="1440" height="1422" alt="Global finance settings" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Global finance settings · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Prepare a matched release</h2><p>A shared evaluation server needs the ERP executable, the addon directory and the browser assets from the same build. Prepare them on a separate build machine. Record the revision and keep a copy of the previous release so the team can reproduce either environment.</p><p>Point the server configuration to the addon directory and the client asset manifest. Check that all relative paths resolve from the configuration file’s directory.</p></section><section id="part-2"><h2>Separate database responsibilities</h2><p>ERPForAll uses PostgreSQL 18 or later. Configure separate connections for the database owner, application requests and node operations. All three must reach the same database. Include the maintenance role when provisioning the database. If you use a connection pooler, select session pooling.</p></section><section id="part-3"><h2>Decide when to admit traffic</h2><p>Run the application under a service supervisor. Configure the public origin and place an authenticated reverse proxy in front of the local listener. On restart, wait until the readiness check returns HTTP 200. Keep a node returning 503 out of the traffic pool while you investigate.</p></section><section id="part-4"><h2>Rehearse a change</h2><p>Restore a backup in isolation. Review the module upgrade plan, including dependent addons. After the upgrade, publish runtime grants and verify a representative task with an ordinary account. Record any difference before scheduling the change on the shared server.</p></section></article>
             </div>

@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/helpdesk-light.png" aria-label="Open full screenshot · Replacement request awaiting assignment">
-              <picture><img src="/assets/tour/helpdesk-light.png" data-dark="/assets/tour/helpdesk-dark.png" width="1440" height="790" alt="Replacement request awaiting assignment" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/helpdesk-dark.webp"><source type="image/webp" srcset="/assets/tour/helpdesk-light.webp"><img src="/assets/tour/helpdesk-light.png" data-dark="/assets/tour/helpdesk-dark.png" width="1440" height="790" alt="Replacement request awaiting assignment" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Replacement request awaiting assignment · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Set the service clock</h2><p>A customer reports a damaged parcel on Friday evening. Configure the support team’s time zone, working days, hours and holidays. For a team closed at weekends, the clock starts at its next opening. Set separate targets for first response, resolution and customer updates.</p><p>Assign the ticket a delivery tag. Routing considers agents who cover every required tag and selects the one with the fewest open tickets. If nobody qualifies, the queue leaves the ticket unassigned for manual review.</p></section><section id="part-2"><h2>Keep the customer informed</h2><p>Open the same case in the customer portal and in the agent workspace. Add an internal note about replacement costs, then publish a reply asking for a photo. Check that the customer sees only the public conversation.</p><p>While waiting for the customer, the team can pause the resolution clock. Review overdue customer updates separately so a stalled case still gets attention.</p></section><section id="part-3"><h2>Return to the original sale</h2><p>With the relevant connectors installed, link the sales order and select the completed delivery to arrange a return or replacement. For a financial adjustment, start a credit note from the posted invoice. The agent needs permission to open each source document.</p><p>Reopen the resolved ticket in a test account. Resolution history preserves the earlier cycle, which helps supervisors separate repeat problems from new demand.</p></section></article>
             </div>

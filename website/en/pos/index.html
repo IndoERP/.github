@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/pos-light.png" aria-label="Open full screenshot · Daily sales and refunds at the Jakarta register">
-              <picture><img src="/assets/tour/pos-light.png" data-dark="/assets/tour/pos-dark.png" width="1440" height="355" alt="Daily sales and refunds at the Jakarta register" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/pos-dark.webp"><source type="image/webp" srcset="/assets/tour/pos-light.webp"><img src="/assets/tour/pos-light.png" data-dark="/assets/tour/pos-dark.png" width="1440" height="355" alt="Daily sales and refunds at the Jakarta register" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Daily sales and refunds at the Jakarta register · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Before the first scan</h2><p>A retail manager links the register to its store, warehouse, journals and payment accounts. Define the accepted payment methods and cash variance tolerance. Assign a cashier and an opening float to a scheduled shift.</p><p>Open the terminal and check the register and shift. Scan a sample basket and compare the price with the promotion simulator for that store and date. Check any membership benefits before collecting payment.</p></section><section id="part-2"><h2>Separate sales from cash in the drawer</h2><p>Start with 300,000 rupiah in the drawer. Take a sale of 250,000 with 100,000 in cash and 150,000 by card. The drawer now holds 400,000. Check the receipt and both payments.</p><p>Record a cash deposit to the safe of 50,000 with its reason. Closing cash should be 350,000 if there are no other movements. For a return, an authorized user locates the original receipt, selects the returned quantity and records the refund during an assigned open shift. Check the payment method when explaining the cash impact.</p></section><section id="part-3"><h2>Investigate differences before closing</h2><p>Enter the physical count. A manager must explain discrepancies beyond the configured tolerance. Compare cash movements, cash refunds and receipts before accepting the difference.</p><p>For a branch with offline cash collection, test a receipt that reaches the server after its shift has closed. It enters Late Receipts for manager review.</p></section></article>
             </div>

@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/expenses-light.png" aria-label="Open full screenshot · Six claims and who paid each bill">
-              <picture><img src="/assets/tour/expenses-light.png" data-dark="/assets/tour/expenses-dark.png" width="1440" height="509" alt="Six claims and who paid each bill" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/expenses-dark.webp"><source type="image/webp" srcset="/assets/tour/expenses-light.webp"><img src="/assets/tour/expenses-light.png" data-dark="/assets/tour/expenses-dark.png" width="1440" height="509" alt="Six claims and who paid each bill" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Six claims and who paid each bill · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Start with an employee-paid receipt</h2><p>An employee buys office supplies for IDR 360,000. Finance plans to reimburse IDR 200,000 now and the balance next week. In a test company, link the employee to a user and assign a line manager. Ask Finance to set up an expense category with a receipt requirement and a reconcilable employee payable account.</p><p>Open My expenses, enter the merchant, date, category, currency and total, then select the employee as payer. Attach a fictional receipt. Use no recoverable tax in this example.</p></section><section id="part-2"><h2>Check the manager&#x27;s decision</h2><p>Submit the expense. The line manager can find it in Team approvals. Have the manager return it with a reason, correct the draft and submit it again. After approval, check Approval history with the claimant.</p><p>In Preview journal, Finance should see a debit of IDR 360,000 to office supplies and an equal credit to the employee payable. Post to Accounting and locate the claim in Reimbursements due.</p></section><section id="part-3"><h2>Does payment need another review?</h2><p>Prepare the first reimbursement for IDR 200,000. If the company requires reimbursement review, an independent Accounting Manager must approve the payment before posting and reconciliation. Check that the employee is still owed IDR 160,000 after the first payment.</p><p>Settle the balance and verify that the claim has no open amount. For a company-paid purchase, check the configured clearing account instead.</p></section></article>
             </div>

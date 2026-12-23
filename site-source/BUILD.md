@@ -16,6 +16,10 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory website
 Open [/en/](http://127.0.0.1:8000/en/) and [/id/](http://127.0.0.1:8000/id/).
 CSS, JavaScript and static assets live in `website/`. Publish only
 that directory. All styles, scripts, fonts and images load from the same origin.
+Regenerate the pages after editing CSS or JavaScript. Their URLs carry the first
+12 hexadecimal characters of the file’s SHA-256 digest. The server can cache
+these versioned URLs for a year and revalidate HTML when the visitor returns.
+Keep the language redirect and language preference responses uncached.
 
 The public server handles the language redirect at `/`. The language switch
 uses `/id/?lang=id` and `/en/?lang=en` to persist an explicit language preference.
@@ -59,6 +63,13 @@ support portal and standalone installer have their own fixed appearance.
 Set the guide image in `gallery.py` to `tour/<name>-light.png` and supply
 `tour/<name>-dark.png` beside it. Check the values, statuses and observation
 in both languages. Keep credentials, staff data and live records out of assets.
+
+After updating original captures, run `python3 -B site-source/previews.py`
+with `cwebp` from libwebp on the PATH, then regenerate and check the pages.
+The browser selects one WebP preview for the current theme and screen size.
+The enlarged viewer, direct links and social cards retain the original files.
+Check the network panel with a cold cache in both themes. Confirm that opening
+a guide requests one preview and opening the viewer loads the original.
 
 In a clean browser, open the product tour and check the device preference.
 Switch themes, change screens, enlarge a screenshot, switch again and dismiss

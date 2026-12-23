@@ -59,17 +59,34 @@ def mode_switch(t):
     </div>"""
 
 
+def previews(file, media="", dimensions=""):
+    """Let the preload scanner choose a single preview by viewport and theme."""
+    light = Path(file).with_suffix(".webp")
+    source = ""
+    if file.endswith("-light.png"):
+        dark = file.removesuffix("-light.png") + "-dark.webp"
+        mode = (media + " and " if media else "") + "(prefers-color-scheme: dark)"
+        source = f'<source type="image/webp" media="{mode}" srcset="/assets/{dark}"{dimensions}>'
+    match = f' media="{media}"' if media else ""
+    return source + f'<source type="image/webp"{match} srcset="/assets/{light}"{dimensions}>'
+
+
 def picture(file, alt, *, lazy=False):
-    """Use a real second capture only where the product supports both modes."""
-    small = ""
+    """Keep the original, full-size screenshots available for zoom and direct links."""
+    sources = previews(file)
     if file == "tour/assistant-chart-1280-light.png":
-        small = ('<source media="(max-width: 32rem)" width="390" height="850" srcset="/assets/tour/assistant-chart-390-light.png"'
-                 ' data-dark="/assets/tour/assistant-chart-390-dark.png">')
+        mobile = "tour/assistant-chart-390-light.png"
+        size = ' width="390" height="850"'
+        query = "(max-width: 32rem)"
+        sources = (previews(mobile, query, size) +
+                   f'<source media="{query}"{size} srcset="/assets/{mobile}" data-dark="/assets/tour/assistant-chart-390-dark.png">' +
+                   sources)
     dark = f' data-dark="/assets/{file.removesuffix("-light.png")}-dark.png"' if file.endswith("-light.png") else ""
-    dimensions = ""
-    if dark:
+    if file == "customer-portal.jpg":
+        width, height = 1440, 940
+    else:
         with (Path(__file__).parents[1]/"website"/"assets"/file).open("rb") as stream:
             width, height = unpack(">II", stream.read(24)[16:24])
-        dimensions = f' width="{width}" height="{height}"'
     priority = 'loading="lazy"' if lazy else 'fetchpriority="high"'
-    return f'<picture>{small}<img src="/assets/{file}"{dark}{dimensions} alt="{escape(alt)}" {priority}></picture>'
+    return (f'<picture>{sources}<img src="/assets/{file}"{dark} width="{width}" height="{height}" '
+            f'alt="{escape(alt)}" {priority} decoding="async"></picture>')

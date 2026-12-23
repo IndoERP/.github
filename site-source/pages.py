@@ -187,7 +187,7 @@ Laporkan URL lokal ERP, dependensi yang ditemukan, hasil pemeriksaan dan langkah
       </div>
       <div class="district">
         <div class="map">
-          <img src="/assets/district.svg" width="780" height="500" alt="{t("A purchase order connects two offices and the warehouse","Pesanan pembelian menghubungkan dua kantor dengan gudang")}">
+          <img src="/assets/district.svg" fetchpriority="high" width="780" height="500" alt="{t("A purchase order connects two offices and the warehouse","Pesanan pembelian menghubungkan dua kantor dengan gudang")}">
           <div class="locations" role="group" aria-label="{t("Follow a purchase","Telusuri pembelian")}">{markers}</div>
         </div>
         <div class="steps" aria-live="polite">{steps}</div>
@@ -248,7 +248,7 @@ Laporkan URL lokal ERP, dependensi yang ditemukan, hasil pemeriksaan dan langkah
           {link(path+"portal/",t("Explore ERPForAll Portal","Jelajahi ERPForAll Portal"),"subtle","go")}
         </div>
         <a href="/assets/customer-portal.jpg" class="preview" aria-label="{t("Enlarge customer portal demo","Perbesar demo portal pelanggan")}">
-          <img src="/assets/customer-portal.jpg" width="1440" height="940" alt="{t("Customer portal demo with a search field and support guides","Demo portal pelanggan berisi kolom pencarian dan panduan layanan")}" loading="lazy"><span>{icon("expand")}</span>
+          {picture("customer-portal.jpg", t("Customer portal demo with a search field and support guides","Demo portal pelanggan berisi kolom pencarian dan panduan layanan"), lazy=True)}<span>{icon("expand")}</span>
         </a>
       </div>
     </section>
@@ -304,7 +304,7 @@ Laporkan URL lokal ERP, dependensi yang ditemukan, hasil pemeriksaan dan langkah
         <div class="act">{link(path+"installation/",t("Installation guide","Panduan instalasi"),"cta","go")}{link(path+"releases/",t("View releases","Lihat rilis"),"subtle","go")}</div>
       </div>
       <a href="/assets/guided-setup.png" class="preview" aria-label="{t("Enlarge guided setup","Perbesar panduan instalasi")}">
-        <img src="/assets/guided-setup.png" width="1400" height="950" alt="{t("Guided setup showing a professional services workspace","Instalasi terpandu untuk perusahaan jasa profesional")}" loading="lazy"><span>{icon("expand")}</span>
+        {picture("guided-setup.png", t("Guided setup showing a professional services workspace","Instalasi terpandu untuk perusahaan jasa profesional"), lazy=True)}<span>{icon("expand")}</span>
       </a>
     </section>
   </main>"""

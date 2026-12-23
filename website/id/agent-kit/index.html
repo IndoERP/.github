@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Langsung ke konten</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/agent-kit-light.png" aria-label="Buka tampilan penuh · Pengaturan dan varian produk">
-              <picture><img src="/assets/tour/agent-kit-light.png" data-dark="/assets/tour/agent-kit-dark.png" width="1440" height="625" alt="Pengaturan dan varian produk" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/agent-kit-dark.webp"><source type="image/webp" srcset="/assets/tour/agent-kit-light.webp"><img src="/assets/tour/agent-kit-light.png" data-dark="/assets/tour/agent-kit-dark.png" width="1440" height="625" alt="Pengaturan dan varian produk" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Pengaturan dan varian produk · Ruang kerja demo</figcaption>
             </figure><section id="part-1"><h2>Temukan bagian kode yang relevan</h2><p>Staf pembelian ingin melihat referensi pemasok di dokumen penerimaan. Sebelum menugaskan perubahan kepada agen pemrograman, gunakan grafik dependensi addon untuk mencari model, kolom, dan tampilan yang memuatnya. Alat ini menunjukkan lokasi sumber dan addon lain yang mungkin terdampak.</p></section><section id="part-2"><h2>Tentukan cakupan pemasangan</h2><p>Agent Kit menyediakan panduan tugas dan alat berbasis Python. Alat tersebut hanya menggunakan pustaka standar dan membutuhkan Python 3.10 atau lebih baru. Pilih agen dan tinjau rencana pemasangan. Cakupan proyek berguna jika tim menginginkan panduan hanya tersedia dalam satu salinan repositori.</p><p>Untuk addon khusus yang disimpan di repositori terpisah, arahkan alat penelusuran ke salinan kerangka ERPForAll yang sesuai.</p></section><section id="part-3"><h2>Periksa rancangan awal</h2><p>Untuk addon deklaratif, pembuat kerangka menyiapkan model awal, daftar, formulir, aturan akses, dan menu. Jalankan pemeriksa addon untuk menemukan berkas yang terlewat dalam manifes, kesalahan bentuk baris akses, atau referensi yang digunakan terlalu dini. Pasang hasilnya di ruang kerja uji untuk memeriksa perilakunya.</p></section><section id="part-4"><h2>Sesuaikan pengujian dengan perubahan</h2><p>Tingkat basic memeriksa kompilasi dan aturan penulisan kode. Normal menjalankan pengujian yang terdampak dengan PostgreSQL. Advanced mencakup seluruh proyek dan pengujian antarmuka. Periksa revisi dan cakupan yang tercatat dalam hasil pengujian. Buka kembali dokumen penerimaan sebagai staf pembelian untuk memastikan referensi pemasok sudah terlihat.</p></section></article>
             </div>

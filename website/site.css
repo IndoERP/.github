@@ -337,7 +337,7 @@ html:has(dialog[open]) { overflow:hidden }
   .bar .brand { width:min(33vw,8rem) }
   .tools { gap: clamp(.32rem,1.6vw,.9rem) }
   .tools .cta { font-size:.83rem; min-height:2.45rem; padding-inline:.85rem }
-  .locale { font-size:.82rem; gap:.24rem }
+  .locale { min-width:1.75rem; font-size:.82rem; gap:.24rem }
   .locale svg { width:1rem }
   .hero { gap:3.95rem; padding-block: 3rem 1.65rem }
   h1 { font-size:clamp(1.94rem,10.15vw,3.35rem) }
@@ -453,7 +453,12 @@ html:has(dialog[open]) { overflow:hidden }
 .shot-mode [aria-pressed=true] { color: var(--lagoon); background: var(--sky) }
 .shot-mode [data-mode=dark][aria-pressed=true] { color: var(--white); background: var(--night) }
 .shot-mode [data-mode=dark][aria-pressed=true] svg { color: var(--mint) }
-.guide-shot .shot-mode:not([hidden]) { display: flex; width: fit-content; margin: 0 0 .85rem auto }
+.guide-shot a, picture { display:block }
+.guide-shot .shot-mode { display: flex; width: fit-content; margin: 0 0 .85rem auto }
+@media (scripting: enabled) {
+  .guide-shot .shot-mode[hidden] { display: flex !important; visibility: hidden }
+  html:not(.enhanced) .steps p + p { display: none }
+}
 dialog .shot-mode { margin-left: auto }
 dialog h2 { text-overflow: ellipsis; overflow: hidden; white-space: nowrap; min-width: 0 }
 dialog .zoom img { margin-inline: auto }

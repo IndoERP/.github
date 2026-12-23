@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Langsung ke konten</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/attendance-light.png" aria-label="Buka tampilan penuh · Kalender sif tim">
-              <picture><img src="/assets/tour/attendance-light.png" data-dark="/assets/tour/attendance-dark.png" width="1440" height="847" alt="Kalender sif tim" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/attendance-dark.webp"><source type="image/webp" srcset="/assets/tour/attendance-light.webp"><img src="/assets/tour/attendance-light.png" data-dark="/assets/tour/attendance-dark.png" width="1440" height="847" alt="Kalender sif tim" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Kalender sif tim · Ruang kerja demo</figcaption>
             </figure><section id="part-1"><h2>Samakan zona waktu saat membandingkan catatan</h2><p>Seorang karyawan mulai bekerja Senin pukul sepuluh malam dan selesai Selasa pukul enam pagi. Pengawas perlu melihat satu catatan kehadiran yang utuh. Di perusahaan uji, hubungkan karyawan aktif fiktif ke akun pengguna. Pilih zona waktu yang sama untuk karyawan dan petugas HR agar waktunya mudah dibandingkan.</p><p>ERPForAll menyimpan waktu dalam UTC dan menampilkannya sesuai zona waktu masing-masing pengguna. Untuk contoh delapan jam ini, pilih pekan tanpa perubahan zona waktu.</p></section><section id="part-2"><h2>Catat sif yang terlewat</h2><p>Sebagai petugas HR, buka Attendance Records lalu pilih Add Missing Attendance. Isi waktu mulai Senin pukul 22.00 dan waktu selesai Selasa pukul 06.00. Catat alasannya. Coba tambahkan sif lain mulai Selasa pukul 05.30. Sistem seharusnya menolak waktu yang tumpang tindih.</p><p>Jika karyawan sudah mencatat jam masuk tetapi lupa mencatat jam pulang, cari sif yang masih terbuka. Gunakan Correct attendance untuk mengisi jam pulang. Setiap karyawan hanya dapat memiliki satu sif terbuka.</p></section><section id="part-3"><h2>Baca riwayat koreksi</h2><p>Ubah jam pulang menjadi 06.15 dan masukkan alasan. Di Correction History, periksa waktu sebelum dan sesudah koreksi, nama petugas dan waktu perubahan. Minta karyawan memeriksa catatannya sendiri lewat My Attendance. Selisih antara jam masuk dan jam pulang kini delapan jam lima belas menit.</p><p>Jika koneksi terputus saat mencatat kehadiran, gunakan Retry check-in atau Retry check-out di tab peramban yang sama untuk mengetahui hasil permintaan semula.</p></section></article>
             </div>

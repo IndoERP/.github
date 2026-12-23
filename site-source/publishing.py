@@ -1,4 +1,5 @@
 """Static, language-specific URLs with full content in the initial HTML."""
+from hashlib import sha256
 from html import escape
 import json
 from xml.etree import ElementTree as ET
@@ -95,6 +96,15 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
     home_img = ("purchase.jpg", t("Purchase order linked to a receipt and vendor bill",
                                   "Pesanan pembelian yang terhubung ke penerimaan dan tagihan pemasok"))
 
+    versions = {p.name: sha256(p.read_bytes()).hexdigest()[:12]
+                for p in site.iterdir() if p.suffix in (".js", ".css")}
+
+    def styles(name):
+        return f'<link rel="stylesheet" href="/{name}?v={versions[name]}">'
+
+    def script(name):
+        return f'<script defer src="/{name}?v={versions[name]}"></script>'
+
     def save(slug, heading, summary, content, picture=home_img):
         rel = slug+"/" if slug else ""
         destination = site/lang/slug
@@ -107,13 +117,17 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
                 html = html.replace(f'href="{base}erx/"', f'aria-current="page" href="{base}erx/"')
             return html.replace(other, f"/{target}/{rel}?lang={target}").replace('href="#', f'href="{base}#')
 
-        extras = ('<link rel="stylesheet" href="/guides.css">' if slug else
-                  '<link rel="stylesheet" href="/assistant.css">\n  <script defer src="/site.js"></script>\n  <script defer src="/assistant.js"></script>')
+        resources = [styles("site.css"), styles("guides.css" if slug else "assistant.css")]
         if slug == "erx":
-            extras += '\n  <link rel="stylesheet" href="/erx.css">\n  <script defer src="/erx.js"></script>'
+            resources.append(styles("erx.css"))
+        resources.append(script("navigation.js"))
+        if not slug:
+            resources.extend([script("site.js"), script("assistant.js")])
+        if slug == "erx":
+            resources.append(script("erx.js"))
         viewer = ""
         if "<picture>" in content:
-            extras += '\n  <script defer src="/screenshots.js"></script>'
+            resources.append(script("screenshots.js"))
             viewer = f"""
   <dialog aria-labelledby="shot-title">
     <div>
@@ -125,6 +139,7 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
     </div>
     <div class="zoom"></div>
   </dialog>"""
+        extras = "\n  ".join(resources)
         html = f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -134,8 +149,6 @@ def publish(site, lang, title, desc, header, footer, body, apps, other, t):
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
   {extras}
 </head>
 <body>

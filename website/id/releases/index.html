@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Langsung ke konten</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/releases-light.png" aria-label="Buka tampilan penuh · Periksa daftar aplikasi setelah pembaruan">
-              <picture><img src="/assets/tour/releases-light.png" data-dark="/assets/tour/releases-dark.png" width="1440" height="900" alt="Periksa daftar aplikasi setelah pembaruan" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/releases-dark.webp"><source type="image/webp" srcset="/assets/tour/releases-light.webp"><img src="/assets/tour/releases-light.png" data-dark="/assets/tour/releases-dark.png" width="1440" height="900" alt="Periksa daftar aplikasi setelah pembaruan" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Periksa daftar aplikasi setelah pembaruan · Ruang kerja demo</figcaption>
             </figure><section id="part-1"><h2>Paket mana yang sesuai untuk server Anda?</h2><p>Rilis ERPForAll 1.1.0 menyediakan paket untuk Linux dan macOS pada arsitektur x86-64 serta ARM64. Pilih sesuai arsitektur mesin server. Pengguna yang membuka ERPForAll melalui peramban dapat mengakses server tersebut tanpa memasang program server di komputer masing-masing.</p><p>Citra kontainer untuk rilis ini ditujukan bagi Linux AMD64. Panduan instalasi memakai citra yang telah ditentukan. Tim yang ingin mengevaluasi perubahan di cabang main mungkin perlu membangun aplikasi dari kode sumber.</p></section><section id="part-2"><h2>Catat versi yang diuji</h2><p>Bandingkan hasil perhitungan SHA-256 arsip dengan nilai yang diterbitkan bersama rilis. Catat versi rilis dan revisi sumber yang disertakan dalam paket. Untuk kontainer, simpan identitas citra berupa digest agar tim lain dapat mengambil salinan yang sama.</p><p>Di dalam arsip paket tersedia pula addon, berkas antarmuka web, dan lisensi yang menyertai versi tersebut.</p></section><section id="part-3"><h2>Coba satu transaksi hingga selesai</h2><p>ERPForAll masih dalam tahap awal pengembangan. Gunakan basis data terpisah untuk mengonfirmasi pembelian, menerima sebagian barang, dan memeriksa tagihan pemasok. Catat addon yang terpasang dan perbedaan dengan prosedur kerja saat ini.</p></section><section id="part-4"><h2>Sebelum mencoba pembaruan</h2><p>Siapkan rilis sebelumnya, cadangan basis data, penyimpanan lampiran, dan konfigurasi yang sesuai. Coba pembaruan pada salinan hasil pemulihan dan ulangi pemeriksaan transaksi yang sama sebelum tim memutuskan untuk menggunakan rilis baru.</p></section></article>
             </div>

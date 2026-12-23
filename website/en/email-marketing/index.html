@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/email-marketing-light.png" aria-label="Open full screenshot · Partner newsletter and campaign tracking">
-              <picture><img src="/assets/tour/email-marketing-light.png" data-dark="/assets/tour/email-marketing-dark.png" width="1440" height="671" alt="Partner newsletter and campaign tracking" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/email-marketing-dark.webp"><source type="image/webp" srcset="/assets/tour/email-marketing-light.webp"><img src="/assets/tour/email-marketing-light.png" data-dark="/assets/tour/email-marketing-dark.png" width="1440" height="671" alt="Partner newsletter and campaign tracking" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Partner newsletter and campaign tracking · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Decide who should receive a campaign</h2><p>A retailer offers product updates and event invitations. Create a list for each in the sending company. A contact can join both lists and withdraw from one. Blocking the address at company level suppresses delivery across both.</p><p>Connect the company’s outbound mail relay and public HTTPS address. For a pilot, use inboxes your team controls. Add an audience tag to a few subscribed contacts and check that the campaign targets that exact tag on the selected list.</p></section><section id="part-2"><h2>What changes after scheduling?</h2><p>Prepare a template with a recipient name and tracked link. Check the link destination and campaign labels before queuing. Queuing fixes the template and audience criteria. The delivery job checks consent and blocked addresses again before reserving each message.</p><p>Schedule a second campaign and confirm an unsubscribe before delivery. Opening the withdrawal page alone leaves consent intact. Once the relay accepts a message, the sender cannot recall it.</p></section><section id="part-3"><h2>Read performance by day</h2><p>Daily totals count each recipient’s first send, tracked open, click and unsubscribe for that campaign. Events fall on their UTC dates. An accepted message may still miss the inbox. Image blocking and automated link scans can distort engagement figures.</p><p>Give analysts the performance role to inspect daily totals. Access to addresses and individual events belongs to campaign operators.</p></section></article>
             </div>

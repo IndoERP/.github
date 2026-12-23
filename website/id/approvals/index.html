@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Langsung ke konten</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/approvals-light.png" aria-label="Buka tampilan penuh · Aturan alur persetujuan">
-              <picture><img src="/assets/tour/approvals-light.png" data-dark="/assets/tour/approvals-dark.png" width="1440" height="695" alt="Aturan alur persetujuan" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/approvals-dark.webp"><source type="image/webp" srcset="/assets/tour/approvals-light.webp"><img src="/assets/tour/approvals-light.png" data-dark="/assets/tour/approvals-dark.png" width="1440" height="695" alt="Aturan alur persetujuan" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Aturan alur persetujuan · Ruang kerja demo</figcaption>
             </figure><section id="part-1"><h2>Tentukan tindakan yang perlu persetujuan</h2><p>Tim keuangan menginginkan pemeriksaan tambahan untuk nota kredit pelanggan bernilai besar. Aktifkan integrasi akuntansi, pilih perusahaan, dan buat alur persetujuan dokumen untuk pembukuan nota kredit pelanggan. Batasi aturan pada jenis dokumen itu agar faktur biasa tetap mengikuti proses sebelumnya.</p><p>Tentukan pemeriksa pada setiap tahap. Mereka memerlukan akses ke dokumen sumber dan kewenangan bisnis untuk mengambil keputusan. Administrator yang mengatur alur belum tentu berwenang menyetujui transaksi.</p></section><section id="part-2"><h2>Uji nilai tepat di bawah dan pada ambang batas</h2><p>Sebagai contoh kebijakan, wajibkan pemeriksaan oleh bagian Akuntansi untuk seluruh nota kredit dan tambahkan bagian Keuangan mulai Rp10 juta. Uji nilai Rp9.999.999 dan Rp10.000.000. Hanya nota kredit kedua yang seharusnya masuk ke bagian Keuangan. Perusahaan dapat memilih batas sesuai kebutuhannya.</p><p>Pengaju memantau perkembangan dari daftar permintaan pribadi. Pemeriksa membuka kotak masuk persetujuan, membaca nilai serta lampiran pada dokumen asal, lalu menyetujui atau memberi alasan saat mengembalikan dokumen.</p></section><section id="part-3"><h2>Periksa langkah setelah persetujuan terakhir</h2><p>Dalam pengaturan awal, pengaju kembali ke dokumen untuk menyelesaikan pembukuan. Alur tertentu mendukung pelaksanaan otomatis jika pemroses tugas berjalan.</p><p>Ubah nilai saat pemeriksaan untuk melihat kapan keputusan baru diperlukan. Tanda tangan sebelumnya tetap terkait dengan siklus persetujuan awal. Selesaikan atau tarik permintaan yang masih berjalan sebelum menerbitkan kebijakan pengganti. Selama revisi baru masih berupa draf, aturan sebelumnya tetap berlaku. Periksa kembali syarat nilai transaksi dan daftar pemeriksa sebelum menerbitkan perubahan tersebut.</p></section></article>
             </div>

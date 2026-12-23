@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/contribute-light.png" aria-label="Open full screenshot · Movement history for a product return">
-              <picture><img src="/assets/tour/contribute-light.png" data-dark="/assets/tour/contribute-dark.png" width="1440" height="270" alt="Movement history for a product return" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/contribute-dark.webp"><source type="image/webp" srcset="/assets/tour/contribute-light.webp"><img src="/assets/tour/contribute-light.png" data-dark="/assets/tour/contribute-dark.png" width="1440" height="270" alt="Movement history for a product return" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Movement history for a product return · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Agree on one outcome</h2><p>Start with an existing issue or a discussion. A useful change might clarify how a partial receipt affects a supplier bill. Give the reviewer a small example, the expected result and the part of the application that owns the decision.</p></section><section id="part-2"><h2>Put the change in the right place</h2><p>Keep purchasing rules in an addon. A capability needed by every addon may belong in the framework. For an approval change, follow the shared approval contract, update the action inventory and keep the business checks on the source document.</p></section><section id="part-3"><h2>Run the checks that exercise the change</h2><p>Add a test for each changed behavior. Run formatting, lint and tests for affected packages. For web changes, include type checks and client tests. Database tests need a dedicated PostgreSQL environment. The standard pull request check covers only part of this work.</p><p>For the partial receipt example, include a second test with all goods received. A reviewer can then check that the ordinary workflow still works.</p></section><section id="part-4"><h2>Submit for review</h2><p>Target the main branch and link the related issue. Explain how to repeat the example, which checks you ran and what remains unverified. Submit only material you have the right to contribute under the project’s license terms. Keep sample records fictional and review screenshots before sharing them.</p></section></article>
             </div>

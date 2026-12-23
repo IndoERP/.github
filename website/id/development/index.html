@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Langsung ke konten</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/development-light.png" aria-label="Buka tampilan penuh · Daftar tampilan di View Editor">
-              <picture><img src="/assets/tour/development-light.png" data-dark="/assets/tour/development-dark.png" width="1440" height="844" alt="Daftar tampilan di View Editor" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/development-dark.webp"><source type="image/webp" srcset="/assets/tour/development-light.webp"><img src="/assets/tour/development-light.png" data-dark="/assets/tour/development-dark.png" width="1440" height="844" alt="Daftar tampilan di View Editor" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Daftar tampilan di View Editor · Ruang kerja demo</figcaption>
             </figure><section id="part-1"><h2>Mulai dari aturan bisnis</h2><p>Misalkan pemasok mengirim nomor referensi untuk setiap pengiriman. Dua perusahaan boleh menerima nomor yang sama, tetapi pencatatan dua kali dalam satu perusahaan harus menghasilkan pesan kesalahan yang jelas. Tinjau model yang tersedia. Jika dokumen penerimaan sudah memuat data yang diperlukan, cukup perluas model tersebut.</p><p>Gunakan istilah yang sudah dikenal tim penerimaan dari surat jalan sebagai nama kolom baru.</p></section><section id="part-2"><h2>Pilih bentuk pengembangan</h2><p>Addon deklaratif dapat mendefinisikan model dalam TOML serta menyediakan tampilan, hak akses, dan menu melalui berkas data. Untuk contoh ini, gunakan gabungan perusahaan dan nomor referensi sebagai kunci unik.</p><p>Jika proses membutuhkan metode khusus, gunakan addon Rust dengan SDK ERPForAll. Cantumkan dependensi pada manifes addon. Bangun ulang server ketika menambahkan paket Rust ke proyek.</p></section><section id="part-3"><h2>Uji layar dan izin bersama-sama</h2><p>Sediakan daftar, formulir, dan tindakan untuk membukanya bagi tim penerimaan. Masukkan nomor yang sama di dua perusahaan uji. Periksa apakah staf yang ditugaskan di satu perusahaan bisa mengelola datanya sendiri dan tidak bisa mengambil data perusahaan lain.</p></section><section id="part-4"><h2>Uji pemasangan dan pembaruan</h2><p>Coba pemasangan baru serta pembaruan dari versi sebelumnya. Periksa duplikasi pada data lama sebelum memberlakukan kunci unik. Tambahkan pengujian yang membedakan nomor ganda dalam satu perusahaan dengan nomor yang sah di perusahaan lain.</p></section></article>
             </div>

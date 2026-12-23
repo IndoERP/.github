@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/posting-book-light.png" aria-label="Open full screenshot · Inventory Posting Book settings">
-              <picture><img src="/assets/tour/posting-book-light.png" data-dark="/assets/tour/posting-book-dark.png" width="1440" height="1091" alt="Inventory Posting Book settings" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/posting-book-dark.webp"><source type="image/webp" srcset="/assets/tour/posting-book-light.webp"><img src="/assets/tour/posting-book-light.png" data-dark="/assets/tour/posting-book-dark.png" width="1440" height="1091" alt="Inventory Posting Book settings" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Inventory Posting Book settings · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Set up two comparable books</h2><p>Why can the same stock carry two different values? To isolate the effect of the costing method, run the same transactions in two empty test companies. Use one warehouse and one product in each, with no opening balance.</p><p>Install Inventory Accounting. In each company, create a Posting Book for the primary general ledger. Choose Company and product as the cost scope and an effective date before the first receipt. Select FIFO in one company and moving average in the other.</p></section><section id="part-2"><h2>Check where each amount will land</h2><p>Choose the journal and map accounts for inventory, goods received but not yet invoiced, cost of goods sold and stock differences. Open Preview Posting Accounts for the product. Check whether a category rule changes the inventory account before publishing each book.</p></section><section id="part-3"><h2>Receive 50 units and deliver 35</h2><p>Receive 30 units at IDR 20,000 each, then 20 at IDR 25,000. Deliver 35 units to a customer after both receipts. Exclude tax, freight and returns from this exercise.</p><p>FIFO uses the first 30 units and five from the second receipt. The delivery costs IDR 725,000. The remaining 15 units are worth IDR 375,000.</p><p>Moving average spreads IDR 1,100,000 across 50 units. At IDR 22,000 each, the delivery costs IDR 770,000 and the closing inventory is worth IDR 330,000.</p></section><section id="part-4"><h2>Reconcile the difference</h2><p>Open Inventory to General Ledger at the same cutoff in both companies. The IDR 45,000 difference in delivery cost should appear in reverse in closing stock. Together, cost and closing stock should equal IDR 1,100,000 in each book.</p><p>If the ledger differs, check Inventory Journal Queue and trace the distribution back to the delivery. Keep the test companies separate. Switching to or from FIFO currently requires a zero stock balance.</p></section></article>
             </div>

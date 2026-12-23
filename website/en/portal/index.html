@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -53,7 +53,7 @@
               </aside>
               <article><figure class="guide-shot">
               <a href="/assets/customer-portal.jpg" aria-label="Open full screenshot · Customer support portal">
-              <picture><img src="/assets/customer-portal.jpg" alt="Customer support portal" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" srcset="/assets/customer-portal.webp"><img src="/assets/customer-portal.jpg" width="1440" height="940" alt="Customer support portal" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Customer support portal · Demo workspace</figcaption>
             </figure><section id="part-1"><h2>Give each participant a separate view</h2><p>Deploy ERPForAll Portal as a separate frontend on the same HTTPS origin as your test ERP. Enable portal access for one Helpdesk team. Link two test accounts to different customer contacts and use a separate browser profile for each.</p><p>Keep a third window open for the support agent. Customers sign in through ERPForAll. The agent works in Helpdesk, where the team can see both customer messages and internal notes.</p></section><section id="part-2"><h2>Follow a delivery question</h2><p>As the first customer, open a ticket asking whether a Friday delivery can move to Monday. Reply with a fictional delivery slip. Have the agent check the file, write an internal note about staffing and send a separate customer reply confirming the new date.</p><p>Reopen the ticket as the first customer. The new date should be visible and the staffing note should remain private. Check the attachment with a contact allowed to download it.</p></section><section id="part-3"><h2>Can another customer see the conversation?</h2><p>Restrict the ticket to the first contact. Open the ticket link in the second customer&#x27;s browser. That account should see neither the conversation nor its attachment. Check the ticket&#x27;s Portal access settings if the result differs.</p></section><section id="part-4"><h2>Test recruitment in two steps</h2><p>With Recruitment and the careers gateway connected, publish one sample vacancy and keep another in draft. As a visitor, check that only the published position appears. If the draft is visible, check its publication status and the company selected for the gateway.</p><p>Application intake requires separate setup. If enabled, submit a fictional CV while the position is still open. Ask a recruiter to verify that the right company and vacancy received one application with the file attached. Finally, close the position and check that the old link no longer opens it.</p></section></article>
             </div>

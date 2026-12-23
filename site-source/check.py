@@ -1,6 +1,7 @@
 """Check the generated bilingual site without a server or network access."""
 import json
 from collections import defaultdict
+from hashlib import sha256
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
@@ -27,6 +28,7 @@ class Page(HTMLParser):
         self.themed_images = 0
         self.modes = []
         self.pairs = []
+        self.previews = []
         self.citations = set()
         self.errors = []
         self.region = self.capture = None
@@ -54,6 +56,21 @@ class Page(HTMLParser):
             self.install_tabs[a["id"]] = a.get("aria-controls")
         if tag == "figure" and a.get("class") == "screen":
             self.screens += 1
+        if tag == "img" and not all(a.get(k, "").isdigit() and int(a[k]) > 0 for k in ("width", "height")):
+            self.errors.append(f"missing dimensions for {a.get('src')}")
+        if tag == "source" and a.get("type") == "image/webp":
+            self.previews.append((a.get("srcset"), a.get("media", "")))
+        if tag == "img" or (tag == "source" and "data-dark" in a):
+            image = a.get("src") or a.get("srcset", "")
+            if image.endswith((".jpg", ".png")):
+                media = a.get("media", "")
+                expected = [(str(Path(image).with_suffix(".webp")), media)]
+                if "data-dark" in a:
+                    dark = (media + " and " if media else "") + "(prefers-color-scheme: dark)"
+                    expected.insert(0, (str(Path(a["data-dark"]).with_suffix(".webp")), dark))
+                if self.previews != expected:
+                    self.errors.append(f"incorrect preview sources for {image}")
+                self.previews.clear()
         if tag == "img" and a.get("src", "").startswith("/assets/tour/"):
             if not a.get("data-dark"):
                 self.errors.append("missing dark screenshot")
@@ -124,13 +141,15 @@ class Page(HTMLParser):
                          "scripts/install.sh --setup", "/erp/health/ready"):
                 if text not in steps:
                     self.errors.append(f"missing installation instruction {text}")
+            if 'src="/assets/district.svg" fetchpriority="high"' not in self.source:
+                self.errors.append("missing hero image priority")
             if not self.screens or self.screens != self.themed_images:
                 self.errors.append("each tour screen needs two captures")
         elif self.path not in ("/en/portal/", "/id/portal/", "/en/installation/", "/id/installation/"):
             if 'class="guide-shot"' in self.source and not self.pairs:
                 self.errors.append("missing workspace theme variants")
         if self.pairs:
-            if self.modes != ["light", "dark"] * 2 or 'src="/screenshots.js"' not in self.source:
+            if self.modes != ["light", "dark"] * 2 or 'src="/screenshots.js?v=' not in self.source:
                 self.errors.append("missing inline or enlarged theme controls")
             for light, dark in self.pairs:
                 if not light.endswith("-light.png") or light.removesuffix("-light.png") + "-dark.png" != dark:
@@ -161,6 +180,9 @@ class Page(HTMLParser):
                 file /= "index.html"
             if not file.is_relative_to(SITE) or not file.is_file():
                 self.errors.append(f"line {line}: missing target {url}")
+            elif file.suffix in (".css", ".js"):
+                if target.query != "v=" + sha256(file.read_bytes()).hexdigest()[:12]:
+                    self.errors.append(f"line {line}: stale asset version {url}")
             elif target.fragment:
                 page = pages.get("/" + file.relative_to(SITE).parent.as_posix() + "/")
                 if page is None or unquote(target.fragment) not in page.ids:

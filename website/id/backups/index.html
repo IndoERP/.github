@@ -25,10 +25,10 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preload" href="/assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css">
-  <script defer src="/navigation.js"></script>
-  <link rel="stylesheet" href="/guides.css">
-  <script defer src="/screenshots.js"></script>
+  <link rel="stylesheet" href="/site.css?v=d708ecd4d479">
+  <link rel="stylesheet" href="/guides.css?v=719d993e7143">
+  <script defer src="/navigation.js?v=34322a7e135a"></script>
+  <script defer src="/screenshots.js?v=537f20cc80c7"></script>
 </head>
 <body>
   <a class="skip" href="#main">Langsung ke konten</a>
@@ -62,7 +62,7 @@
       </button>
     </div>
               <a href="/assets/tour/backups-light.png" aria-label="Buka tampilan penuh · Neraca saldo dan mutasi periode berjalan">
-              <picture><img src="/assets/tour/backups-light.png" data-dark="/assets/tour/backups-dark.png" width="1440" height="366" alt="Neraca saldo dan mutasi periode berjalan" fetchpriority="high"></picture></a>
+              <picture><source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/tour/backups-dark.webp"><source type="image/webp" srcset="/assets/tour/backups-light.webp"><img src="/assets/tour/backups-light.png" data-dark="/assets/tour/backups-dark.png" width="1440" height="366" alt="Neraca saldo dan mutasi periode berjalan" fetchpriority="high" decoding="async"></picture></a>
               <figcaption>Neraca saldo dan mutasi periode berjalan · Ruang kerja demo</figcaption>
             </figure><section id="part-1"><h2>Tentukan titik pemulihan</h2><p>Buat contoh pesanan pembelian dengan lampiran penawaran. Catat nomor dokumen, nama berkas, dan totalnya. Buat cadangan, lalu tambahkan satu transaksi uji lagi. Pesanan pertama harus tersedia setelah pemulihan. Transaksi kedua menunjukkan perubahan yang akan hilang jika tim kembali ke cadangan tersebut.</p></section><section id="part-2"><h2>Ruang kerja dari panduan instalasi</h2><p>Hentikan ruang kerja melalui pengelola lokal, lalu pilih Back up. Sediakan ruang untuk seluruh klaster basis data, konfigurasi, dan penyimpanan aplikasi. Arsip ini juga memuat lampiran dan informasi akses.</p><p>Pilih Restore as new pada platform yang sama. Pengelola membuat salinan dengan ID dan port berbeda. Salinan masih dalam keadaan berhenti. Tinjau akun, sesi, dan koneksi keluar yang ikut tersalin sebelum menjalankannya.</p></section><section id="part-3"><h2>Server yang dikelola sendiri</h2><p>Ambil cadangan PostgreSQL, penyimpanan lampiran, dan konfigurasi terlindungi pada titik waktu yang sesuai. Gunakan alat pencadangan yang cocok dengan versi mayor PostgreSQL. Pulihkan ke basis data terpisah dan siapkan program, addon, serta aset web dari rilis yang sama.</p><p>Salinan dapat membawa identitas pemilik penyimpanan asal. Ikuti prosedur pemulihan lampiran untuk salinan uji sebelum mengaktifkan pemeliharaan pada penyimpanannya sendiri.</p></section><section id="part-4"><h2>Ukur hasil latihan</h2><p>Buka pesanan dan lampirannya, cocokkan nominal, lalu pastikan transaksi kedua tidak ikut muncul. Catat waktu pemulihan serta langkah yang perlu diulangi oleh operator berikutnya.</p></section></article>
             </div>
